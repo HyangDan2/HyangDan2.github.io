@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-11-27T23:33:38.272Z",
+  "generated_at": "2026-11-28T13:11:51.267Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-01",
     "end": "2026-11-28",
     "days": 28
   },
-  "total_commits": 832,
+  "total_commits": 833,
   "active_repos": 30,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -153,10 +153,19 @@
     },
     {
       "date": "2026-11-28",
-      "count": 3
+      "count": 4
     }
   ],
   "commits": [
+    {
+      "sha": "bb03f0e0496738efa647759cba0d0da492cc570a",
+      "short": "bb03f0e",
+      "repo": "ApplicationHub",
+      "repo_full": "HyangDan2/ApplicationHub",
+      "message": "catalog: publish the official Statelia contact and home page",
+      "date": "2026-11-28T20:50:20.000+09:00",
+      "url": "https://github.com/HyangDan2/ApplicationHub/commit/bb03f0e0496738efa647759cba0d0da492cc570a"
+    },
     {
       "sha": "b70773cdfc2fa3b8df87b3ca435f116ca249911e",
       "short": "b70773c",
@@ -192,15 +201,6 @@
       "message": "Merge pull request #6 from HyangDan2/feature/runtime-r1-corrective",
       "date": "2026-11-27T01:41:46.000+09:00",
       "url": "https://github.com/HyangDan2/AGPilot0005/commit/6aa43371f484516fbfffbdc0c2c5c43218fada5a"
-    },
-    {
-      "sha": "34725fd7c073e01da5e41f4fe488da2e6042ceac",
-      "short": "34725fd",
-      "repo": "PKPilot0008",
-      "repo_full": "HyangDan2/PKPilot0008",
-      "message": "fix: package nested clickable image destinations",
-      "date": "2026-11-26T21:40:40.000+09:00",
-      "url": "https://github.com/HyangDan2/PKPilot0008/commit/34725fd7c073e01da5e41f4fe488da2e6042ceac"
     }
   ]
 }
