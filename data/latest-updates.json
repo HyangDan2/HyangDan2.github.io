@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-11-29T22:12:04.469Z",
+  "generated_at": "2026-11-30T01:58:24.153Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-03",
     "end": "2026-11-30",
     "days": 28
   },
-  "total_commits": 841,
-  "active_repos": 30,
+  "total_commits": 1844,
+  "active_repos": 33,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/AGPilot0001",
@@ -19,6 +19,7 @@
     "HyangDan2/ApplicationHub",
     "HyangDan2/CDXPilot0005",
     "HyangDan2/GameHub",
+    "HyangDan2/HD2Launcher",
     "HyangDan2/HyangDan2",
     "HyangDan2/HyangDan2.github.io",
     "HyangDan2/InformationHub",
@@ -36,8 +37,10 @@
     "HyangDan2/PKPilot0015",
     "HyangDan2/PKPilot0018",
     "HyangDan2/PKPilot0019",
+    "HyangDan2/PKPilot0021",
     "HyangDan2/QDPilot0001",
     "HyangDan2/TechnicalHub",
+    "HyangDan2/VSPilot0029",
     "HyangDan2/WAPilot0001",
     "HyangDan2/diary"
   ],
@@ -45,7 +48,7 @@
   "days": [
     {
       "date": "2026-11-03",
-      "count": 0
+      "count": 4
     },
     {
       "date": "2026-11-04",
@@ -53,154 +56,154 @@
     },
     {
       "date": "2026-11-05",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-11-06",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-11-07",
-      "count": 0
+      "count": 10
     },
     {
       "date": "2026-11-08",
-      "count": 16
-    },
-    {
-      "date": "2026-11-09",
-      "count": 14
-    },
-    {
-      "date": "2026-11-10",
-      "count": 43
-    },
-    {
-      "date": "2026-11-11",
-      "count": 17
-    },
-    {
-      "date": "2026-11-12",
-      "count": 3
-    },
-    {
-      "date": "2026-11-13",
       "count": 24
     },
     {
+      "date": "2026-11-09",
+      "count": 19
+    },
+    {
+      "date": "2026-11-10",
+      "count": 46
+    },
+    {
+      "date": "2026-11-11",
+      "count": 20
+    },
+    {
+      "date": "2026-11-12",
+      "count": 22
+    },
+    {
+      "date": "2026-11-13",
+      "count": 29
+    },
+    {
       "date": "2026-11-14",
-      "count": 51
+      "count": 54
     },
     {
       "date": "2026-11-15",
-      "count": 39
-    },
-    {
-      "date": "2026-11-16",
-      "count": 25
-    },
-    {
-      "date": "2026-11-17",
-      "count": 71
-    },
-    {
-      "date": "2026-11-18",
-      "count": 38
-    },
-    {
-      "date": "2026-11-19",
-      "count": 92
-    },
-    {
-      "date": "2026-11-20",
       "count": 44
     },
     {
+      "date": "2026-11-16",
+      "count": 43
+    },
+    {
+      "date": "2026-11-17",
+      "count": 75
+    },
+    {
+      "date": "2026-11-18",
+      "count": 54
+    },
+    {
+      "date": "2026-11-19",
+      "count": 103
+    },
+    {
+      "date": "2026-11-20",
+      "count": 47
+    },
+    {
       "date": "2026-11-21",
-      "count": 121
+      "count": 137
     },
     {
       "date": "2026-11-22",
-      "count": 70
+      "count": 83
     },
     {
       "date": "2026-11-23",
-      "count": 60
+      "count": 88
     },
     {
       "date": "2026-11-24",
-      "count": 67
+      "count": 101
     },
     {
       "date": "2026-11-25",
-      "count": 16
+      "count": 118
     },
     {
       "date": "2026-11-26",
-      "count": 13
+      "count": 69
     },
     {
       "date": "2026-11-27",
-      "count": 5
+      "count": 301
     },
     {
       "date": "2026-11-28",
-      "count": 12
+      "count": 251
     },
     {
       "date": "2026-11-29",
-      "count": 0
+      "count": 90
     },
     {
       "date": "2026-11-30",
-      "count": 0
+      "count": 8
     }
   ],
   "commits": [
     {
-      "sha": "3a8f01f5fbb1d616452ef3c20a90b2b56fe91b84",
-      "short": "3a8f01f",
+      "sha": "6db1c35a56ba34578e39af92130ef5ffbb56fb55",
+      "short": "6db1c35",
+      "repo": "ApplicationHub",
+      "repo_full": "HyangDan2/ApplicationHub",
+      "message": "catalog: register LJÓMA (PKPilot0021)",
+      "date": "2026-11-30T01:54:02Z",
+      "url": "https://github.com/HyangDan2/ApplicationHub/commit/6db1c35a56ba34578e39af92130ef5ffbb56fb55"
+    },
+    {
+      "sha": "5fa0db8ee5fc63afe4dd34fa03827b9210b718f0",
+      "short": "5fa0db8",
+      "repo": "PKPilot0021",
+      "repo_full": "HyangDan2/PKPilot0021",
+      "message": "deploy(pages): publish the LJOMA v1.0.0-rc2 studio build from 512bd54",
+      "date": "2026-11-30T01:46:48Z",
+      "url": "https://github.com/HyangDan2/PKPilot0021/commit/5fa0db8ee5fc63afe4dd34fa03827b9210b718f0"
+    },
+    {
+      "sha": "8f931f0a7c59f13c64bc0b1c8483b72cacdba112",
+      "short": "8f931f0",
+      "repo": "AGPilot0007",
+      "repo_full": "HyangDan2/AGPilot0007",
+      "message": "fix(matte): switch the per-photo matte when the image loads, not only from the panel",
+      "date": "2026-11-30T00:16:58Z",
+      "url": "https://github.com/HyangDan2/AGPilot0007/commit/8f931f0a7c59f13c64bc0b1c8483b72cacdba112"
+    },
+    {
+      "sha": "46d002e7f4c2f0c798e7219d800f36cd3bc71dca",
+      "short": "46d002e",
+      "repo": "AGPilot0005",
+      "repo_full": "HyangDan2/AGPilot0005",
+      "message": "docs(r3-wp10): pin the final WP-10 candidate SHA in the release manifest",
+      "date": "2026-11-29T08:58:58Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/46d002e7f4c2f0c798e7219d800f36cd3bc71dca"
+    },
+    {
+      "sha": "3891d8ed76f9b6717020eb67bcd4bbf7cd99a2ba",
+      "short": "3891d8e",
       "repo": "QDPilot0001",
       "repo_full": "HyangDan2/QDPilot0001",
-      "message": "Merge pull request #3 from HyangDan2/feature/r4-eternal-core",
-      "date": "2026-11-28T22:58:16.000+09:00",
-      "url": "https://github.com/HyangDan2/QDPilot0001/commit/3a8f01f5fbb1d616452ef3c20a90b2b56fe91b84"
-    },
-    {
-      "sha": "570d36fdea30e836fed084325e302f0641660ab3",
-      "short": "570d36f",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "feat(nav): Statelia in the Apps menu and the shared catalog sync",
-      "date": "2026-11-28T22:14:10.000+09:00",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/570d36fdea30e836fed084325e302f0641660ab3"
-    },
-    {
-      "sha": "1c3f03c9273cef44b211fd54452c2eecbf8e3be5",
-      "short": "1c3f03c",
-      "repo": "diary",
-      "repo_full": "HyangDan2/diary",
-      "message": "feat(nav): Statelia in the Apps menu and the shared catalog sync",
-      "date": "2026-11-28T22:14:04.000+09:00",
-      "url": "https://github.com/HyangDan2/diary/commit/1c3f03c9273cef44b211fd54452c2eecbf8e3be5"
-    },
-    {
-      "sha": "d5e8273840ab6509be943d3714a8a28c5a909890",
-      "short": "d5e8273",
-      "repo": "TechnicalHub",
-      "repo_full": "HyangDan2/TechnicalHub",
-      "message": "feat(nav): Statelia and the shared catalog sync on every page",
-      "date": "2026-11-28T22:13:58.000+09:00",
-      "url": "https://github.com/HyangDan2/TechnicalHub/commit/d5e8273840ab6509be943d3714a8a28c5a909890"
-    },
-    {
-      "sha": "633a28757e2e835934871fa7eeae6283385740a4",
-      "short": "633a287",
-      "repo": "GameHub",
-      "repo_full": "HyangDan2/GameHub",
-      "message": "feat(nav): Statelia in the Apps menu and the shared catalog sync",
-      "date": "2026-11-28T22:13:57.000+09:00",
-      "url": "https://github.com/HyangDan2/GameHub/commit/633a28757e2e835934871fa7eeae6283385740a4"
+      "message": "Add scoped infrastructure service controls to Idle Ops",
+      "date": "2026-11-29T07:59:24Z",
+      "url": "https://github.com/HyangDan2/QDPilot0001/commit/3891d8ed76f9b6717020eb67bcd4bbf7cd99a2ba"
     }
   ]
 }
