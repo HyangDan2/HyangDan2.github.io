@@ -1,16 +1,17 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-11-30T01:59:00.943Z",
+  "generated_at": "2026-12-01T05:54:48.972Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-03",
-    "end": "2026-11-30",
+    "start": "2026-11-04",
+    "end": "2026-12-01",
     "days": 28
   },
-  "total_commits": 1845,
-  "active_repos": 33,
+  "total_commits": 1994,
+  "active_repos": 36,
   "repositories": [
     "HyangDan2/ADOP0001",
+    "HyangDan2/ADOP0002",
     "HyangDan2/AGPilot0001",
     "HyangDan2/AGPilot0004",
     "HyangDan2/AGPilot0005",
@@ -42,14 +43,12 @@
     "HyangDan2/TechnicalHub",
     "HyangDan2/VSPilot0029",
     "HyangDan2/WAPilot0001",
-    "HyangDan2/diary"
+    "HyangDan2/diary",
+    "HyangDan2/humor",
+    "HyangDan2/news"
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-03",
-      "count": 4
-    },
     {
       "date": "2026-11-04",
       "count": 0
@@ -156,54 +155,58 @@
     },
     {
       "date": "2026-11-30",
-      "count": 9
+      "count": 75
+    },
+    {
+      "date": "2026-12-01",
+      "count": 87
     }
   ],
   "commits": [
     {
-      "sha": "4b8d8532500415c61154c92f7a581f42a2fa50ed",
-      "short": "4b8d853",
-      "repo": "HyangDan2.github.io",
-      "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "fix(updates): collect public commits from every branch, not only main",
-      "date": "2026-11-30T01:58:35Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/4b8d8532500415c61154c92f7a581f42a2fa50ed"
+      "sha": "0a684871500a5054e4d55840472980304291c9a9",
+      "short": "0a68487",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Publish index.html",
+      "date": "2026-12-01T05:54:08Z",
+      "url": "https://github.com/HyangDan2/humor/commit/0a684871500a5054e4d55840472980304291c9a9"
     },
     {
-      "sha": "6db1c35a56ba34578e39af92130ef5ffbb56fb55",
-      "short": "6db1c35",
-      "repo": "ApplicationHub",
-      "repo_full": "HyangDan2/ApplicationHub",
-      "message": "catalog: register LJÓMA (PKPilot0021)",
-      "date": "2026-11-30T01:54:02Z",
-      "url": "https://github.com/HyangDan2/ApplicationHub/commit/6db1c35a56ba34578e39af92130ef5ffbb56fb55"
-    },
-    {
-      "sha": "5fa0db8ee5fc63afe4dd34fa03827b9210b718f0",
-      "short": "5fa0db8",
-      "repo": "PKPilot0021",
-      "repo_full": "HyangDan2/PKPilot0021",
-      "message": "deploy(pages): publish the LJOMA v1.0.0-rc2 studio build from 512bd54",
-      "date": "2026-11-30T01:46:48Z",
-      "url": "https://github.com/HyangDan2/PKPilot0021/commit/5fa0db8ee5fc63afe4dd34fa03827b9210b718f0"
-    },
-    {
-      "sha": "8f931f0a7c59f13c64bc0b1c8483b72cacdba112",
-      "short": "8f931f0",
-      "repo": "AGPilot0007",
-      "repo_full": "HyangDan2/AGPilot0007",
-      "message": "fix(matte): switch the per-photo matte when the image loads, not only from the panel",
-      "date": "2026-11-30T00:16:58Z",
-      "url": "https://github.com/HyangDan2/AGPilot0007/commit/8f931f0a7c59f13c64bc0b1c8483b72cacdba112"
-    },
-    {
-      "sha": "46d002e7f4c2f0c798e7219d800f36cd3bc71dca",
-      "short": "46d002e",
+      "sha": "1ac361b37a04b10db652d1c3e582e0b40337a2e3",
+      "short": "1ac361b",
       "repo": "AGPilot0005",
       "repo_full": "HyangDan2/AGPilot0005",
-      "message": "docs(r3-wp10): pin the final WP-10 candidate SHA in the release manifest",
-      "date": "2026-11-29T08:58:58Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/46d002e7f4c2f0c798e7219d800f36cd3bc71dca"
+      "message": "WO-R3.2: Windows fixes found by windows-latest CI",
+      "date": "2026-12-01T05:32:57Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/1ac361b37a04b10db652d1c3e582e0b40337a2e3"
+    },
+    {
+      "sha": "2135e6465be716a6be3e7c2ff512e6c4d5a8bdcd",
+      "short": "2135e64",
+      "repo": "AGPilot0006",
+      "repo_full": "HyangDan2/AGPilot0006",
+      "message": "WO-R3.2: tzdata dependency (zoneinfo has no system database on Windows)",
+      "date": "2026-12-01T05:31:25Z",
+      "url": "https://github.com/HyangDan2/AGPilot0006/commit/2135e6465be716a6be3e7c2ff512e6c4d5a8bdcd"
+    },
+    {
+      "sha": "4e8da4fe3a0d18b64e90b9ec475ed20efa275af6",
+      "short": "4e8da4f",
+      "repo": "ADOP0002",
+      "repo_full": "HyangDan2/ADOP0002",
+      "message": "refactor: CRUD completion & Workspace UX (WO-01~06, UAT Gate 1~10)",
+      "date": "2026-12-01T04:31:45Z",
+      "url": "https://github.com/HyangDan2/ADOP0002/commit/4e8da4fe3a0d18b64e90b9ec475ed20efa275af6"
+    },
+    {
+      "sha": "6430abafde25795ab9307077d3dd8b82ecf2cda5",
+      "short": "6430aba",
+      "repo": "ADOP0001",
+      "repo_full": "HyangDan2/ADOP0001",
+      "message": "fix(wo-uat-04): keep the project approval identity identical at send time",
+      "date": "2026-12-01T03:53:34Z",
+      "url": "https://github.com/HyangDan2/ADOP0001/commit/6430abafde25795ab9307077d3dd8b82ecf2cda5"
     }
   ]
 }
