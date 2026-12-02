@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-02T06:23:51.338Z",
+  "generated_at": "2026-12-02T07:29:42.982Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-05",
     "end": "2026-12-02",
     "days": 28
   },
-  "total_commits": 2072,
+  "total_commits": 2073,
   "active_repos": 36,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -159,18 +159,18 @@
     },
     {
       "date": "2026-12-02",
-      "count": 42
+      "count": 43
     }
   ],
   "commits": [
     {
-      "sha": "d733a392566eec5d47162e3d9e130a4c6d0af55e",
-      "short": "d733a39",
+      "sha": "ce2f12a9b180d21153d90d634d1515972a556cc3",
+      "short": "ce2f12a",
       "repo": "HyangDan2.github.io",
       "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "feat(web-hq): v3 simple landing — one-screen stage, hub strip, Updates drawer",
-      "date": "2026-12-02T06:23:09Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/d733a392566eec5d47162e3d9e130a4c6d0af55e"
+      "message": "chore(og): Web-HQ share card — Beyond Dimensions style (1200×630)",
+      "date": "2026-12-02T07:28:59Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/ce2f12a9b180d21153d90d634d1515972a556cc3"
     },
     {
       "sha": "c0a933930fd72965b0710d7c215c8d2c76b657e5",
