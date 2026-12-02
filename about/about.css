@@ -1,179 +1,409 @@
 /* ==========================================================================
-   HD2Lab · /about/ — the standalone About page
-   Shares tokens, header and drawer with /style.css (Soft Iris / Navy & Lavender)
+   HD2Lab · /about/ — About page (renewal)
+   --------------------------------------------------------------------------
+   Four sections, one column of air between them:
+     01 Hero      — the landing artwork, full-bleed, with the lab statement
+     02 About     — one sentence about the lab, no cards
+     03 Features  — six areas of work, line icon + title + one line
+     04 Contact   — two plain links
+
+   Tokens, header, drawer, footer and the theme system all come from
+   /style.css and /assets/hd2-theme.css. This file only styles the page body.
    ========================================================================== */
 
-/* ---------- hero ---------- */
+body.page-about {
+    --about-hh: 88px;
+
+    /* 01 · hero artwork — the same files the Web-HQ landing uses */
+    --about-art: url("/assets/beyond-light-desktop.jpg?v=20261203-about");
+    --about-art-pos: 68% center;
+    --about-veil:
+        linear-gradient(90deg,
+            rgb(250 250 253 / 0.96) 0%,
+            rgb(250 250 253 / 0.88) 24%,
+            rgb(250 250 253 / 0.5) 46%,
+            rgb(250 250 253 / 0.16) 62%,
+            rgb(250 250 253 / 0) 76%),
+        linear-gradient(0deg, rgb(250 250 253) 0%, rgb(250 250 253 / 0) 14%);
+}
+
+html[data-theme="dark"] body.page-about {
+    --about-art: url("/assets/beyond-dark-desktop.jpg?v=20261203-about");
+    --about-art-pos: 70% center;
+    --about-veil:
+        linear-gradient(90deg,
+            rgb(11 16 32 / 0.95) 0%,
+            rgb(11 16 32 / 0.9) 22%,
+            rgb(11 16 32 / 0.68) 42%,
+            rgb(11 16 32 / 0.24) 58%,
+            rgb(11 16 32 / 0) 72%),
+        linear-gradient(0deg, rgb(11 16 32) 0%, rgb(11 16 32 / 0) 14%);
+}
+
+/* ------------------------------------------------------------------
+   01 · Hero
+   ------------------------------------------------------------------ */
 .about-hero {
-    display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+    position: relative;
+    isolation: isolate;
+    display: flex;
     align-items: center;
-    gap: 48px;
-    padding-block: 84px 76px;
+    min-height: 100svh;
+    margin-top: calc(-1 * var(--about-hh));
+    padding: calc(var(--about-hh) + 40px) 0 clamp(64px, 10vh, 104px);
+    overflow: hidden;
+    background: var(--bg);
 }
-.about-hero-copy { position: relative; z-index: 1; }
-.about-hero h1 {
-    margin: 34px 0 22px;
-    font-size: clamp(52px, 5.6vw, 88px);
-    line-height: 1.02;
-    font-weight: 800;
-    letter-spacing: -.075em;
+
+.about-hero-art {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background-image: var(--about-art);
+    background-position: var(--about-art-pos);
+    background-size: cover;
+    background-repeat: no-repeat;
 }
-.about-hero h1 span { color: var(--accent-text); }
-.about-representative {
-    margin: 0 0 26px;
+
+.about-hero-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background: var(--about-veil);
+    pointer-events: none;
+}
+
+.about-hero-inner {
+    position: relative;
+    z-index: 3;
+}
+
+.about-hero h1,
+.about-hero-lede { max-width: 720px; }
+
+.about-eyebrow {
+    margin: 0;
     color: var(--accent-text);
     font-family: var(--mono);
     font-size: 11px;
-    letter-spacing: .18em;
+    font-weight: 500;
+    letter-spacing: 0.19em;
+    line-height: 1.5;
     text-transform: uppercase;
 }
-.about-lead { margin: 0; color: var(--text-body); font-size: 17px; line-height: 1.85; }
 
-/* hero at-a-glance chips (Soft Iris) */
-.about-hero-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
+.about-hero h1 {
     margin: 26px 0 0;
+    color: var(--text);
+    font-size: clamp(46px, 5.2vw, 72px);
+    font-weight: 800;
+    letter-spacing: -0.06em;
+    line-height: 1;
+}
+
+.about-hero h1 span {
+    display: block;
+    margin-top: 0.14em;
+    font-size: 0.92em;
+    background: linear-gradient(96deg, #7c5cff 0%, #a855f7 52%, #4f9cf9 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+html[data-theme="dark"] .about-hero h1 span {
+    background: linear-gradient(96deg, #c3aaff 0%, #ab8fff 55%, #9a80f7 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.about-hero-lede {
+    max-width: 44ch;
+    margin: 30px 0 0;
+    color: var(--text-body);
+    font-size: 17px;
+    font-weight: 450;
+    letter-spacing: -0.005em;
+    line-height: 1.7;
+}
+
+/* ------------------------------------------------------------------
+   02 · About
+   ------------------------------------------------------------------ */
+.about-intro {
+    padding-block: clamp(68px, 10vh, 124px) clamp(60px, 8vh, 96px);
+}
+
+.about-intro-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+    align-items: end;
+    gap: clamp(32px, 5vw, 88px);
+}
+
+.about-intro h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: clamp(32px, 3.6vw, 52px);
+    font-weight: 800;
+    letter-spacing: -0.055em;
+    line-height: 1.1;
+    text-wrap: balance;
+}
+
+.about-intro h2 span { color: var(--accent-text); }
+
+.about-intro-body p {
+    margin: 0;
+    color: var(--text-body);
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+.about-intro-body .about-intro-note {
+    margin-top: 18px;
+    color: var(--text);
+    font-size: 16px;
+    font-weight: 650;
+    letter-spacing: -0.015em;
+    line-height: 1.6;
+}
+
+/* ------------------------------------------------------------------
+   03 · Key features
+   ------------------------------------------------------------------ */
+.about-features {
+    padding-block: clamp(60px, 9vh, 104px);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.about-features h2 {
+    margin: 0 0 clamp(36px, 6vh, 60px);
+    color: var(--text);
+    font-size: clamp(30px, 3.2vw, 46px);
+    font-weight: 800;
+    letter-spacing: -0.055em;
+    line-height: 1.12;
+}
+
+.about-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(36px, 4.6vw, 62px) clamp(24px, 3.4vw, 56px);
+    margin: 0;
     padding: 0;
     list-style: none;
 }
-.about-hero-chips li {
+
+.about-feature-icon {
     display: inline-flex;
-    align-items: center;
-    min-height: 30px;
-    padding: 6px 13px;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    background: var(--accent-soft);
     color: var(--accent-text);
-    font-family: var(--mono);
-    font-size: 10px;
-    letter-spacing: .14em;
-    line-height: 1.5;
-    text-transform: uppercase;
-    white-space: nowrap;
 }
 
-.about-visual { display: flex; flex-direction: column; align-items: center; gap: 20px; }
-.about-logo-frame {
-    display: grid;
-    place-items: center;
-    width: min(400px, 100%);
-    aspect-ratio: 1 / 1;
-    padding: 10px;
-    border: 1px solid var(--border);
-    border-radius: 24px;
-    background:
-        radial-gradient(circle at 50% 35%, var(--accent-soft), transparent 68%),
-        var(--surface);
-    box-shadow: 0 24px 60px rgb(107 76 214 / 12%);
+.about-feature-icon svg {
+    display: block;
+    width: 30px;
+    height: 30px;
 }
-.about-logo { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 16px; }
-.about-visual-note {
+
+.about-feature h3 {
+    margin: 18px 0 8px;
+    color: var(--text);
+    font-size: 17px;
+    font-weight: 720;
+    letter-spacing: -0.035em;
+    line-height: 1.3;
+}
+
+.about-feature p {
+    max-width: 30ch;
     margin: 0;
-    color: var(--text-secondary);
-    font-family: var(--mono);
-    font-size: 10px;
-    letter-spacing: .18em;
-    text-align: center;
-    text-transform: uppercase;
-}
-.about-visual-note span { color: var(--accent); }
-
-/* ---------- shared section heads ---------- */
-.about-story,
-.about-hubs,
-.about-contact { padding-block: 56px 68px; border-top: 1px solid var(--border); }
-.about-story-head { margin-bottom: 30px; }
-.about-story-head h2,
-.about-contact h2 {
-    margin: 14px 0 0;
-    font-size: clamp(28px, 2.8vw, 42px);
-    line-height: 1.15;
-    letter-spacing: -.055em;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
 }
 
-.about-story { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 48px; }
-.about-story-head { margin-bottom: 0; }
-.about-story-body p { margin: 0 0 20px; color: var(--text-body); font-size: 16px; line-height: 1.85; }
-.about-story-body p strong { color: var(--text); font-weight: 700; letter-spacing: -.01em; }
-.about-story-body p:last-child { margin-bottom: 0; }
-
-/* ---------- hubs ---------- */
-.about-hub-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.about-hub {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding: 22px 24px;
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    background: var(--surface);
-    text-decoration: none;
-    transition: border-color .2s, background-color .2s, transform .2s;
-}
-.about-hub:hover { border-color: var(--accent); background: var(--panel-raised); transform: translateY(-3px); }
-.about-hub-index { color: var(--accent-text); font-family: var(--mono); font-size: 10px; letter-spacing: .18em; }
-.about-hub strong { color: var(--text); font-size: 19px; font-weight: 750; letter-spacing: -.03em; }
-.about-hub span:last-child { color: var(--muted); font-size: 13px; line-height: 1.6; }
-
-/* ---------- contact ---------- */
+/* ------------------------------------------------------------------
+   04 · Contact
+   ------------------------------------------------------------------ */
 .about-contact {
+    padding-block: clamp(64px, 9vh, 112px);
+}
+
+.about-contact-inner {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: flex-end;
     justify-content: space-between;
-    gap: 28px;
+    gap: 36px;
 }
-.about-contact-note { margin: 16px 0 0; color: var(--text-body); font-size: 15px; line-height: 1.7; }
-.about-contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-.about-mail,
-.about-ghost {
+
+.about-contact h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: clamp(30px, 3.4vw, 50px);
+    font-weight: 800;
+    letter-spacing: -0.055em;
+    line-height: 1.1;
+}
+
+.about-contact-copy p {
+    margin: 16px 0 0;
+    color: var(--text-body);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.about-contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.about-link {
     display: inline-flex;
     align-items: center;
-    gap: 16px;
-    min-height: 52px;
-    padding: 12px 20px;
-    border: 1px solid var(--border);
-    border-radius: 5px;
+    gap: 12px;
+    color: var(--text-body);
+    font-size: 15px;
+    font-weight: 550;
+    letter-spacing: -0.01em;
     text-decoration: none;
-    font-size: 14px;
-    font-weight: 650;
-    transition: border-color .2s, background-color .2s, color .2s;
+    transition: color 0.16s ease;
 }
-.about-mail { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
-.about-mail:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
-.about-ghost { background: var(--surface); color: var(--text); }
-.about-ghost:hover { border-color: var(--accent); color: var(--accent-text); background: var(--accent-soft); }
 
-[data-theme="dark"] .about-mail { color: #0B1020; }
-[data-theme="dark"] .about-logo-frame { box-shadow: 0 24px 60px rgb(0 0 0 / 42%); }
+.about-link:hover { color: var(--accent-text); }
+.about-link:focus-visible { outline-offset: 4px; }
 
-/* ---------- responsive ---------- */
+.about-link-icon {
+    display: inline-flex;
+    flex: none;
+    color: var(--accent-text);
+}
+
+.about-link-icon svg {
+    display: block;
+    width: 20px;
+    height: 20px;
+}
+
+.about-link span:last-child { overflow-wrap: anywhere; }
+
+/* ------------------------------------------------------------------
+   Responsive
+   ------------------------------------------------------------------ */
+/* narrower desktops crop the wide artwork hard under `cover`; a shorter stage
+   keeps the wall beside the copy instead of the monitor's edge */
+@media (max-width: 1200px) and (min-aspect-ratio: 1 / 1) {
+    .about-hero { min-height: min(88svh, 720px); }
+
+    /* at this width `cover` crops most of the wall away, so the artwork would
+       sit under the title: let it fade in from the page background instead */
+    .about-hero-art {
+        -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.3) 34%, #000 62%);
+        mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.3) 34%, #000 62%);
+    }
+}
+
 @media (max-width: 1000px) {
-    .about-hero { gap: 32px; }
-    .about-story { grid-template-columns: 1fr; gap: 22px; }
+    .about-intro-inner { grid-template-columns: 1fr; align-items: start; gap: 24px; }
+    .about-intro-body p { max-width: 62ch; }
 }
+
 @media (max-width: 900px) {
-    .about-hero { grid-template-columns: 1fr; padding-block: 64px 56px; gap: 36px; }
-    .about-hero h1 { font-size: clamp(48px, 10vw, 76px); }
-    .about-visual { order: -1; }
-    .about-logo-frame { width: min(400px, 92%); }
-    .about-story, .about-hubs, .about-contact { padding-block: 44px 52px; }
-    .about-hub-grid { grid-template-columns: 1fr; }
+    .about-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .about-contact-inner { align-items: flex-start; flex-direction: column; }
 }
+
+@media (max-width: 760px), (max-aspect-ratio: 1 / 1) {
+    body.page-about {
+        --about-art: url("/assets/beyond-light-mobile.jpg?v=20261203-about");
+        /* short portrait viewports crop the tall art hard: anchor it to the top
+           so the calm wall (light) / sky (dark) stays behind the title */
+        --about-art-pos: 50% 0%;
+        --about-veil:
+            linear-gradient(180deg,
+                rgb(250 250 253 / 0.97) 0%,
+                rgb(250 250 253 / 0.9) 30%,
+                rgb(250 250 253 / 0.5) 42%,
+                rgb(250 250 253 / 0.12) 54%,
+                rgb(250 250 253 / 0) 62%),
+            linear-gradient(0deg, rgb(250 250 253) 0%, rgb(250 250 253 / 0) 12%);
+    }
+
+    html[data-theme="dark"] body.page-about {
+        --about-art: url("/assets/beyond-dark-mobile.jpg?v=20261203-about");
+        --about-art-pos: 50% 0%;
+        --about-veil:
+            linear-gradient(180deg,
+                rgb(11 16 32 / 0.93) 0%,
+                rgb(11 16 32 / 0.86) 30%,
+                rgb(11 16 32 / 0.52) 42%,
+                rgb(11 16 32 / 0.14) 54%,
+                rgb(11 16 32 / 0) 62%),
+            linear-gradient(0deg, rgb(11 16 32) 0%, rgb(11 16 32 / 0) 12%);
+    }
+
+    /* the tall artwork puts its subject low: the copy starts at the top and
+       the wash above it keeps the title clear of the room behind */
+    .about-hero {
+        align-items: flex-start;
+        min-height: min(94svh, 820px);
+        padding-top: calc(var(--about-hh) + 54px);
+    }
+
+    .about-hero h1 { font-size: clamp(34px, 6vw, 62px); }
+}
+
 @media (max-width: 650px) {
-    .about-hero { padding-block: 48px 44px; }
-    .about-hero h1 { margin-top: 26px; font-size: clamp(37px, 11.6vw, 62px); }
-    .about-lead { font-size: 15px; }
-    .about-hero-chips { margin-top: 22px; gap: 6px; }
-    .about-hero-chips li { font-size: 9px; padding: 5px 10px; letter-spacing: .12em; }
-    .about-contact-links { width: 100%; }
-    .about-mail, .about-ghost { flex: 1 1 100%; justify-content: space-between; }
+    body.page-about { --about-hh: 68px; }
+
+    .about-hero { min-height: min(94svh, 780px); }
+
+    .about-eyebrow { font-size: 9.5px; letter-spacing: 0.16em; }
+
+    .about-hero h1 {
+        margin-top: 20px;
+        font-size: clamp(30px, 8.2vw, 56px);
+        letter-spacing: -0.055em;
+    }
+
+    .about-hero-lede { margin-top: 22px; font-size: 15px; line-height: 1.65; }
+
+    .about-intro { padding-block: 60px 56px; }
+    .about-intro h2 { font-size: clamp(28px, 7.6vw, 40px); }
+    .about-intro-body p { font-size: 15.5px; line-height: 1.8; }
+    .about-intro-body .about-intro-note { font-size: 15px; }
+
+    .about-features { padding-block: 56px; }
+    .about-features h2 { margin-bottom: 32px; font-size: clamp(26px, 6.8vw, 36px); }
+    .about-feature-grid { gap: 34px 22px; }
+    .about-feature-icon svg { width: 26px; height: 26px; }
+    .about-feature h3 { margin-top: 14px; font-size: 15px; }
+    .about-feature p { font-size: 13px; line-height: 1.6; }
+
+    .about-contact { padding-block: 56px 64px; }
+    .about-contact h2 { font-size: clamp(28px, 7.4vw, 38px); }
+    .about-contact-copy p { font-size: 15px; }
+    .about-link { font-size: 14px; gap: 10px; }
+    .about-link-icon svg { width: 18px; height: 18px; }
 }
+
+/* very narrow phones: one column keeps each area's title readable */
+@media (max-width: 359px) {
+    .about-feature-grid { grid-template-columns: 1fr; gap: 30px; }
+    .about-feature p { max-width: 34ch; }
+    .about-hero h1 { font-size: 27px; }
+    .about-link { gap: 8px; font-size: 13px; }
+    .about-link-icon svg { width: 17px; height: 17px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
-    .about-hub { transition: none; }
-    .about-hub:hover { transform: none; }
+    .about-link { transition: none; }
 }
