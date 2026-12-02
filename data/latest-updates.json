@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-02T07:29:42.982Z",
+  "generated_at": "2026-12-02T13:09:56.927Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-05",
     "end": "2026-12-02",
     "days": 28
   },
-  "total_commits": 2073,
+  "total_commits": 2079,
   "active_repos": 36,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -159,10 +159,37 @@
     },
     {
       "date": "2026-12-02",
-      "count": 43
+      "count": 49
     }
   ],
   "commits": [
+    {
+      "sha": "cf10252ef76916f559fcd8ae9468a32489286f8c",
+      "short": "cf10252",
+      "repo": "news",
+      "repo_full": "HyangDan2/news",
+      "message": "Publish news batch",
+      "date": "2026-12-02T10:17:24Z",
+      "url": "https://github.com/HyangDan2/news/commit/cf10252ef76916f559fcd8ae9468a32489286f8c"
+    },
+    {
+      "sha": "8ed8282d4c8ced10c04fe479e2e94395ae16ec49",
+      "short": "8ed8282",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Update archive.json",
+      "date": "2026-12-02T09:54:32Z",
+      "url": "https://github.com/HyangDan2/humor/commit/8ed8282d4c8ced10c04fe479e2e94395ae16ec49"
+    },
+    {
+      "sha": "9d0946fcd589fe30567bbe8c55e4a42c6bef686b",
+      "short": "9d0946f",
+      "repo": "PKPilot0021",
+      "repo_full": "HyangDan2/PKPilot0021",
+      "message": "deploy(pages): deploy e33dd62 (LJÓMA V2.3 WebGL2 & PC Studio UX)",
+      "date": "2026-12-02T07:30:41Z",
+      "url": "https://github.com/HyangDan2/PKPilot0021/commit/9d0946fcd589fe30567bbe8c55e4a42c6bef686b"
+    },
     {
       "sha": "ce2f12a9b180d21153d90d634d1515972a556cc3",
       "short": "ce2f12a",
@@ -180,33 +207,6 @@
       "message": "WO-R33 WP-09: docs/r33 — release manifest, qualification report, platform matrix, limitations, guides, contracts, deployment/rollback, live evidence",
       "date": "2026-12-02T05:09:09Z",
       "url": "https://github.com/HyangDan2/AGPilot0005/commit/c0a933930fd72965b0710d7c215c8d2c76b657e5"
-    },
-    {
-      "sha": "6f4ae6aa6f3301f45c262a6d80ba848169fcf88e",
-      "short": "6f4ae6a",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "Update archive.json",
-      "date": "2026-12-02T05:04:20Z",
-      "url": "https://github.com/HyangDan2/humor/commit/6f4ae6aa6f3301f45c262a6d80ba848169fcf88e"
-    },
-    {
-      "sha": "a47761cf1c13d81df1d1f4f4b09658ab3cadd55e",
-      "short": "a47761c",
-      "repo": "AGPilot0006",
-      "repo_full": "HyangDan2/AGPilot0006",
-      "message": "tests: whitespace-insensitive text check for layout-rendered Office PDFs",
-      "date": "2026-12-02T04:55:48Z",
-      "url": "https://github.com/HyangDan2/AGPilot0006/commit/a47761cf1c13d81df1d1f4f4b09658ab3cadd55e"
-    },
-    {
-      "sha": "b083772addab290074f92207c489cee3952aadbb",
-      "short": "b083772",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "copy(us-markets): 12-02 마벨 매출 표기 31억 5,520만 달러로 정정 (KO·EN)",
-      "date": "2026-12-01T21:44:47Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/b083772addab290074f92207c489cee3952aadbb"
     }
   ]
 }
