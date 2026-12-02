@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-02T13:09:56.927Z",
+  "generated_at": "2026-12-02T19:32:42.641Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-05",
-    "end": "2026-12-02",
+    "start": "2026-11-06",
+    "end": "2026-12-03",
     "days": 28
   },
-  "total_commits": 2079,
+  "total_commits": 2102,
   "active_repos": 36,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -39,9 +39,9 @@
     "HyangDan2/PKPilot0018",
     "HyangDan2/PKPilot0019",
     "HyangDan2/PKPilot0021",
+    "HyangDan2/PKPilot0022",
     "HyangDan2/QDPilot0001",
     "HyangDan2/TechnicalHub",
-    "HyangDan2/VSPilot0029",
     "HyangDan2/WAPilot0001",
     "HyangDan2/diary",
     "HyangDan2/humor",
@@ -49,10 +49,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-05",
-      "count": 2
-    },
     {
       "date": "2026-11-06",
       "count": 2
@@ -159,10 +155,41 @@
     },
     {
       "date": "2026-12-02",
-      "count": 49
+      "count": 64
+    },
+    {
+      "date": "2026-12-03",
+      "count": 10
     }
   ],
   "commits": [
+    {
+      "sha": "9c4636e9423dc5b6f32778832a5486035b137e10",
+      "short": "9c4636e",
+      "repo": "HyangDan2.github.io",
+      "repo_full": "HyangDan2/HyangDan2.github.io",
+      "message": "feat(about): rebuild the About page as four quiet sections",
+      "date": "2026-12-02T19:32:06Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/9c4636e9423dc5b6f32778832a5486035b137e10"
+    },
+    {
+      "sha": "1911d63f10e3b7f20574fbed4712ff8d31d2a82f",
+      "short": "1911d63",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "docs: document one-time deployment and Gemini publication contract",
+      "date": "2026-12-02T19:29:01Z",
+      "url": "https://github.com/HyangDan2/humor/commit/1911d63f10e3b7f20574fbed4712ff8d31d2a82f"
+    },
+    {
+      "sha": "dfde5221542644cfdfc062b836b3aea86fc3541e",
+      "short": "dfde522",
+      "repo": "AGPilot0007",
+      "repo_full": "HyangDan2/AGPilot0007",
+      "message": "test(visibility): verify subjectMatteLensBlur gate in LensBlurOverlayPanel",
+      "date": "2026-12-02T13:13:39Z",
+      "url": "https://github.com/HyangDan2/AGPilot0007/commit/dfde5221542644cfdfc062b836b3aea86fc3541e"
+    },
     {
       "sha": "cf10252ef76916f559fcd8ae9468a32489286f8c",
       "short": "cf10252",
@@ -173,15 +200,6 @@
       "url": "https://github.com/HyangDan2/news/commit/cf10252ef76916f559fcd8ae9468a32489286f8c"
     },
     {
-      "sha": "8ed8282d4c8ced10c04fe479e2e94395ae16ec49",
-      "short": "8ed8282",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "Update archive.json",
-      "date": "2026-12-02T09:54:32Z",
-      "url": "https://github.com/HyangDan2/humor/commit/8ed8282d4c8ced10c04fe479e2e94395ae16ec49"
-    },
-    {
       "sha": "9d0946fcd589fe30567bbe8c55e4a42c6bef686b",
       "short": "9d0946f",
       "repo": "PKPilot0021",
@@ -189,24 +207,6 @@
       "message": "deploy(pages): deploy e33dd62 (LJÓMA V2.3 WebGL2 & PC Studio UX)",
       "date": "2026-12-02T07:30:41Z",
       "url": "https://github.com/HyangDan2/PKPilot0021/commit/9d0946fcd589fe30567bbe8c55e4a42c6bef686b"
-    },
-    {
-      "sha": "ce2f12a9b180d21153d90d634d1515972a556cc3",
-      "short": "ce2f12a",
-      "repo": "HyangDan2.github.io",
-      "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "chore(og): Web-HQ share card — Beyond Dimensions style (1200×630)",
-      "date": "2026-12-02T07:28:59Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/ce2f12a9b180d21153d90d634d1515972a556cc3"
-    },
-    {
-      "sha": "c0a933930fd72965b0710d7c215c8d2c76b657e5",
-      "short": "c0a9339",
-      "repo": "AGPilot0005",
-      "repo_full": "HyangDan2/AGPilot0005",
-      "message": "WO-R33 WP-09: docs/r33 — release manifest, qualification report, platform matrix, limitations, guides, contracts, deployment/rollback, live evidence",
-      "date": "2026-12-02T05:09:09Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/c0a933930fd72965b0710d7c215c8d2c76b657e5"
     }
   ]
 }
