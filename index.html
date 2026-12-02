@@ -29,12 +29,14 @@
     <link rel="stylesheet" href="/assets/hd2-share.css?v=20261124-share" />
     <script src="/assets/hd2-share.js?v=20261124-share" defer></script>
     <link rel="stylesheet" href="style.css?v=20261124-switch" />
+    <link rel="stylesheet" href="v3.css?v=20261202-v3" />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261116-softiris">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=20261116-softiris">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=20261116-softiris">
     <link rel="shortcut icon" href="favicon.ico?v=20261116-softiris">
     <script src="script.js?v=20261121-nav15" defer></script>
     <script src="latest-updates.js?v=20261123-updates" defer></script>
+    <script src="updates-drawer.js?v=20261202-v3" defer></script>
     <script src="visit-badge.js?v=20261120-visits" defer></script>
     <script src="https://hyangdan2.github.io/nav-catalog.js?v=20261128" defer></script>
     <script data-goatcounter="https://hd2lab.goatcounter.com/count"
@@ -189,70 +191,100 @@
         </nav>
     </aside>
 
-    <main id="main">
-        <section class="hero shell" aria-labelledby="welcome-title">
-            <div class="hero-copy">
-                <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>A space for what comes next</p>
-                <h1 id="welcome-title">Hello, World.<br><span>This is where<br>it begins.</span></h1>
-                <p class="hero-description">My own space on the internet.<br>The next 10 years — and even the next 50 —<br>start right here, right now.</p>
-            </div>
-            <div class="hero-visual" aria-hidden="true">
-                <img src="assets/hq-hero.svg" alt="" width="620" height="490">
-                <p>Ideas <span>+</span> Experiments <span>+</span> Possibilities</p>
-            </div>
-        </section>
+        <main id="main" class="v3-main">
+        <section class="v3-stage" aria-labelledby="welcome-title">
+            <div class="v3-art" role="img" aria-label="A lilac-haired developer at a sunlit desk, working in a code editor"></div>
+            <div class="v3-veil" aria-hidden="true"></div>
 
-        <section class="updates shell" id="updates" aria-labelledby="updates-title">
-            <div class="section-heading updates-heading">
-                <div>
-                    <p class="eyebrow">Latest Updates</p>
-                    <h2 id="updates-title">Recently built.</h2>
+            <div class="v3-top">
+                <h1 id="welcome-title">Welcome to<br><span class="v3-line">the <em>HD2Lab!</em></span></h1>
+                <p class="v3-lede">Hello, World❣️ Beyond Dimensions🌌</p>
+            </div>
+
+            <div class="v3-bottom">
+                <nav class="v3-hubs" aria-label="Jump to a hub">
+                    <a class="v3-hub is-featured" href="https://hyangdan2.github.io/ApplicationHub/">
+                        <span class="v3-hub-n">01 / APPS</span>
+                        <span class="v3-hub-name">Apps</span>
+                    </a>
+                    <a class="v3-hub" href="https://hyangdan2.github.io/GameHub/">
+                        <span class="v3-hub-n">02 / PLAY</span>
+                        <span class="v3-hub-name">Play</span>
+                    </a>
+                    <a class="v3-hub" href="https://hyangdan2.github.io/TechnicalHub/">
+                        <span class="v3-hub-n">03 / TECH</span>
+                        <span class="v3-hub-name">Tech</span>
+                    </a>
+                    <a class="v3-hub" href="https://hyangdan2.github.io/diary/">
+                        <span class="v3-hub-n">04 / DIARY</span>
+                        <span class="v3-hub-name">Diary</span>
+                    </a>
+                    <a class="v3-hub" href="https://hyangdan2.github.io/InformationHub/">
+                        <span class="v3-hub-n">05 / INFO</span>
+                        <span class="v3-hub-name">Info</span>
+                    </a>
+                </nav>
+
+                <div class="v3-foot">
+                    <span class="v3-foot-g">© 2026 HD2Lab</span>
+                    <span class="v3-sep" aria-hidden="true">·</span>
+                    <span class="visit-badge" data-visit-badge hidden>
+                        <svg class="visit-eye" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1.7 8S3.9 4.1 8 4.1 14.3 8 14.3 8 12.1 11.9 8 11.9 1.7 8 1.7 8Z"/><circle cx="8" cy="8" r="1.9"/></svg>
+                        <span>Today <b class="visit-num" data-visit-today>—</b></span>
+                        <span class="visit-sep" aria-hidden="true">·</span>
+                        <span>Total <b class="visit-num" data-visit-total>—</b></span>
+                    </span>
+                    <span class="v3-sep" aria-hidden="true">·</span>
+                    <span class="v3-foot-g"><a href="https://github.com/HyangDan2/HyangDan2.github.io" rel="noopener">GitHub <span aria-hidden="true">↗</span></a><span class="v3-sep" aria-hidden="true">·</span><a href="https://hyangdan2.github.io/about/">About</a><span class="v3-sep" aria-hidden="true">·</span><a href="https://hyangdan2.github.io/analysis.html">Analysis</a></span>
                 </div>
-                <a class="updates-live" href="https://github.com/HyangDan2" rel="noopener">Live GitHub Activity <span aria-hidden="true">·</span> @HyangDan2</a>
-            </div>
-            <div class="updates-panels">
-                <article class="updates-summary">
-                    <p class="updates-badge" data-update-badge hidden><span class="updates-dot" aria-hidden="true"></span><span data-update-badge-text>Active today</span></p>
-                    <p class="updates-total"><strong data-update-total>—</strong> commits</p>
-                    <p class="updates-repos">across <span data-update-repos>—</span> repositories</p>
-                    <p class="updates-label" data-update-label>Last 28 days</p>
-                    <div class="updates-heat" data-update-heat role="group" aria-label="Commits per day over the last 28 days"></div>
-                    <a class="updates-profile" href="https://github.com/HyangDan2" rel="noopener">github.com/HyangDan2</a>
-                </article>
-                <article class="updates-stream" aria-label="Latest commits by @HyangDan2">
-                    <p class="updates-stream-head"><span class="updates-prompt" aria-hidden="true">$</span> git log --all -n 5 --oneline</p>
-                    <ol class="updates-commits" data-update-commits>
-                        <li class="updates-empty">Loading recent commits…</li>
-                    </ol>
-                </article>
-            </div>
-        </section>
 
-        <section class="closing shell" aria-labelledby="closing-title">
-            <h2 id="closing-title">From here,<br><span>I build.</span></h2>
-            <div>
-                <p>Learn something new. Make something useful.<br>See where the next idea leads.</p>
-                <span class="closing-note">+ STAY CURIOUS &nbsp;&nbsp; + KEEP BUILDING &nbsp;&nbsp; + EXPLORE MORE</span>
+                <button class="updates-fab" id="updates-toggle" type="button" aria-haspopup="dialog" aria-controls="updates-drawer" aria-expanded="false">
+                    <span class="uf-dot" aria-hidden="true"></span>
+                    <span class="uf-label">Updates</span>
+                    <span class="uf-count" data-updates-count hidden>—</span>
+                </button>
+                <button class="hd2-share" id="share-toggle" type="button" aria-label="Share this page" title="Share this page">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5.5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="18.5" r="2.6"/><path d="M8.35 10.75 15.65 6.75"/><path d="M8.35 13.25 15.65 17.25"/></svg>
+                </button>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <div class="footer-inner shell">
-            <span>© 2026 HD2Lab</span>
-            <span>From here, I build.</span>
-            <span class="visit-badge" data-visit-badge hidden>
-                <svg class="visit-eye" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1.7 8S3.9 4.1 8 4.1 14.3 8 14.3 8 12.1 11.9 8 11.9 1.7 8 1.7 8Z"/><circle cx="8" cy="8" r="1.9"/></svg>
-                <span>Today <b class="visit-num" data-visit-today>—</b></span>
-                <span class="visit-sep" aria-hidden="true">·</span>
-                <span>Total <b class="visit-num" data-visit-total>—</b></span>
-            </span>
-            <a href="https://github.com/HyangDan2/HyangDan2.github.io">GitHub <span aria-hidden="true">↗</span></a>
-        </div>
-    </footer>
-    <button class="hd2-share" id="share-toggle" type="button" aria-label="Share this page" title="Share this page">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5.5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="18.5" r="2.6"/><path d="M8.35 10.75 15.65 6.75"/><path d="M8.35 13.25 15.65 17.25"/></svg>
-    </button>
+    <div class="updates-scrim" id="updates-scrim" hidden></div>
+    <aside class="updates-drawer" id="updates-drawer" role="dialog" aria-modal="true" aria-labelledby="updates-title" aria-hidden="true" inert>
+        <header class="ud-head">
+            <div>
+                <p class="ud-eyebrow"><span class="ud-eyebrow-dot" aria-hidden="true"></span>Latest Updates</p>
+                <h2 id="updates-title">Recently built.</h2>
+            </div>
+            <button class="ud-close" type="button" aria-label="Close updates">
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </button>
+        </header>
+
+        <section class="updates ud-updates" aria-label="Latest GitHub activity by @HyangDan2">
+            <div class="ud-stats">
+                <p class="updates-total"><strong data-update-total>—</strong><span>commits</span></p>
+                <p class="updates-repos">across <span data-update-repos>—</span> repositories</p>
+            </div>
+
+            <div class="ud-live-row">
+                <p class="updates-badge" data-update-badge hidden><span class="updates-dot" aria-hidden="true"></span><span data-update-badge-text>Active today</span></p>
+                <a class="ud-live" href="https://github.com/HyangDan2" rel="noopener">@HyangDan2 <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <p class="updates-label" data-update-label>Last 28 days</p>
+            <div class="updates-heat" data-update-heat role="group" aria-label="Commits per day over the last 28 days"></div>
+
+            <p class="updates-stream-head"><span class="updates-prompt" aria-hidden="true">$</span>git log --all -n 5 --oneline</p>
+            <ol class="updates-commits" data-update-commits>
+                <li class="updates-empty">Loading recent commits…</li>
+            </ol>
+
+            <a class="updates-profile" href="https://github.com/HyangDan2" rel="noopener">github.com/HyangDan2 <span aria-hidden="true">↗</span></a>
+        </section>
+    </aside>
+
     <div class="hd2-share-toast" id="share-toast" role="status" aria-live="polite"></div>
 </body>
 </html>
