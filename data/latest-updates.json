@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-01T05:54:48.972Z",
+  "generated_at": "2026-12-02T06:23:51.338Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-04",
-    "end": "2026-12-01",
+    "start": "2026-11-05",
+    "end": "2026-12-02",
     "days": 28
   },
-  "total_commits": 1994,
+  "total_commits": 2072,
   "active_repos": 36,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -49,10 +49,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-04",
-      "count": 0
-    },
     {
       "date": "2026-11-05",
       "count": 2
@@ -135,7 +131,7 @@
     },
     {
       "date": "2026-11-25",
-      "count": 118
+      "count": 114
     },
     {
       "date": "2026-11-26",
@@ -159,54 +155,58 @@
     },
     {
       "date": "2026-12-01",
-      "count": 87
+      "count": 127
+    },
+    {
+      "date": "2026-12-02",
+      "count": 42
     }
   ],
   "commits": [
     {
-      "sha": "0a684871500a5054e4d55840472980304291c9a9",
-      "short": "0a68487",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "Publish index.html",
-      "date": "2026-12-01T05:54:08Z",
-      "url": "https://github.com/HyangDan2/humor/commit/0a684871500a5054e4d55840472980304291c9a9"
+      "sha": "d733a392566eec5d47162e3d9e130a4c6d0af55e",
+      "short": "d733a39",
+      "repo": "HyangDan2.github.io",
+      "repo_full": "HyangDan2/HyangDan2.github.io",
+      "message": "feat(web-hq): v3 simple landing — one-screen stage, hub strip, Updates drawer",
+      "date": "2026-12-02T06:23:09Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/d733a392566eec5d47162e3d9e130a4c6d0af55e"
     },
     {
-      "sha": "1ac361b37a04b10db652d1c3e582e0b40337a2e3",
-      "short": "1ac361b",
+      "sha": "c0a933930fd72965b0710d7c215c8d2c76b657e5",
+      "short": "c0a9339",
       "repo": "AGPilot0005",
       "repo_full": "HyangDan2/AGPilot0005",
-      "message": "WO-R3.2: Windows fixes found by windows-latest CI",
-      "date": "2026-12-01T05:32:57Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/1ac361b37a04b10db652d1c3e582e0b40337a2e3"
+      "message": "WO-R33 WP-09: docs/r33 — release manifest, qualification report, platform matrix, limitations, guides, contracts, deployment/rollback, live evidence",
+      "date": "2026-12-02T05:09:09Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/c0a933930fd72965b0710d7c215c8d2c76b657e5"
     },
     {
-      "sha": "2135e6465be716a6be3e7c2ff512e6c4d5a8bdcd",
-      "short": "2135e64",
+      "sha": "6f4ae6aa6f3301f45c262a6d80ba848169fcf88e",
+      "short": "6f4ae6a",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Update archive.json",
+      "date": "2026-12-02T05:04:20Z",
+      "url": "https://github.com/HyangDan2/humor/commit/6f4ae6aa6f3301f45c262a6d80ba848169fcf88e"
+    },
+    {
+      "sha": "a47761cf1c13d81df1d1f4f4b09658ab3cadd55e",
+      "short": "a47761c",
       "repo": "AGPilot0006",
       "repo_full": "HyangDan2/AGPilot0006",
-      "message": "WO-R3.2: tzdata dependency (zoneinfo has no system database on Windows)",
-      "date": "2026-12-01T05:31:25Z",
-      "url": "https://github.com/HyangDan2/AGPilot0006/commit/2135e6465be716a6be3e7c2ff512e6c4d5a8bdcd"
+      "message": "tests: whitespace-insensitive text check for layout-rendered Office PDFs",
+      "date": "2026-12-02T04:55:48Z",
+      "url": "https://github.com/HyangDan2/AGPilot0006/commit/a47761cf1c13d81df1d1f4f4b09658ab3cadd55e"
     },
     {
-      "sha": "4e8da4fe3a0d18b64e90b9ec475ed20efa275af6",
-      "short": "4e8da4f",
-      "repo": "ADOP0002",
-      "repo_full": "HyangDan2/ADOP0002",
-      "message": "refactor: CRUD completion & Workspace UX (WO-01~06, UAT Gate 1~10)",
-      "date": "2026-12-01T04:31:45Z",
-      "url": "https://github.com/HyangDan2/ADOP0002/commit/4e8da4fe3a0d18b64e90b9ec475ed20efa275af6"
-    },
-    {
-      "sha": "6430abafde25795ab9307077d3dd8b82ecf2cda5",
-      "short": "6430aba",
-      "repo": "ADOP0001",
-      "repo_full": "HyangDan2/ADOP0001",
-      "message": "fix(wo-uat-04): keep the project approval identity identical at send time",
-      "date": "2026-12-01T03:53:34Z",
-      "url": "https://github.com/HyangDan2/ADOP0001/commit/6430abafde25795ab9307077d3dd8b82ecf2cda5"
+      "sha": "b083772addab290074f92207c489cee3952aadbb",
+      "short": "b083772",
+      "repo": "InformationHub",
+      "repo_full": "HyangDan2/InformationHub",
+      "message": "copy(us-markets): 12-02 마벨 매출 표기 31억 5,520만 달러로 정정 (KO·EN)",
+      "date": "2026-12-01T21:44:47Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/b083772addab290074f92207c489cee3952aadbb"
     }
   ]
 }
