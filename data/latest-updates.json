@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-02T19:32:42.641Z",
+  "generated_at": "2026-12-03T17:22:38.726Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03",
+    "start": "2026-11-07",
+    "end": "2026-12-04",
     "days": 28
   },
-  "total_commits": 2102,
+  "total_commits": 2154,
   "active_repos": 36,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -49,10 +49,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-06",
-      "count": 2
-    },
     {
       "date": "2026-11-07",
       "count": 10
@@ -159,54 +155,58 @@
     },
     {
       "date": "2026-12-03",
-      "count": 10
+      "count": 64
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0
     }
   ],
   "commits": [
     {
-      "sha": "9c4636e9423dc5b6f32778832a5486035b137e10",
-      "short": "9c4636e",
-      "repo": "HyangDan2.github.io",
-      "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "feat(about): rebuild the About page as four quiet sections",
-      "date": "2026-12-02T19:32:06Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/9c4636e9423dc5b6f32778832a5486035b137e10"
+      "sha": "aea867e9c325ea2213be90fedf1c17974b56a5d6",
+      "short": "aea867e",
+      "repo": "InformationHub",
+      "repo_full": "HyangDan2/InformationHub",
+      "message": "feat(china-ai): 12-03 ChinaAI 데일리·SMIC 스포트라이트 발행 (KO·EN)",
+      "date": "2026-12-03T10:02:55Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/aea867e9c325ea2213be90fedf1c17974b56a5d6"
     },
     {
-      "sha": "1911d63f10e3b7f20574fbed4712ff8d31d2a82f",
-      "short": "1911d63",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "docs: document one-time deployment and Gemini publication contract",
-      "date": "2026-12-02T19:29:01Z",
-      "url": "https://github.com/HyangDan2/humor/commit/1911d63f10e3b7f20574fbed4712ff8d31d2a82f"
-    },
-    {
-      "sha": "dfde5221542644cfdfc062b836b3aea86fc3541e",
-      "short": "dfde522",
-      "repo": "AGPilot0007",
-      "repo_full": "HyangDan2/AGPilot0007",
-      "message": "test(visibility): verify subjectMatteLensBlur gate in LensBlurOverlayPanel",
-      "date": "2026-12-02T13:13:39Z",
-      "url": "https://github.com/HyangDan2/AGPilot0007/commit/dfde5221542644cfdfc062b836b3aea86fc3541e"
-    },
-    {
-      "sha": "cf10252ef76916f559fcd8ae9468a32489286f8c",
-      "short": "cf10252",
+      "sha": "3a9514bf90cd23b189b1b60f801c1109abcb5157",
+      "short": "3a9514b",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-02T10:17:24Z",
-      "url": "https://github.com/HyangDan2/news/commit/cf10252ef76916f559fcd8ae9468a32489286f8c"
+      "date": "2026-12-03T09:47:18Z",
+      "url": "https://github.com/HyangDan2/news/commit/3a9514bf90cd23b189b1b60f801c1109abcb5157"
     },
     {
-      "sha": "9d0946fcd589fe30567bbe8c55e4a42c6bef686b",
-      "short": "9d0946f",
+      "sha": "6ad9a780949e2c2c62143cc8850c7713237a580a",
+      "short": "6ad9a78",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Update archive.json",
+      "date": "2026-12-03T09:34:42Z",
+      "url": "https://github.com/HyangDan2/humor/commit/6ad9a780949e2c2c62143cc8850c7713237a580a"
+    },
+    {
+      "sha": "ad4b3a36dda1316a198f502d628f8c4329eedd24",
+      "short": "ad4b3a3",
       "repo": "PKPilot0021",
       "repo_full": "HyangDan2/PKPilot0021",
-      "message": "deploy(pages): deploy e33dd62 (LJÓMA V2.3 WebGL2 & PC Studio UX)",
-      "date": "2026-12-02T07:30:41Z",
-      "url": "https://github.com/HyangDan2/PKPilot0021/commit/9d0946fcd589fe30567bbe8c55e4a42c6bef686b"
+      "message": "deploy(pages): deploy f33c1dd (AE Audio Spectrum transparent overlay)",
+      "date": "2026-12-03T06:47:47Z",
+      "url": "https://github.com/HyangDan2/PKPilot0021/commit/ad4b3a36dda1316a198f502d628f8c4329eedd24"
+    },
+    {
+      "sha": "0a4eab29e5f1224208831ca69073b8481de7b9e2",
+      "short": "0a4eab2",
+      "repo": "PKPilot0022",
+      "repo_full": "HyangDan2/PKPilot0022",
+      "message": "docs(r2-cad): final bundle size for CP4-CP6",
+      "date": "2026-12-03T06:11:49Z",
+      "url": "https://github.com/HyangDan2/PKPilot0022/commit/0a4eab29e5f1224208831ca69073b8481de7b9e2"
     }
   ]
 }
