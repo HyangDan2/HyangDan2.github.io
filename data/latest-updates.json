@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-04T22:37:48.293Z",
+  "generated_at": "2026-12-05T02:47:29.472Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-08",
     "end": "2026-12-05",
     "days": 28
   },
-  "total_commits": 2195,
-  "active_repos": 36,
+  "total_commits": 2214,
+  "active_repos": 38,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -40,7 +40,9 @@
     "HyangDan2/PKPilot0019",
     "HyangDan2/PKPilot0021",
     "HyangDan2/PKPilot0022",
+    "HyangDan2/PKPilot0023",
     "HyangDan2/QDPilot0001",
+    "HyangDan2/Research-Hub",
     "HyangDan2/TechnicalHub",
     "HyangDan2/WAPilot0001",
     "HyangDan2/diary",
@@ -155,58 +157,58 @@
     },
     {
       "date": "2026-12-04",
-      "count": 55
+      "count": 57
     },
     {
       "date": "2026-12-05",
-      "count": 3
+      "count": 20
     }
   ],
   "commits": [
     {
-      "sha": "0c965429b7ce00e5fa17a90ce7e63f6fa2488f77",
-      "short": "0c96542",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "feat(us-markets): 12-05 US Markets 데일리·ORCL 스포트라이트 발행 (KO·EN)",
-      "date": "2026-12-04T21:38:24Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/0c965429b7ce00e5fa17a90ce7e63f6fa2488f77"
-    },
-    {
-      "sha": "6f5354328dad674dbc507b6c4a51b4a577cabdff",
-      "short": "6f53543",
-      "repo": "news",
-      "repo_full": "HyangDan2/news",
-      "message": "Publish news batch",
-      "date": "2026-12-04T21:17:29Z",
-      "url": "https://github.com/HyangDan2/news/commit/6f5354328dad674dbc507b6c4a51b4a577cabdff"
-    },
-    {
-      "sha": "a8ff63448a2fb6d6730960b7a29d0e0ea5240396",
-      "short": "a8ff634",
+      "sha": "6e5954159ea88e8e33d2a4f163a1c49351e8b34c",
+      "short": "6e59541",
       "repo": "HyangDan2.github.io",
       "repo_full": "HyangDan2/HyangDan2.github.io",
       "message": "feat(nav): link Research Hub from the Web-HQ navigation",
-      "date": "2026-12-04T15:34:21Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/a8ff63448a2fb6d6730960b7a29d0e0ea5240396"
+      "date": "2026-12-05T02:46:54Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/6e5954159ea88e8e33d2a4f163a1c49351e8b34c"
     },
     {
-      "sha": "765bb5688e54b8ae608f3105a549496fc9358cfa",
-      "short": "765bb56",
-      "repo": "PKPilot0022",
-      "repo_full": "HyangDan2/PKPilot0022",
-      "message": "docs(r2.1): record the CP5~CP7 commit SHA and PR #4 in the final QA report",
-      "date": "2026-12-04T14:56:28Z",
-      "url": "https://github.com/HyangDan2/PKPilot0022/commit/765bb5688e54b8ae608f3105a549496fc9358cfa"
+      "sha": "4da261a4ab7e154022b43d222f7286ddaf6c870d",
+      "short": "4da261a",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "fix(tables): contain sticky table headers so the page never scrolls",
+      "date": "2026-12-05T02:42:09Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/4da261a4ab7e154022b43d222f7286ddaf6c870d"
     },
     {
-      "sha": "bf0aa6f01f8bb0c260f93dc5ae1f7401290d8aab",
-      "short": "bf0aa6f",
-      "repo": "PKPilot0021",
-      "repo_full": "HyangDan2/PKPilot0021",
-      "message": "deploy(pages): deploy a89352b (LJÓMA V2.4 final correction — AE engine wiring, ring mapping, bounds, colour)",
-      "date": "2026-12-04T14:49:23Z",
-      "url": "https://github.com/HyangDan2/PKPilot0021/commit/bf0aa6f01f8bb0c260f93dc5ae1f7401290d8aab"
+      "sha": "cd035a966154fd4b406d55a91bc68feed44453a1",
+      "short": "cd035a9",
+      "repo": "AGPilot0007",
+      "repo_full": "HyangDan2/AGPilot0007",
+      "message": "fix(hf-04): keep the create-mask buttons disabled at the layer limit on every layout; note photo provenance in the UAT doc",
+      "date": "2026-12-05T01:04:59Z",
+      "url": "https://github.com/HyangDan2/AGPilot0007/commit/cd035a966154fd4b406d55a91bc68feed44453a1"
+    },
+    {
+      "sha": "728138342e02892035c4aad50126fc80e4985cfa",
+      "short": "7281383",
+      "repo": "PKPilot0023",
+      "repo_full": "HyangDan2/PKPilot0023",
+      "message": "docs: record the blocked push and the remaining user-side Pages steps",
+      "date": "2026-12-05T00:26:13Z",
+      "url": "https://github.com/HyangDan2/PKPilot0023/commit/728138342e02892035c4aad50126fc80e4985cfa"
+    },
+    {
+      "sha": "8d3f5a3de136c6426030cdc5f74ba5c29f3a4844",
+      "short": "8d3f5a3",
+      "repo": "AGPilot0005",
+      "repo_full": "HyangDan2/AGPilot0005",
+      "message": "Recover grounded synthesis with scoped evidence distillation",
+      "date": "2026-12-04T23:38:37Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/8d3f5a3de136c6426030cdc5f74ba5c29f3a4844"
     }
   ]
 }
