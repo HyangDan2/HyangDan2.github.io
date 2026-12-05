@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-05T02:47:29.472Z",
+  "generated_at": "2026-12-05T22:23:38.843Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-08",
-    "end": "2026-12-05",
+    "start": "2026-11-09",
+    "end": "2026-12-06",
     "days": 28
   },
-  "total_commits": 2214,
-  "active_repos": 38,
+  "total_commits": 2242,
+  "active_repos": 39,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -41,6 +41,7 @@
     "HyangDan2/PKPilot0021",
     "HyangDan2/PKPilot0022",
     "HyangDan2/PKPilot0023",
+    "HyangDan2/PKPilot0024",
     "HyangDan2/QDPilot0001",
     "HyangDan2/Research-Hub",
     "HyangDan2/TechnicalHub",
@@ -51,10 +52,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-08",
-      "count": 24
-    },
     {
       "date": "2026-11-09",
       "count": 19
@@ -161,54 +158,58 @@
     },
     {
       "date": "2026-12-05",
-      "count": 20
+      "count": 71
+    },
+    {
+      "date": "2026-12-06",
+      "count": 1
     }
   ],
   "commits": [
     {
-      "sha": "6e5954159ea88e8e33d2a4f163a1c49351e8b34c",
-      "short": "6e59541",
-      "repo": "HyangDan2.github.io",
-      "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "feat(nav): link Research Hub from the Web-HQ navigation",
-      "date": "2026-12-05T02:46:54Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/6e5954159ea88e8e33d2a4f163a1c49351e8b34c"
+      "sha": "c50462be5d825449f6704f5c505527df152113a5",
+      "short": "c50462b",
+      "repo": "news",
+      "repo_full": "HyangDan2/news",
+      "message": "Publish news batch",
+      "date": "2026-12-05T21:27:10Z",
+      "url": "https://github.com/HyangDan2/news/commit/c50462be5d825449f6704f5c505527df152113a5"
     },
     {
-      "sha": "4da261a4ab7e154022b43d222f7286ddaf6c870d",
-      "short": "4da261a",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "fix(tables): contain sticky table headers so the page never scrolls",
-      "date": "2026-12-05T02:42:09Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/4da261a4ab7e154022b43d222f7286ddaf6c870d"
+      "sha": "3fb11fbc697b44fd15d0a89d06f20283510718aa",
+      "short": "3fb11fb",
+      "repo": "PKPilot0021",
+      "repo_full": "HyangDan2/PKPilot0021",
+      "message": "test(v3-qa): measure mobile frame rate and heap in the same run",
+      "date": "2026-12-05T13:40:36Z",
+      "url": "https://github.com/HyangDan2/PKPilot0021/commit/3fb11fbc697b44fd15d0a89d06f20283510718aa"
     },
     {
-      "sha": "cd035a966154fd4b406d55a91bc68feed44453a1",
-      "short": "cd035a9",
-      "repo": "AGPilot0007",
-      "repo_full": "HyangDan2/AGPilot0007",
-      "message": "fix(hf-04): keep the create-mask buttons disabled at the layer limit on every layout; note photo provenance in the UAT doc",
-      "date": "2026-12-05T01:04:59Z",
-      "url": "https://github.com/HyangDan2/AGPilot0007/commit/cd035a966154fd4b406d55a91bc68feed44453a1"
+      "sha": "cfac69d68d60fdc14254a04423c85323342dd054",
+      "short": "cfac69d",
+      "repo": "diary",
+      "repo_full": "HyangDan2/diary",
+      "message": "post: HD2AI R3 — three devlog posts (R3.1 to R3.4, 2026-12-05)",
+      "date": "2026-12-05T13:21:49Z",
+      "url": "https://github.com/HyangDan2/diary/commit/cfac69d68d60fdc14254a04423c85323342dd054"
     },
     {
-      "sha": "728138342e02892035c4aad50126fc80e4985cfa",
-      "short": "7281383",
-      "repo": "PKPilot0023",
-      "repo_full": "HyangDan2/PKPilot0023",
-      "message": "docs: record the blocked push and the remaining user-side Pages steps",
-      "date": "2026-12-05T00:26:13Z",
-      "url": "https://github.com/HyangDan2/PKPilot0023/commit/728138342e02892035c4aad50126fc80e4985cfa"
-    },
-    {
-      "sha": "8d3f5a3de136c6426030cdc5f74ba5c29f3a4844",
-      "short": "8d3f5a3",
+      "sha": "4a6215994effaf225872710c34a17830387c1664",
+      "short": "4a62159",
       "repo": "AGPilot0005",
       "repo_full": "HyangDan2/AGPilot0005",
-      "message": "Recover grounded synthesis with scoped evidence distillation",
-      "date": "2026-12-04T23:38:37Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/8d3f5a3de136c6426030cdc5f74ba5c29f3a4844"
+      "message": "Pin semantic orchestration runtime and evidence identities",
+      "date": "2026-12-05T13:04:24Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/4a6215994effaf225872710c34a17830387c1664"
+    },
+    {
+      "sha": "d10136f7fad8ca76faefe4c3598c15737e2ec28d",
+      "short": "d10136f",
+      "repo": "PKPilot0024",
+      "repo_full": "HyangDan2/PKPilot0024",
+      "message": "Add GitHub Actions workflow for GitHub Pages deployment",
+      "date": "2026-12-05T12:05:38Z",
+      "url": "https://github.com/HyangDan2/PKPilot0024/commit/d10136f7fad8ca76faefe4c3598c15737e2ec28d"
     }
   ]
 }
