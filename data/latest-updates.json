@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-05T22:23:38.843Z",
+  "generated_at": "2026-12-08T04:29:33.016Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-09",
-    "end": "2026-12-06",
+    "start": "2026-11-11",
+    "end": "2026-12-08",
     "days": 28
   },
-  "total_commits": 2242,
+  "total_commits": 2366,
   "active_repos": 39,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -52,14 +52,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-09",
-      "count": 19
-    },
-    {
-      "date": "2026-11-10",
-      "count": 46
-    },
     {
       "date": "2026-11-11",
       "count": 20
@@ -158,58 +150,66 @@
     },
     {
       "date": "2026-12-05",
-      "count": 71
+      "count": 70
     },
     {
       "date": "2026-12-06",
-      "count": 1
+      "count": 74
+    },
+    {
+      "date": "2026-12-07",
+      "count": 64
+    },
+    {
+      "date": "2026-12-08",
+      "count": 53
     }
   ],
   "commits": [
     {
-      "sha": "c50462be5d825449f6704f5c505527df152113a5",
-      "short": "c50462b",
-      "repo": "news",
-      "repo_full": "HyangDan2/news",
-      "message": "Publish news batch",
-      "date": "2026-12-05T21:27:10Z",
-      "url": "https://github.com/HyangDan2/news/commit/c50462be5d825449f6704f5c505527df152113a5"
-    },
-    {
-      "sha": "3fb11fbc697b44fd15d0a89d06f20283510718aa",
-      "short": "3fb11fb",
+      "sha": "c33d84d2332eb12692fbfd46ce38b89b0f2498d9",
+      "short": "c33d84d",
       "repo": "PKPilot0021",
       "repo_full": "HyangDan2/PKPilot0021",
-      "message": "test(v3-qa): measure mobile frame rate and heap in the same run",
-      "date": "2026-12-05T13:40:36Z",
-      "url": "https://github.com/HyangDan2/PKPilot0021/commit/3fb11fbc697b44fd15d0a89d06f20283510718aa"
+      "message": "Deploy LJÓMA Lyrics Integration (209be52) to isolated beta preview only",
+      "date": "2026-12-08T04:28:47Z",
+      "url": "https://github.com/HyangDan2/PKPilot0021/commit/c33d84d2332eb12692fbfd46ce38b89b0f2498d9"
     },
     {
-      "sha": "cfac69d68d60fdc14254a04423c85323342dd054",
-      "short": "cfac69d",
-      "repo": "diary",
-      "repo_full": "HyangDan2/diary",
-      "message": "post: HD2AI R3 — three devlog posts (R3.1 to R3.4, 2026-12-05)",
-      "date": "2026-12-05T13:21:49Z",
-      "url": "https://github.com/HyangDan2/diary/commit/cfac69d68d60fdc14254a04423c85323342dd054"
+      "sha": "814b829e705bf99191b5e9426bae96a1e7f8af43",
+      "short": "814b829",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Schedule crawl_humor with non-peak dual cron slots and 90m freshness guard",
+      "date": "2026-12-08T04:17:12Z",
+      "url": "https://github.com/HyangDan2/humor/commit/814b829e705bf99191b5e9426bae96a1e7f8af43"
     },
     {
-      "sha": "4a6215994effaf225872710c34a17830387c1664",
-      "short": "4a62159",
-      "repo": "AGPilot0005",
-      "repo_full": "HyangDan2/AGPilot0005",
-      "message": "Pin semantic orchestration runtime and evidence identities",
-      "date": "2026-12-05T13:04:24Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/4a6215994effaf225872710c34a17830387c1664"
+      "sha": "0b07ce3a74ba07aba36f95ec59d2402946063c3f",
+      "short": "0b07ce3",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "evidence(b01-int01): INT-01 incoming inspection and INT-02 runtime baseline",
+      "date": "2026-12-08T03:41:30Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/0b07ce3a74ba07aba36f95ec59d2402946063c3f"
     },
     {
-      "sha": "d10136f7fad8ca76faefe4c3598c15737e2ec28d",
-      "short": "d10136f",
-      "repo": "PKPilot0024",
-      "repo_full": "HyangDan2/PKPilot0024",
-      "message": "Add GitHub Actions workflow for GitHub Pages deployment",
-      "date": "2026-12-05T12:05:38Z",
-      "url": "https://github.com/HyangDan2/PKPilot0024/commit/d10136f7fad8ca76faefe4c3598c15737e2ec28d"
+      "sha": "de67c1c32ecb0b4ad66848fcd841bb609872e291",
+      "short": "de67c1c",
+      "repo": "PKPilot0018",
+      "repo_full": "HyangDan2/PKPilot0018",
+      "message": "Guide the optical tutorial and infer new worksheet column types",
+      "date": "2026-12-08T01:17:58Z",
+      "url": "https://github.com/HyangDan2/PKPilot0018/commit/de67c1c32ecb0b4ad66848fcd841bb609872e291"
+    },
+    {
+      "sha": "eb4b4b017d89597e662ff5dd38eb5c89899d8119",
+      "short": "eb4b4b0",
+      "repo": "InformationHub",
+      "repo_full": "HyangDan2/InformationHub",
+      "message": "copy(china-ai): 12-07 데일리 중정지수 표기 정리",
+      "date": "2026-12-07T23:30:37Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/eb4b4b017d89597e662ff5dd38eb5c89899d8119"
     }
   ]
 }
