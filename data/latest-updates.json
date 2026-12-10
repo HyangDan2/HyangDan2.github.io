@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-10T05:49:54.418Z",
+  "generated_at": "2026-12-10T08:40:26.769Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-13",
     "end": "2026-12-10",
     "days": 28
   },
-  "total_commits": 2442,
-  "active_repos": 41,
+  "total_commits": 2464,
+  "active_repos": 43,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -20,6 +20,7 @@
     "HyangDan2/ApplicationHub",
     "HyangDan2/CDXPilot0005",
     "HyangDan2/Contents-Hub",
+    "HyangDan2/EDPilot0001",
     "HyangDan2/GameHub",
     "HyangDan2/HD2Launcher",
     "HyangDan2/HyangDan2",
@@ -48,6 +49,7 @@
     "HyangDan2/Research-Hub",
     "HyangDan2/TechnicalHub",
     "HyangDan2/WAPilot0001",
+    "HyangDan2/WTPilot0001",
     "HyangDan2/diary",
     "HyangDan2/humor",
     "HyangDan2/news"
@@ -164,54 +166,54 @@
     },
     {
       "date": "2026-12-10",
-      "count": 69
+      "count": 91
     }
   ],
   "commits": [
     {
-      "sha": "371dc1a0eb83633761f75db273ef125e1d82ff76",
-      "short": "371dc1a",
-      "repo": "PKPilot0021",
-      "repo_full": "HyangDan2/PKPilot0021",
-      "message": "chore(brand): og:image 공유 카드 추가(다크)",
-      "date": "2026-12-10T05:21:58Z",
-      "url": "https://github.com/HyangDan2/PKPilot0021/commit/371dc1a0eb83633761f75db273ef125e1d82ff76"
+      "sha": "8f93c1620ce6dda81fc6fced0efea56ab9a7641f",
+      "short": "8f93c16",
+      "repo": "TechnicalHub",
+      "repo_full": "HyangDan2/TechnicalHub",
+      "message": "chore(brand): HD2Lab 표기·title 브랜드 정렬",
+      "date": "2026-12-10T08:40:19Z",
+      "url": "https://github.com/HyangDan2/TechnicalHub/commit/8f93c1620ce6dda81fc6fced0efea56ab9a7641f"
     },
     {
-      "sha": "5a460c36e5f5511f40780553a246a6543b024e47",
-      "short": "5a460c3",
-      "repo": "QDPilot0001",
-      "repo_full": "HyangDan2/QDPilot0001",
-      "message": "chore(brand): HD2Lab 표기·테마 키 hd2-theme·캐논 글꼴",
-      "date": "2026-12-10T05:18:34Z",
-      "url": "https://github.com/HyangDan2/QDPilot0001/commit/5a460c36e5f5511f40780553a246a6543b024e47"
+      "sha": "4c9be3a93d63936ae94ec83787114d4f89886f70",
+      "short": "4c9be3a",
+      "repo": "GameHub",
+      "repo_full": "HyangDan2/GameHub",
+      "message": "chore(brand): HD2Lab 표기·title 브랜드 정렬",
+      "date": "2026-12-10T08:40:13Z",
+      "url": "https://github.com/HyangDan2/GameHub/commit/4c9be3a93d63936ae94ec83787114d4f89886f70"
     },
     {
-      "sha": "c7fb1c92ef571bfba5e98b8e43f49382a795e35f",
-      "short": "c7fb1c9",
-      "repo": "AGPilot0007",
-      "repo_full": "HyangDan2/AGPilot0007",
-      "message": "chore(brand): 캐논 글꼴 스택",
-      "date": "2026-12-10T05:17:01Z",
-      "url": "https://github.com/HyangDan2/AGPilot0007/commit/c7fb1c92ef571bfba5e98b8e43f49382a795e35f"
+      "sha": "1dd8a62659d085cb19fa2fa999c85130adc39daa",
+      "short": "1dd8a62",
+      "repo": "ApplicationHub",
+      "repo_full": "HyangDan2/ApplicationHub",
+      "message": "chore(brand): HD2Lab 표기·title 브랜드 정렬",
+      "date": "2026-12-10T08:40:08Z",
+      "url": "https://github.com/HyangDan2/ApplicationHub/commit/1dd8a62659d085cb19fa2fa999c85130adc39daa"
     },
     {
-      "sha": "cd58443de0a944fed158bfac728eaf4496544843",
-      "short": "cd58443",
-      "repo": "AGPilot0006",
-      "repo_full": "HyangDan2/AGPilot0006",
-      "message": "chore(brand): 첫 페인트 테마 부트스트랩, 캐논 글꼴",
-      "date": "2026-12-10T05:12:33Z",
-      "url": "https://github.com/HyangDan2/AGPilot0006/commit/cd58443de0a944fed158bfac728eaf4496544843"
+      "sha": "c793f6efa9c88e651dfbde92b9093c3a3f6a93c0",
+      "short": "c793f6e",
+      "repo": "PKPilot0022",
+      "repo_full": "HyangDan2/PKPilot0022",
+      "message": "chore(brand): pre-paint theme bootstrap, canonical font stack, shared hd2-theme key",
+      "date": "2026-12-10T08:40:03Z",
+      "url": "https://github.com/HyangDan2/PKPilot0022/commit/c793f6efa9c88e651dfbde92b9093c3a3f6a93c0"
     },
     {
-      "sha": "db7c7f1e6f60c615c014fd9ddb1ca9f22295fbd4",
-      "short": "db7c7f1",
-      "repo": "AGPilot0005",
-      "repo_full": "HyangDan2/AGPilot0005",
-      "message": "chore(brand): title/og 브랜드 정리, share 카드, 캐논 글꼴",
-      "date": "2026-12-10T05:12:00Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/db7c7f1e6f60c615c014fd9ddb1ca9f22295fbd4"
+      "sha": "b6e72698fe6294a7e6bdb96cf6d86f381cbc8744",
+      "short": "b6e7269",
+      "repo": "PKPilot0013",
+      "repo_full": "HyangDan2/PKPilot0013",
+      "message": "chore(brand): pre-paint theme bootstrap, canonical font stack, shared hd2-theme key",
+      "date": "2026-12-10T08:39:53Z",
+      "url": "https://github.com/HyangDan2/PKPilot0013/commit/b6e72698fe6294a7e6bdb96cf6d86f381cbc8744"
     }
   ]
 }
