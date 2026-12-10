@@ -1,7 +1,7 @@
 /* ==========================================================================
    HD2Lab · shared Light/Dark theme (Navy & Lavender)
    --------------------------------------------------------------------------
-   One localStorage key, one switch in the site header, every route.
+   One localStorage key, one floating toggle, every route.
 
      localStorage['hd2-theme'] = 'light' | 'dark'   (default 'light')
 
@@ -9,9 +9,9 @@
    value before the first paint (no flash), links /assets/hd2-theme.css and
    loads this file with `defer`. Everything else is handled here:
 
-     · the slide switch in the header (56×30 capsule: sun, moon, sliding thumb),
-       right of the last menu item and left of the mobile menu button; a page
-       without a header slot keeps the old floating 44px round button
+     · the toggle button — in the page header when the markup provides a
+       [data-hd2-theme-slot] (36px, next to the nav / the mobile menu button),
+       otherwise the fixed bottom-right button (44px, safe-area aware)
      · <meta name="theme-color"> kept in step with the theme
      · cross-tab sync through the `storage` event
      · window.HD2Theme.get() / .set(theme) / .toggle() for page-level controls
@@ -65,17 +65,29 @@
     return toDark ? 'Switch to dark mode (Navy & Lavender)' : 'Switch to light mode';
   }
 
+  /* a switch is named by what it sets, and its state is the checked value */
+  function switchName() {
+    return korean() ? '다크 모드' : 'Dark mode';
+  }
+
   function paintMeta(theme) {
     if (meta) meta.setAttribute('content', theme === 'dark' ? META_DARK : metaLight);
   }
 
   function paintButton(theme) {
     if (!button) return;
+    var dark = theme === 'dark';
     var text = label(theme);
-    var state = theme === 'dark' ? 'true' : 'false';
-    button.setAttribute(button.getAttribute('role') === 'switch' ? 'aria-checked' : 'aria-pressed', state);
-    button.setAttribute('aria-label', text);
     button.setAttribute('title', text);
+
+    if (button.getAttribute('role') === 'switch') {
+      button.setAttribute('aria-checked', dark ? 'true' : 'false');
+      button.setAttribute('aria-label', switchName());
+      return;
+    }
+
+    button.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    button.setAttribute('aria-label', text);
   }
 
   function apply(theme, options) {
@@ -104,17 +116,28 @@
     moon: '<path d="M20.4 14.4A8.6 8.6 0 0 1 9.6 3.6a8.6 8.6 0 1 0 10.8 10.8z"/>'
   };
 
+  /* a page that wants the toggle in its header marks the spot; there it is a
+     sun/moon slide switch, and elsewhere it stays the round corner button */
+  function slot() {
+    return document.querySelector('[data-hd2-theme-slot]');
+  }
+
   function buildButton() {
     if (document.getElementById('hd2ThemeToggle')) return;
+    var host = slot();
     var el = document.createElement('button');
     el.type = 'button';
     el.id = 'hd2ThemeToggle';
-    el.className = 'hd2-theme-switch';
+    el.className = host ? 'hd2-theme-toggle hd2-theme-toggle--slide' : 'hd2-theme-toggle';
+    if (host) el.setAttribute('role', 'switch');
 
-    var thumb = document.createElement('span');
-    thumb.className = 'hd2-theme-thumb';
-    thumb.setAttribute('aria-hidden', 'true');
-    el.appendChild(thumb);
+    /* the capsule's thumb sits under the icon of the mode it is in */
+    if (host) {
+      var thumb = document.createElement('span');
+      thumb.className = 'hd2-theme-thumb';
+      thumb.setAttribute('aria-hidden', 'true');
+      el.appendChild(thumb);
+    }
 
     var svgNs = 'http://www.w3.org/2000/svg';
     ['sun', 'moon'].forEach(function (name) {
@@ -132,26 +155,11 @@
       apply(current() === 'dark' ? 'light' : 'dark', { persist: true });
     });
 
-    /* The header owns the switch wherever a header slot exists; the slot is
-       marked explicitly or is the actions group that holds the menu button. */
-    var host =
-      document.querySelector('[data-hd2-theme-slot]') ||
-      document.querySelector('.header-actions');
-
-    if (host) {
-      el.setAttribute('role', 'switch');
-      el.className = 'hd2-theme-switch is-docked';
-      host.insertBefore(el, host.firstChild);
-    } else {
-      el.setAttribute('aria-pressed', 'false');
-      el.className = 'hd2-theme-switch is-floating';
-      document.body.appendChild(el);
-    }
-
+    if (host) host.appendChild(el);
+    else document.body.appendChild(el);
     button = el;
     paintButton(current());
   }
-
   /* another tab (or another HD2Lab route) changed the theme */
   window.addEventListener('storage', function (event) {
     if (event.key !== KEY) return;
