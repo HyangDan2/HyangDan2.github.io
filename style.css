@@ -204,6 +204,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 
 /* ---------- mobile drawer: one-line list ---------- */
 .header-actions { display: flex; align-items: center; gap: 10px; }
+/* the shared theme switch sits left of the menu button, as in Diary / ApplicationHub */
+.theme-slot { display: inline-flex; align-items: center; justify-content: center; }
+.theme-slot:empty { display: none; }
 .menu-button {
     display: none;
     align-items: center;
