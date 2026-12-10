@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-10T08:40:26.769Z",
+  "generated_at": "2026-12-10T13:00:34.314Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-13",
     "end": "2026-12-10",
     "days": 28
   },
-  "total_commits": 2464,
+  "total_commits": 2508,
   "active_repos": 43,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -166,54 +166,54 @@
     },
     {
       "date": "2026-12-10",
-      "count": 91
+      "count": 135
     }
   ],
   "commits": [
     {
-      "sha": "8f93c1620ce6dda81fc6fced0efea56ab9a7641f",
-      "short": "8f93c16",
+      "sha": "f7344c57878c3198e05dcb3644b975104daabd9d",
+      "short": "f7344c5",
+      "repo": "HyangDan2.github.io",
+      "repo_full": "HyangDan2/HyangDan2.github.io",
+      "message": "fix(header): 모바일 헤더 버튼 순서 교정 — 테마 토글 좌측, 햄버거 최우측",
+      "date": "2026-12-10T12:59:23Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/f7344c57878c3198e05dcb3644b975104daabd9d"
+    },
+    {
+      "sha": "dee3c878d3588058917d1cc259477df547e25509",
+      "short": "dee3c87",
+      "repo": "PKPilot0025",
+      "repo_full": "HyangDan2/PKPilot0025",
+      "message": "docs: before/after lock lifecycle diagram in the root cause report",
+      "date": "2026-12-10T12:27:03Z",
+      "url": "https://github.com/HyangDan2/PKPilot0025/commit/dee3c878d3588058917d1cc259477df547e25509"
+    },
+    {
+      "sha": "f09b3af17f60106df2ff819eb2d36f70f1dd3f75",
+      "short": "f09b3af",
       "repo": "TechnicalHub",
       "repo_full": "HyangDan2/TechnicalHub",
-      "message": "chore(brand): HD2Lab 표기·title 브랜드 정렬",
-      "date": "2026-12-10T08:40:19Z",
-      "url": "https://github.com/HyangDan2/TechnicalHub/commit/8f93c1620ce6dda81fc6fced0efea56ab9a7641f"
+      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 프로젝트 검색·카드 즉시 시작",
+      "date": "2026-12-10T11:09:53Z",
+      "url": "https://github.com/HyangDan2/TechnicalHub/commit/f09b3af17f60106df2ff819eb2d36f70f1dd3f75"
     },
     {
-      "sha": "4c9be3a93d63936ae94ec83787114d4f89886f70",
-      "short": "4c9be3a",
+      "sha": "05db5f5189616e8b9b5a20f80a9a492f5432d30d",
+      "short": "05db5f5",
       "repo": "GameHub",
       "repo_full": "HyangDan2/GameHub",
-      "message": "chore(brand): HD2Lab 표기·title 브랜드 정렬",
-      "date": "2026-12-10T08:40:13Z",
-      "url": "https://github.com/HyangDan2/GameHub/commit/4c9be3a93d63936ae94ec83787114d4f89886f70"
+      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 게임 카드 즉시 시작",
+      "date": "2026-12-10T11:09:49Z",
+      "url": "https://github.com/HyangDan2/GameHub/commit/05db5f5189616e8b9b5a20f80a9a492f5432d30d"
     },
     {
-      "sha": "1dd8a62659d085cb19fa2fa999c85130adc39daa",
-      "short": "1dd8a62",
+      "sha": "a13ca2c1d22b4f823555412253192bf080be3a7c",
+      "short": "a13ca2c",
       "repo": "ApplicationHub",
       "repo_full": "HyangDan2/ApplicationHub",
-      "message": "chore(brand): HD2Lab 표기·title 브랜드 정렬",
-      "date": "2026-12-10T08:40:08Z",
-      "url": "https://github.com/HyangDan2/ApplicationHub/commit/1dd8a62659d085cb19fa2fa999c85130adc39daa"
-    },
-    {
-      "sha": "c793f6efa9c88e651dfbde92b9093c3a3f6a93c0",
-      "short": "c793f6e",
-      "repo": "PKPilot0022",
-      "repo_full": "HyangDan2/PKPilot0022",
-      "message": "chore(brand): pre-paint theme bootstrap, canonical font stack, shared hd2-theme key",
-      "date": "2026-12-10T08:40:03Z",
-      "url": "https://github.com/HyangDan2/PKPilot0022/commit/c793f6efa9c88e651dfbde92b9093c3a3f6a93c0"
-    },
-    {
-      "sha": "b6e72698fe6294a7e6bdb96cf6d86f381cbc8744",
-      "short": "b6e7269",
-      "repo": "PKPilot0013",
-      "repo_full": "HyangDan2/PKPilot0013",
-      "message": "chore(brand): pre-paint theme bootstrap, canonical font stack, shared hd2-theme key",
-      "date": "2026-12-10T08:39:53Z",
-      "url": "https://github.com/HyangDan2/PKPilot0013/commit/b6e72698fe6294a7e6bdb96cf6d86f381cbc8744"
+      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 카탈로그 즉시 시작",
+      "date": "2026-12-10T11:09:45Z",
+      "url": "https://github.com/HyangDan2/ApplicationHub/commit/a13ca2c1d22b4f823555412253192bf080be3a7c"
     }
   ]
 }
