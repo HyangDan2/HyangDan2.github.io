@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-09T01:21:17.752Z",
+  "generated_at": "2026-12-10T05:49:54.418Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-12",
-    "end": "2026-12-09",
+    "start": "2026-11-13",
+    "end": "2026-12-10",
     "days": 28
   },
-  "total_commits": 2372,
-  "active_repos": 39,
+  "total_commits": 2442,
+  "active_repos": 41,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -19,6 +19,7 @@
     "HyangDan2/AGPilot0007",
     "HyangDan2/ApplicationHub",
     "HyangDan2/CDXPilot0005",
+    "HyangDan2/Contents-Hub",
     "HyangDan2/GameHub",
     "HyangDan2/HD2Launcher",
     "HyangDan2/HyangDan2",
@@ -42,6 +43,7 @@
     "HyangDan2/PKPilot0022",
     "HyangDan2/PKPilot0023",
     "HyangDan2/PKPilot0024",
+    "HyangDan2/PKPilot0025",
     "HyangDan2/QDPilot0001",
     "HyangDan2/Research-Hub",
     "HyangDan2/TechnicalHub",
@@ -52,10 +54,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-12",
-      "count": 22
-    },
     {
       "date": "2026-11-13",
       "count": 29
@@ -162,54 +160,58 @@
     },
     {
       "date": "2026-12-09",
-      "count": 12
+      "count": 35
+    },
+    {
+      "date": "2026-12-10",
+      "count": 69
     }
   ],
   "commits": [
     {
-      "sha": "73f283cab1019079db4a858dedfbcce4f02ac7a6",
-      "short": "73f283c",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "WO-B01-INT02: HF02 + NET01 integrated candidates, UAT request (Beta pending Pi access)",
-      "date": "2026-12-09T01:12:06Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/73f283cab1019079db4a858dedfbcce4f02ac7a6"
+      "sha": "371dc1a0eb83633761f75db273ef125e1d82ff76",
+      "short": "371dc1a",
+      "repo": "PKPilot0021",
+      "repo_full": "HyangDan2/PKPilot0021",
+      "message": "chore(brand): og:image 공유 카드 추가(다크)",
+      "date": "2026-12-10T05:21:58Z",
+      "url": "https://github.com/HyangDan2/PKPilot0021/commit/371dc1a0eb83633761f75db273ef125e1d82ff76"
     },
     {
-      "sha": "a362612d56f0bdb3bf3351e5e1ccaf0800a9221c",
-      "short": "a362612",
+      "sha": "5a460c36e5f5511f40780553a246a6543b024e47",
+      "short": "5a460c3",
+      "repo": "QDPilot0001",
+      "repo_full": "HyangDan2/QDPilot0001",
+      "message": "chore(brand): HD2Lab 표기·테마 키 hd2-theme·캐논 글꼴",
+      "date": "2026-12-10T05:18:34Z",
+      "url": "https://github.com/HyangDan2/QDPilot0001/commit/5a460c36e5f5511f40780553a246a6543b024e47"
+    },
+    {
+      "sha": "c7fb1c92ef571bfba5e98b8e43f49382a795e35f",
+      "short": "c7fb1c9",
+      "repo": "AGPilot0007",
+      "repo_full": "HyangDan2/AGPilot0007",
+      "message": "chore(brand): 캐논 글꼴 스택",
+      "date": "2026-12-10T05:17:01Z",
+      "url": "https://github.com/HyangDan2/AGPilot0007/commit/c7fb1c92ef571bfba5e98b8e43f49382a795e35f"
+    },
+    {
+      "sha": "cd58443de0a944fed158bfac728eaf4496544843",
+      "short": "cd58443",
+      "repo": "AGPilot0006",
+      "repo_full": "HyangDan2/AGPilot0006",
+      "message": "chore(brand): 첫 페인트 테마 부트스트랩, 캐논 글꼴",
+      "date": "2026-12-10T05:12:33Z",
+      "url": "https://github.com/HyangDan2/AGPilot0006/commit/cd58443de0a944fed158bfac728eaf4496544843"
+    },
+    {
+      "sha": "db7c7f1e6f60c615c014fd9ddb1ca9f22295fbd4",
+      "short": "db7c7f1",
       "repo": "AGPilot0005",
       "repo_full": "HyangDan2/AGPilot0005",
-      "message": "fix(int02): recognise verified workspace saves under the qualified tool name (HF02-B1)",
-      "date": "2026-12-09T01:08:23Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/a362612d56f0bdb3bf3351e5e1ccaf0800a9221c"
-    },
-    {
-      "sha": "a3f09fe9dcb306ebee62363feddd464248119e27",
-      "short": "a3f09fe",
-      "repo": "diary",
-      "repo_full": "HyangDan2/diary",
-      "message": "edit(notes): rewrite CSS and LLM guides around practical examples",
-      "date": "2026-12-09T00:50:32Z",
-      "url": "https://github.com/HyangDan2/diary/commit/a3f09fe9dcb306ebee62363feddd464248119e27"
-    },
-    {
-      "sha": "038e2ab4154e4ecca9d842d6846ce50035fd415d",
-      "short": "038e2ab",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "copy(us-markets): 12-09 데일리 시장 폭 수치 전 구성종목 기준으로 정정",
-      "date": "2026-12-08T21:44:26Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/038e2ab4154e4ecca9d842d6846ce50035fd415d"
-    },
-    {
-      "sha": "879a6e844d94281513dc2a77cae8d2b95db15f6c",
-      "short": "879a6e8",
-      "repo": "news",
-      "repo_full": "HyangDan2/news",
-      "message": "Publish news batch",
-      "date": "2026-12-08T21:17:16Z",
-      "url": "https://github.com/HyangDan2/news/commit/879a6e844d94281513dc2a77cae8d2b95db15f6c"
+      "message": "chore(brand): title/og 브랜드 정리, share 카드, 캐논 글꼴",
+      "date": "2026-12-10T05:12:00Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/db7c7f1e6f60c615c014fd9ddb1ca9f22295fbd4"
     }
   ]
 }
