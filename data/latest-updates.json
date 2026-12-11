@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-10T13:00:34.314Z",
+  "generated_at": "2026-12-11T07:41:24.837Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-13",
-    "end": "2026-12-10",
+    "start": "2026-11-14",
+    "end": "2026-12-11",
     "days": 28
   },
-  "total_commits": 2508,
+  "total_commits": 2513,
   "active_repos": 43,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -56,10 +56,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-13",
-      "count": 29
-    },
     {
       "date": "2026-11-14",
       "count": 54
@@ -166,54 +162,58 @@
     },
     {
       "date": "2026-12-10",
-      "count": 135
+      "count": 138
+    },
+    {
+      "date": "2026-12-11",
+      "count": 31
     }
   ],
   "commits": [
     {
-      "sha": "f7344c57878c3198e05dcb3644b975104daabd9d",
-      "short": "f7344c5",
-      "repo": "HyangDan2.github.io",
-      "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "fix(header): 모바일 헤더 버튼 순서 교정 — 테마 토글 좌측, 햄버거 최우측",
-      "date": "2026-12-10T12:59:23Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/f7344c57878c3198e05dcb3644b975104daabd9d"
+      "sha": "ff84c36fc44292af535c34a77918b8a8219cb840",
+      "short": "ff84c36",
+      "repo": "AGPilot0005",
+      "repo_full": "HyangDan2/AGPilot0005",
+      "message": "fix(b01-s02): U2.6-HF01 real-LLM contract corrections (FIX-01..05)",
+      "date": "2026-12-11T03:57:41Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/ff84c36fc44292af535c34a77918b8a8219cb840"
     },
     {
-      "sha": "dee3c878d3588058917d1cc259477df547e25509",
-      "short": "dee3c87",
-      "repo": "PKPilot0025",
-      "repo_full": "HyangDan2/PKPilot0025",
-      "message": "docs: before/after lock lifecycle diagram in the root cause report",
-      "date": "2026-12-10T12:27:03Z",
-      "url": "https://github.com/HyangDan2/PKPilot0025/commit/dee3c878d3588058917d1cc259477df547e25509"
+      "sha": "c30481f9a7eb3c8bc352298992c50c90de15f11c",
+      "short": "c30481f",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "fix(data): mask local workspace paths in R-004 artifacts (QA-20)",
+      "date": "2026-12-11T00:00:28Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/c30481f9a7eb3c8bc352298992c50c90de15f11c"
     },
     {
-      "sha": "f09b3af17f60106df2ff819eb2d36f70f1dd3f75",
-      "short": "f09b3af",
-      "repo": "TechnicalHub",
-      "repo_full": "HyangDan2/TechnicalHub",
-      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 프로젝트 검색·카드 즉시 시작",
-      "date": "2026-12-10T11:09:53Z",
-      "url": "https://github.com/HyangDan2/TechnicalHub/commit/f09b3af17f60106df2ff819eb2d36f70f1dd3f75"
-    },
-    {
-      "sha": "05db5f5189616e8b9b5a20f80a9a492f5432d30d",
-      "short": "05db5f5",
-      "repo": "GameHub",
-      "repo_full": "HyangDan2/GameHub",
-      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 게임 카드 즉시 시작",
-      "date": "2026-12-10T11:09:49Z",
-      "url": "https://github.com/HyangDan2/GameHub/commit/05db5f5189616e8b9b5a20f80a9a492f5432d30d"
-    },
-    {
-      "sha": "a13ca2c1d22b4f823555412253192bf080be3a7c",
-      "short": "a13ca2c",
+      "sha": "2f2fd33f5c13fff40ce2ab581286505a4505b6e4",
+      "short": "2f2fd33",
       "repo": "ApplicationHub",
       "repo_full": "HyangDan2/ApplicationHub",
       "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 카탈로그 즉시 시작",
-      "date": "2026-12-10T11:09:45Z",
-      "url": "https://github.com/HyangDan2/ApplicationHub/commit/a13ca2c1d22b4f823555412253192bf080be3a7c"
+      "date": "2026-12-10T23:46:25Z",
+      "url": "https://github.com/HyangDan2/ApplicationHub/commit/2f2fd33f5c13fff40ce2ab581286505a4505b6e4"
+    },
+    {
+      "sha": "8582961d2212fac9caab7117599ffd0039f7999f",
+      "short": "8582961",
+      "repo": "TechnicalHub",
+      "repo_full": "HyangDan2/TechnicalHub",
+      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 검색·프로젝트 카드 즉시 시작",
+      "date": "2026-12-10T23:39:29Z",
+      "url": "https://github.com/HyangDan2/TechnicalHub/commit/8582961d2212fac9caab7117599ffd0039f7999f"
+    },
+    {
+      "sha": "3a9668144352062c2520bd7764b7322471a53ddd",
+      "short": "3a96681",
+      "repo": "GameHub",
+      "repo_full": "HyangDan2/GameHub",
+      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 게임 카드 즉시 시작",
+      "date": "2026-12-10T23:39:22Z",
+      "url": "https://github.com/HyangDan2/GameHub/commit/3a9668144352062c2520bd7764b7322471a53ddd"
     }
   ]
 }
