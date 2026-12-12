@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-11T07:41:24.837Z",
+  "generated_at": "2026-12-12T07:45:50.838Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-14",
-    "end": "2026-12-11",
+    "start": "2026-11-15",
+    "end": "2026-12-12",
     "days": 28
   },
-  "total_commits": 2513,
-  "active_repos": 43,
+  "total_commits": 2587,
+  "active_repos": 45,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -26,6 +26,7 @@
     "HyangDan2/HyangDan2",
     "HyangDan2/HyangDan2.github.io",
     "HyangDan2/InformationHub",
+    "HyangDan2/MSPilot0001",
     "HyangDan2/PKPilot0002",
     "HyangDan2/PKPilot0003",
     "HyangDan2/PKPilot0004",
@@ -45,6 +46,7 @@
     "HyangDan2/PKPilot0023",
     "HyangDan2/PKPilot0024",
     "HyangDan2/PKPilot0025",
+    "HyangDan2/PKPilot0026",
     "HyangDan2/QDPilot0001",
     "HyangDan2/Research-Hub",
     "HyangDan2/TechnicalHub",
@@ -56,10 +58,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-14",
-      "count": 54
-    },
     {
       "date": "2026-11-15",
       "count": 44
@@ -166,54 +164,58 @@
     },
     {
       "date": "2026-12-11",
-      "count": 31
+      "count": 74
+    },
+    {
+      "date": "2026-12-12",
+      "count": 85
     }
   ],
   "commits": [
     {
-      "sha": "ff84c36fc44292af535c34a77918b8a8219cb840",
-      "short": "ff84c36",
-      "repo": "AGPilot0005",
-      "repo_full": "HyangDan2/AGPilot0005",
-      "message": "fix(b01-s02): U2.6-HF01 real-LLM contract corrections (FIX-01..05)",
-      "date": "2026-12-11T03:57:41Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/ff84c36fc44292af535c34a77918b8a8219cb840"
-    },
-    {
-      "sha": "c30481f9a7eb3c8bc352298992c50c90de15f11c",
-      "short": "c30481f",
+      "sha": "d51a55ca23ef628992f7e4d7157a03aecf8ead21",
+      "short": "d51a55c",
       "repo": "Research-Hub",
       "repo_full": "HyangDan2/Research-Hub",
-      "message": "fix(data): mask local workspace paths in R-004 artifacts (QA-20)",
-      "date": "2026-12-11T00:00:28Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/c30481f9a7eb3c8bc352298992c50c90de15f11c"
+      "message": "WO-B01-S03 U3.6: final KPI, regression, candidate, closure",
+      "date": "2026-12-12T07:38:43Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/d51a55ca23ef628992f7e4d7157a03aecf8ead21"
     },
     {
-      "sha": "2f2fd33f5c13fff40ce2ab581286505a4505b6e4",
-      "short": "2f2fd33",
-      "repo": "ApplicationHub",
-      "repo_full": "HyangDan2/ApplicationHub",
-      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 카탈로그 즉시 시작",
-      "date": "2026-12-10T23:46:25Z",
-      "url": "https://github.com/HyangDan2/ApplicationHub/commit/2f2fd33f5c13fff40ce2ab581286505a4505b6e4"
+      "sha": "474686b8f94f7cd3b9864dc4ebd525db12842f5b",
+      "short": "474686b",
+      "repo": "AGPilot0005",
+      "repo_full": "HyangDan2/AGPilot0005",
+      "message": "feat(b01-s03 U3.5): attachment orphan GC report-only dry run",
+      "date": "2026-12-12T07:26:13Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/474686b8f94f7cd3b9864dc4ebd525db12842f5b"
     },
     {
-      "sha": "8582961d2212fac9caab7117599ffd0039f7999f",
-      "short": "8582961",
-      "repo": "TechnicalHub",
-      "repo_full": "HyangDan2/TechnicalHub",
-      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 검색·프로젝트 카드 즉시 시작",
-      "date": "2026-12-10T23:39:29Z",
-      "url": "https://github.com/HyangDan2/TechnicalHub/commit/8582961d2212fac9caab7117599ffd0039f7999f"
+      "sha": "1f1096abb32a20bf9bccacbe747b3185fc89f591",
+      "short": "1f1096a",
+      "repo": "AGPilot0006",
+      "repo_full": "HyangDan2/AGPilot0006",
+      "message": "feat(b01-s03 U3.3): AGTools D1 vector identity, no cross-space fallback, DTA/Gateway embedding",
+      "date": "2026-12-12T07:19:20Z",
+      "url": "https://github.com/HyangDan2/AGPilot0006/commit/1f1096abb32a20bf9bccacbe747b3185fc89f591"
     },
     {
-      "sha": "3a9668144352062c2520bd7764b7322471a53ddd",
-      "short": "3a96681",
-      "repo": "GameHub",
-      "repo_full": "HyangDan2/GameHub",
-      "message": "refactor(hero): Pick 히어로 섹션 완전 제거 — 내비 아래에서 게임 카드 즉시 시작",
-      "date": "2026-12-10T23:39:22Z",
-      "url": "https://github.com/HyangDan2/GameHub/commit/3a9668144352062c2520bd7764b7322471a53ddd"
+      "sha": "eda70cc96004ab73c5d16af1d64f632ffcd6dfb5",
+      "short": "eda70cc",
+      "repo": "PKPilot0026",
+      "repo_full": "HyangDan2/PKPilot0026",
+      "message": "docs(collab): WO-UI-0001 Phase 3 integrated QA verdict QA_PASS (MUSE-QA-PASS-20261212-005)",
+      "date": "2026-12-12T07:00:51Z",
+      "url": "https://github.com/HyangDan2/PKPilot0026/commit/eda70cc96004ab73c5d16af1d64f632ffcd6dfb5"
+    },
+    {
+      "sha": "8607fe4bff0931c31c05bb7c769b7efc096efc7f",
+      "short": "8607fe4",
+      "repo": "CDXPilot0005",
+      "repo_full": "HyangDan2/CDXPilot0005",
+      "message": "docs(eira): Phase B artwork production report, manifest, decisions, archive (WO-EIRA-ART-01)",
+      "date": "2026-12-12T00:24:25Z",
+      "url": "https://github.com/HyangDan2/CDXPilot0005/commit/8607fe4bff0931c31c05bb7c769b7efc096efc7f"
     }
   ]
 }
