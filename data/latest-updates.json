@@ -1,17 +1,18 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-12T07:45:50.838Z",
+  "generated_at": "2026-12-13T06:00:39.341Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-15",
-    "end": "2026-12-12",
+    "start": "2026-11-16",
+    "end": "2026-12-13",
     "days": 28
   },
-  "total_commits": 2587,
-  "active_repos": 45,
+  "total_commits": 2577,
+  "active_repos": 46,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
+    "HyangDan2/ADOP0003",
     "HyangDan2/AGPilot0001",
     "HyangDan2/AGPilot0004",
     "HyangDan2/AGPilot0005",
@@ -58,10 +59,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-15",
-      "count": 44
-    },
     {
       "date": "2026-11-16",
       "count": 43
@@ -168,54 +165,58 @@
     },
     {
       "date": "2026-12-12",
-      "count": 85
+      "count": 112
+    },
+    {
+      "date": "2026-12-13",
+      "count": 7
     }
   ],
   "commits": [
     {
-      "sha": "d51a55ca23ef628992f7e4d7157a03aecf8ead21",
-      "short": "d51a55c",
+      "sha": "adec5bcbeaa4d8f7a9398da55ccebbe651d23da6",
+      "short": "adec5bc",
       "repo": "Research-Hub",
       "repo_full": "HyangDan2/Research-Hub",
-      "message": "WO-B01-S03 U3.6: final KPI, regression, candidate, closure",
-      "date": "2026-12-12T07:38:43Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/d51a55ca23ef628992f7e4d7157a03aecf8ead21"
+      "message": "docs: record S04 readiness acceptance and review criteria",
+      "date": "2026-12-13T03:28:21Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/adec5bcbeaa4d8f7a9398da55ccebbe651d23da6"
     },
     {
-      "sha": "474686b8f94f7cd3b9864dc4ebd525db12842f5b",
-      "short": "474686b",
-      "repo": "AGPilot0005",
-      "repo_full": "HyangDan2/AGPilot0005",
-      "message": "feat(b01-s03 U3.5): attachment orphan GC report-only dry run",
-      "date": "2026-12-12T07:26:13Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/474686b8f94f7cd3b9864dc4ebd525db12842f5b"
+      "sha": "cdf443e9052324cda40aec291a2569e2b89e377f",
+      "short": "cdf443e",
+      "repo": "PKPilot0025",
+      "repo_full": "HyangDan2/PKPilot0025",
+      "message": "ci(pages): deploy to GitHub Pages from main only",
+      "date": "2026-12-13T03:24:01Z",
+      "url": "https://github.com/HyangDan2/PKPilot0025/commit/cdf443e9052324cda40aec291a2569e2b89e377f"
     },
     {
-      "sha": "1f1096abb32a20bf9bccacbe747b3185fc89f591",
-      "short": "1f1096a",
-      "repo": "AGPilot0006",
-      "repo_full": "HyangDan2/AGPilot0006",
-      "message": "feat(b01-s03 U3.3): AGTools D1 vector identity, no cross-space fallback, DTA/Gateway embedding",
-      "date": "2026-12-12T07:19:20Z",
-      "url": "https://github.com/HyangDan2/AGPilot0006/commit/1f1096abb32a20bf9bccacbe747b3185fc89f591"
+      "sha": "b63cbdac07b0fafb1e79605e16af9a0d47e89c9a",
+      "short": "b63cbda",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "fix(humor): start crawl from Apps Script and retry empty sources",
+      "date": "2026-12-13T03:04:12Z",
+      "url": "https://github.com/HyangDan2/humor/commit/b63cbdac07b0fafb1e79605e16af9a0d47e89c9a"
     },
     {
-      "sha": "eda70cc96004ab73c5d16af1d64f632ffcd6dfb5",
-      "short": "eda70cc",
-      "repo": "PKPilot0026",
-      "repo_full": "HyangDan2/PKPilot0026",
-      "message": "docs(collab): WO-UI-0001 Phase 3 integrated QA verdict QA_PASS (MUSE-QA-PASS-20261212-005)",
-      "date": "2026-12-12T07:00:51Z",
-      "url": "https://github.com/HyangDan2/PKPilot0026/commit/eda70cc96004ab73c5d16af1d64f632ffcd6dfb5"
+      "sha": "3d989d2a67de3fdc7fb386ae0aca117995e6f0ef",
+      "short": "3d989d2",
+      "repo": "ADOP0003",
+      "repo_full": "HyangDan2/ADOP0003",
+      "message": "Publish approved ADOP0003 Gate A correction revision 01",
+      "date": "2026-12-12T23:49:50Z",
+      "url": "https://github.com/HyangDan2/ADOP0003/commit/3d989d2a67de3fdc7fb386ae0aca117995e6f0ef"
     },
     {
-      "sha": "8607fe4bff0931c31c05bb7c769b7efc096efc7f",
-      "short": "8607fe4",
-      "repo": "CDXPilot0005",
-      "repo_full": "HyangDan2/CDXPilot0005",
-      "message": "docs(eira): Phase B artwork production report, manifest, decisions, archive (WO-EIRA-ART-01)",
-      "date": "2026-12-12T00:24:25Z",
-      "url": "https://github.com/HyangDan2/CDXPilot0005/commit/8607fe4bff0931c31c05bb7c769b7efc096efc7f"
+      "sha": "8577e666844837e7029d531b8e9d8cabed6e6fed",
+      "short": "8577e66",
+      "repo": "news",
+      "repo_full": "HyangDan2/news",
+      "message": "Publish news batch",
+      "date": "2026-12-12T22:07:37Z",
+      "url": "https://github.com/HyangDan2/news/commit/8577e666844837e7029d531b8e9d8cabed6e6fed"
     }
   ]
 }
