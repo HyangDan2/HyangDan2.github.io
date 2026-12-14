@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-13T06:00:39.341Z",
+  "generated_at": "2026-12-14T05:45:06.129Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-16",
-    "end": "2026-12-13",
+    "start": "2026-11-17",
+    "end": "2026-12-14",
     "days": 28
   },
-  "total_commits": 2577,
+  "total_commits": 2605,
   "active_repos": 46,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -59,10 +59,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-16",
-      "count": 43
-    },
     {
       "date": "2026-11-17",
       "count": 75
@@ -169,54 +165,58 @@
     },
     {
       "date": "2026-12-13",
-      "count": 7
+      "count": 59
+    },
+    {
+      "date": "2026-12-14",
+      "count": 19
     }
   ],
   "commits": [
     {
-      "sha": "adec5bcbeaa4d8f7a9398da55ccebbe651d23da6",
-      "short": "adec5bc",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "docs: record S04 readiness acceptance and review criteria",
-      "date": "2026-12-13T03:28:21Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/adec5bcbeaa4d8f7a9398da55ccebbe651d23da6"
-    },
-    {
-      "sha": "cdf443e9052324cda40aec291a2569e2b89e377f",
-      "short": "cdf443e",
-      "repo": "PKPilot0025",
-      "repo_full": "HyangDan2/PKPilot0025",
-      "message": "ci(pages): deploy to GitHub Pages from main only",
-      "date": "2026-12-13T03:24:01Z",
-      "url": "https://github.com/HyangDan2/PKPilot0025/commit/cdf443e9052324cda40aec291a2569e2b89e377f"
-    },
-    {
-      "sha": "b63cbdac07b0fafb1e79605e16af9a0d47e89c9a",
-      "short": "b63cbda",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "fix(humor): start crawl from Apps Script and retry empty sources",
-      "date": "2026-12-13T03:04:12Z",
-      "url": "https://github.com/HyangDan2/humor/commit/b63cbdac07b0fafb1e79605e16af9a0d47e89c9a"
-    },
-    {
-      "sha": "3d989d2a67de3fdc7fb386ae0aca117995e6f0ef",
-      "short": "3d989d2",
+      "sha": "4ff93dcf9f6ec1d08749fab533f5e35ede739f39",
+      "short": "4ff93dc",
       "repo": "ADOP0003",
       "repo_full": "HyangDan2/ADOP0003",
-      "message": "Publish approved ADOP0003 Gate A correction revision 01",
-      "date": "2026-12-12T23:49:50Z",
-      "url": "https://github.com/HyangDan2/ADOP0003/commit/3d989d2a67de3fdc7fb386ae0aca117995e6f0ef"
+      "message": "docs(po): acknowledge ADOP0003 R1.0 model scope directive",
+      "date": "2026-12-14T05:43:00Z",
+      "url": "https://github.com/HyangDan2/ADOP0003/commit/4ff93dcf9f6ec1d08749fab533f5e35ede739f39"
     },
     {
-      "sha": "8577e666844837e7029d531b8e9d8cabed6e6fed",
-      "short": "8577e66",
-      "repo": "news",
-      "repo_full": "HyangDan2/news",
-      "message": "Publish news batch",
-      "date": "2026-12-12T22:07:37Z",
-      "url": "https://github.com/HyangDan2/news/commit/8577e666844837e7029d531b8e9d8cabed6e6fed"
+      "sha": "c3667f7df0b66900d4380121cc8dd360232cd80b",
+      "short": "c3667f7",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "S04 DEFER re-judgment (PO-accepted): ARM64 + sandboxed Linux evidence-conditional PASS, provider remains DEFERRED/NOT VERIFIED; QA PASS/Formal Acceptance unchanged",
+      "date": "2026-12-14T03:51:12Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/c3667f7df0b66900d4380121cc8dd360232cd80b"
+    },
+    {
+      "sha": "08ea88ef1c801ea54cccb7cd13d58e017e03f3dd",
+      "short": "08ea88e",
+      "repo": "PKPilot0026",
+      "repo_full": "HyangDan2/PKPilot0026",
+      "message": "docs(po): request narrow RC4 manifest evidence correction",
+      "date": "2026-12-14T00:24:45Z",
+      "url": "https://github.com/HyangDan2/PKPilot0026/commit/08ea88ef1c801ea54cccb7cd13d58e017e03f3dd"
+    },
+    {
+      "sha": "4155584c76c45c3c0ebea1b6324b87ac6e710a83",
+      "short": "4155584",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Publish qualified Humor edition 2026-12-14-08.html",
+      "date": "2026-12-13T23:24:26Z",
+      "url": "https://github.com/HyangDan2/humor/commit/4155584c76c45c3c0ebea1b6324b87ac6e710a83"
+    },
+    {
+      "sha": "baa71a762303d6bfcbb2408fe3e83a27556225b3",
+      "short": "baa71a7",
+      "repo": "CDXPilot0005",
+      "repo_full": "HyangDan2/CDXPilot0005",
+      "message": "docs: WO-EIRA-ART-02 FAIL REPORT (remaster rejected, original kept)",
+      "date": "2026-12-13T23:13:04Z",
+      "url": "https://github.com/HyangDan2/CDXPilot0005/commit/baa71a762303d6bfcbb2408fe3e83a27556225b3"
     }
   ]
 }
