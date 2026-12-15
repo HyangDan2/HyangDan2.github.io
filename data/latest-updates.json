@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-14T16:17:06.262Z",
+  "generated_at": "2026-12-15T12:05:28.922Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-18",
     "end": "2026-12-15",
     "days": 28
   },
-  "total_commits": 2571,
-  "active_repos": 46,
+  "total_commits": 2658,
+  "active_repos": 47,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -28,6 +28,7 @@
     "HyangDan2/HyangDan2.github.io",
     "HyangDan2/InformationHub",
     "HyangDan2/MSPilot0001",
+    "HyangDan2/MSPilot0002",
     "HyangDan2/PKPilot0002",
     "HyangDan2/PKPilot0003",
     "HyangDan2/PKPilot0004",
@@ -81,7 +82,7 @@
     },
     {
       "date": "2026-11-23",
-      "count": 88
+      "count": 79
     },
     {
       "date": "2026-11-24",
@@ -169,54 +170,54 @@
     },
     {
       "date": "2026-12-15",
-      "count": 11
+      "count": 107
     }
   ],
   "commits": [
     {
-      "sha": "5f3a63c2f16af3fb361d898c0031e8e4128e98cf",
-      "short": "5f3a63c",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "docs(s05): Muse final independent QA audit WO-B01-S05-QA-FINAL-01",
-      "date": "2026-12-14T16:16:13Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/5f3a63c2f16af3fb361d898c0031e8e4128e98cf"
-    },
-    {
-      "sha": "3de8a44651fa3390d5fed310d6a780f319a71001",
-      "short": "3de8a44",
-      "repo": "PKPilot0026",
-      "repo_full": "HyangDan2/PKPilot0026",
-      "message": "docs(collab): PICKLE-A-ACK/FIX 20261215-001 — 후보 30a0d21(RC5) 고정·설치본·C01~C13 13/13 결과 등록",
-      "date": "2026-12-14T16:05:09Z",
-      "url": "https://github.com/HyangDan2/PKPilot0026/commit/3de8a44651fa3390d5fed310d6a780f319a71001"
-    },
-    {
-      "sha": "94843c14730ba867a283878e5e515605016cef13",
-      "short": "94843c1",
+      "sha": "78598da9c76ad1ebba2d110ab7bd801b1ad946d6",
+      "short": "78598da",
       "repo": "ADOP0003",
       "repo_full": "HyangDan2/ADOP0003",
-      "message": "docs(release): close ADOP0003 acceptance on verified original RC",
-      "date": "2026-12-14T16:04:28Z",
-      "url": "https://github.com/HyangDan2/ADOP0003/commit/94843c14730ba867a283878e5e515605016cef13"
+      "message": "docs(pickle): submit R2 B0.1 Gate B integration package (CHANGE_NOTICE-20261215-004)",
+      "date": "2026-12-15T12:01:43Z",
+      "url": "https://github.com/HyangDan2/ADOP0003/commit/78598da9c76ad1ebba2d110ab7bd801b1ad946d6"
     },
     {
-      "sha": "2e82de7590e25a43c4bcee68643d299663d3688c",
-      "short": "2e82de7",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "feat(china-ai): 12-14 ChinaAI 데일리·창신메모리 스포트라이트 발행 (KO·EN)",
-      "date": "2026-12-14T09:58:42Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/2e82de7590e25a43c4bcee68643d299663d3688c"
+      "sha": "e7fc750472dbef4aa77b6ab2da241e424c9db0b1",
+      "short": "e7fc750",
+      "repo": "ADOP0001",
+      "repo_full": "HyangDan2/ADOP0001",
+      "message": "docs(gate-a): record the Phase A gate report and the deployed baseline",
+      "date": "2026-12-15T11:31:59Z",
+      "url": "https://github.com/HyangDan2/ADOP0001/commit/e7fc750472dbef4aa77b6ab2da241e424c9db0b1"
     },
     {
-      "sha": "450eee02ce052784af2f2d515e8cac672abb9eab",
-      "short": "450eee0",
+      "sha": "e734b06213407274199007f187836b2dfba40ee7",
+      "short": "e734b06",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-14T09:47:22Z",
-      "url": "https://github.com/HyangDan2/news/commit/450eee02ce052784af2f2d515e8cac672abb9eab"
+      "date": "2026-12-15T10:37:18Z",
+      "url": "https://github.com/HyangDan2/news/commit/e734b06213407274199007f187836b2dfba40ee7"
+    },
+    {
+      "sha": "d469345538eaff257e5cc9d7fea745aa3305accc",
+      "short": "d469345",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "docs(s05): HF02-QA2 independent diff audit WO-B01-S05-UAT-HF02-CLOSE-01",
+      "date": "2026-12-15T10:29:49Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/d469345538eaff257e5cc9d7fea745aa3305accc"
+    },
+    {
+      "sha": "27473e96d19edcf7625512d692474d14a4ad99c9",
+      "short": "27473e9",
+      "repo": "InformationHub",
+      "repo_full": "HyangDan2/InformationHub",
+      "message": "fix(chinaai): 이옵토링크 스포트라이트 밸류에이션 서술을 검증 가능한 지표로 교체 (KO·EN)",
+      "date": "2026-12-15T10:04:03Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/27473e96d19edcf7625512d692474d14a4ad99c9"
     }
   ]
 }
