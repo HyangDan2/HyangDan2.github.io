@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-15T12:05:28.922Z",
+  "generated_at": "2026-12-16T07:25:08.846Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-18",
-    "end": "2026-12-15",
+    "start": "2026-11-19",
+    "end": "2026-12-16",
     "days": 28
   },
-  "total_commits": 2658,
-  "active_repos": 47,
+  "total_commits": 2610,
+  "active_repos": 46,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -28,7 +28,6 @@
     "HyangDan2/HyangDan2.github.io",
     "HyangDan2/InformationHub",
     "HyangDan2/MSPilot0001",
-    "HyangDan2/MSPilot0002",
     "HyangDan2/PKPilot0002",
     "HyangDan2/PKPilot0003",
     "HyangDan2/PKPilot0004",
@@ -60,10 +59,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-18",
-      "count": 54
-    },
     {
       "date": "2026-11-19",
       "count": 103
@@ -170,54 +165,58 @@
     },
     {
       "date": "2026-12-15",
-      "count": 107
+      "count": 108
+    },
+    {
+      "date": "2026-12-16",
+      "count": 5
     }
   ],
   "commits": [
     {
-      "sha": "78598da9c76ad1ebba2d110ab7bd801b1ad946d6",
-      "short": "78598da",
-      "repo": "ADOP0003",
-      "repo_full": "HyangDan2/ADOP0003",
-      "message": "docs(pickle): submit R2 B0.1 Gate B integration package (CHANGE_NOTICE-20261215-004)",
-      "date": "2026-12-15T12:01:43Z",
-      "url": "https://github.com/HyangDan2/ADOP0003/commit/78598da9c76ad1ebba2d110ab7bd801b1ad946d6"
-    },
-    {
-      "sha": "e7fc750472dbef4aa77b6ab2da241e424c9db0b1",
-      "short": "e7fc750",
+      "sha": "123ee000117ee773f68b9428c8d9e588c681b13b",
+      "short": "123ee00",
       "repo": "ADOP0001",
       "repo_full": "HyangDan2/ADOP0001",
-      "message": "docs(gate-a): record the Phase A gate report and the deployed baseline",
-      "date": "2026-12-15T11:31:59Z",
-      "url": "https://github.com/HyangDan2/ADOP0001/commit/e7fc750472dbef4aa77b6ab2da241e424c9db0b1"
+      "message": "fix(product): route the user file-open buttons through the platform port (ADOP-WO-0002 C-01)",
+      "date": "2026-12-16T06:41:18Z",
+      "url": "https://github.com/HyangDan2/ADOP0001/commit/123ee000117ee773f68b9428c8d9e588c681b13b"
     },
     {
-      "sha": "e734b06213407274199007f187836b2dfba40ee7",
-      "short": "e734b06",
+      "sha": "9035d0709db5c434696db92f1c36ea9015075ca7",
+      "short": "9035d07",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "docs(b01-s05): Muse HF03 Delta QA PARTIAL",
+      "date": "2026-12-16T04:45:50Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/9035d0709db5c434696db92f1c36ea9015075ca7"
+    },
+    {
+      "sha": "fbf3ec639ed9f8fe66bb0f9bf46e69f2889b90c5",
+      "short": "fbf3ec6",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-15T10:37:18Z",
-      "url": "https://github.com/HyangDan2/news/commit/e734b06213407274199007f187836b2dfba40ee7"
+      "date": "2026-12-15T21:47:32Z",
+      "url": "https://github.com/HyangDan2/news/commit/fbf3ec639ed9f8fe66bb0f9bf46e69f2889b90c5"
     },
     {
-      "sha": "d469345538eaff257e5cc9d7fea745aa3305accc",
-      "short": "d469345",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "docs(s05): HF02-QA2 independent diff audit WO-B01-S05-UAT-HF02-CLOSE-01",
-      "date": "2026-12-15T10:29:49Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/d469345538eaff257e5cc9d7fea745aa3305accc"
-    },
-    {
-      "sha": "27473e96d19edcf7625512d692474d14a4ad99c9",
-      "short": "27473e9",
+      "sha": "d37323561f06608defbe231c4dd48fa486047c98",
+      "short": "d373235",
       "repo": "InformationHub",
       "repo_full": "HyangDan2/InformationHub",
-      "message": "fix(chinaai): 이옵토링크 스포트라이트 밸류에이션 서술을 검증 가능한 지표로 교체 (KO·EN)",
-      "date": "2026-12-15T10:04:03Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/27473e96d19edcf7625512d692474d14a4ad99c9"
+      "message": "fix(us-markets): 12-16 데일리 AMZN 항목 소매판매 일자 표기 교정 (12월 15일→16일)",
+      "date": "2026-12-15T21:47:02Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/d37323561f06608defbe231c4dd48fa486047c98"
+    },
+    {
+      "sha": "41aa94dbe9babaa14a01fd13c114665334affdcc",
+      "short": "41aa94d",
+      "repo": "ADOP0003",
+      "repo_full": "HyangDan2/ADOP0003",
+      "message": "docs(qa): record independent R2 shared-cost and restart acceptance evidence",
+      "date": "2026-12-15T12:59:23Z",
+      "url": "https://github.com/HyangDan2/ADOP0003/commit/41aa94dbe9babaa14a01fd13c114665334affdcc"
     }
   ]
 }
