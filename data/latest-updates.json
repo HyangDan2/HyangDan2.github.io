@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-16T07:25:08.846Z",
+  "generated_at": "2026-12-16T22:41:00.884Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-19",
-    "end": "2026-12-16",
+    "start": "2026-11-20",
+    "end": "2026-12-17",
     "days": 28
   },
-  "total_commits": 2610,
-  "active_repos": 46,
+  "total_commits": 2511,
+  "active_repos": 45,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -51,7 +51,6 @@
     "HyangDan2/QDPilot0001",
     "HyangDan2/Research-Hub",
     "HyangDan2/TechnicalHub",
-    "HyangDan2/WAPilot0001",
     "HyangDan2/WTPilot0001",
     "HyangDan2/diary",
     "HyangDan2/humor",
@@ -59,10 +58,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-19",
-      "count": 103
-    },
     {
       "date": "2026-11-20",
       "count": 47
@@ -169,10 +164,32 @@
     },
     {
       "date": "2026-12-16",
-      "count": 5
+      "count": 6
+    },
+    {
+      "date": "2026-12-17",
+      "count": 3
     }
   ],
   "commits": [
+    {
+      "sha": "7680b32fe7d069494b2b998bd52c046299417dc0",
+      "short": "7680b32",
+      "repo": "news",
+      "repo_full": "HyangDan2/news",
+      "message": "Publish news batch",
+      "date": "2026-12-16T21:49:19Z",
+      "url": "https://github.com/HyangDan2/news/commit/7680b32fe7d069494b2b998bd52c046299417dc0"
+    },
+    {
+      "sha": "7558830e793e18477305a4747ed5959b728d6f03",
+      "short": "7558830",
+      "repo": "InformationHub",
+      "repo_full": "HyangDan2/InformationHub",
+      "message": "fix(us-markets): 12-17 데일리 소매판매·지수 표현 정밀화 (KO·EN)",
+      "date": "2026-12-16T21:36:12Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/7558830e793e18477305a4747ed5959b728d6f03"
+    },
     {
       "sha": "123ee000117ee773f68b9428c8d9e588c681b13b",
       "short": "123ee00",
@@ -190,24 +207,6 @@
       "message": "docs(b01-s05): Muse HF03 Delta QA PARTIAL",
       "date": "2026-12-16T04:45:50Z",
       "url": "https://github.com/HyangDan2/Research-Hub/commit/9035d0709db5c434696db92f1c36ea9015075ca7"
-    },
-    {
-      "sha": "fbf3ec639ed9f8fe66bb0f9bf46e69f2889b90c5",
-      "short": "fbf3ec6",
-      "repo": "news",
-      "repo_full": "HyangDan2/news",
-      "message": "Publish news batch",
-      "date": "2026-12-15T21:47:32Z",
-      "url": "https://github.com/HyangDan2/news/commit/fbf3ec639ed9f8fe66bb0f9bf46e69f2889b90c5"
-    },
-    {
-      "sha": "d37323561f06608defbe231c4dd48fa486047c98",
-      "short": "d373235",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "fix(us-markets): 12-16 데일리 AMZN 항목 소매판매 일자 표기 교정 (12월 15일→16일)",
-      "date": "2026-12-15T21:47:02Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/d37323561f06608defbe231c4dd48fa486047c98"
     },
     {
       "sha": "41aa94dbe9babaa14a01fd13c114665334affdcc",
