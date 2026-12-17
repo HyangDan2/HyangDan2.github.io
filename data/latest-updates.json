@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-16T22:41:00.884Z",
+  "generated_at": "2026-12-17T19:48:59.643Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-20",
-    "end": "2026-12-17",
+    "start": "2026-11-21",
+    "end": "2026-12-18",
     "days": 28
   },
-  "total_commits": 2511,
-  "active_repos": 45,
+  "total_commits": 2465,
+  "active_repos": 44,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -24,7 +24,6 @@
     "HyangDan2/EDPilot0001",
     "HyangDan2/GameHub",
     "HyangDan2/HD2Launcher",
-    "HyangDan2/HyangDan2",
     "HyangDan2/HyangDan2.github.io",
     "HyangDan2/InformationHub",
     "HyangDan2/MSPilot0001",
@@ -58,10 +57,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-20",
-      "count": 47
-    },
     {
       "date": "2026-11-21",
       "count": 137
@@ -140,7 +135,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 138
+      "count": 132
     },
     {
       "date": "2026-12-11",
@@ -152,7 +147,7 @@
     },
     {
       "date": "2026-12-13",
-      "count": 59
+      "count": 58
     },
     {
       "date": "2026-12-14",
@@ -168,27 +163,49 @@
     },
     {
       "date": "2026-12-17",
-      "count": 3
+      "count": 11
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0
     }
   ],
   "commits": [
     {
-      "sha": "7680b32fe7d069494b2b998bd52c046299417dc0",
-      "short": "7680b32",
+      "sha": "df190802dd3013b03c5d5dabdec39b08a677be68",
+      "short": "df19080",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "docs(data): PR-001 수식 3개 복원(QA-16) · R-001 제목 한국어 정리",
+      "date": "2026-12-17T12:56:40Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/df190802dd3013b03c5d5dabdec39b08a677be68"
+    },
+    {
+      "sha": "1fde8c6515a64c62e1c0e19501309e6fec77d860",
+      "short": "1fde8c6",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Publish qualified Humor edition 2026-12-17-18.html",
+      "date": "2026-12-17T10:24:14Z",
+      "url": "https://github.com/HyangDan2/humor/commit/1fde8c6515a64c62e1c0e19501309e6fec77d860"
+    },
+    {
+      "sha": "83a1b7a927386388573001642db9aef6bee832ee",
+      "short": "83a1b7a",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-16T21:49:19Z",
-      "url": "https://github.com/HyangDan2/news/commit/7680b32fe7d069494b2b998bd52c046299417dc0"
+      "date": "2026-12-17T10:17:14Z",
+      "url": "https://github.com/HyangDan2/news/commit/83a1b7a927386388573001642db9aef6bee832ee"
     },
     {
-      "sha": "7558830e793e18477305a4747ed5959b728d6f03",
-      "short": "7558830",
+      "sha": "0a5c03c4e7d4b1d7c984f6baab90d314eff55a49",
+      "short": "0a5c03c",
       "repo": "InformationHub",
       "repo_full": "HyangDan2/InformationHub",
-      "message": "fix(us-markets): 12-17 데일리 소매판매·지수 표현 정밀화 (KO·EN)",
-      "date": "2026-12-16T21:36:12Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/7558830e793e18477305a4747ed5959b728d6f03"
+      "message": "fix(chinaai): 12-17 스포트라이트 차트 행 주석 축약 — 좁은 폭 줄바꿈 정리 (KO·EN)",
+      "date": "2026-12-17T10:09:33Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/0a5c03c4e7d4b1d7c984f6baab90d314eff55a49"
     },
     {
       "sha": "123ee000117ee773f68b9428c8d9e588c681b13b",
@@ -198,24 +215,6 @@
       "message": "fix(product): route the user file-open buttons through the platform port (ADOP-WO-0002 C-01)",
       "date": "2026-12-16T06:41:18Z",
       "url": "https://github.com/HyangDan2/ADOP0001/commit/123ee000117ee773f68b9428c8d9e588c681b13b"
-    },
-    {
-      "sha": "9035d0709db5c434696db92f1c36ea9015075ca7",
-      "short": "9035d07",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "docs(b01-s05): Muse HF03 Delta QA PARTIAL",
-      "date": "2026-12-16T04:45:50Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/9035d0709db5c434696db92f1c36ea9015075ca7"
-    },
-    {
-      "sha": "41aa94dbe9babaa14a01fd13c114665334affdcc",
-      "short": "41aa94d",
-      "repo": "ADOP0003",
-      "repo_full": "HyangDan2/ADOP0003",
-      "message": "docs(qa): record independent R2 shared-cost and restart acceptance evidence",
-      "date": "2026-12-15T12:59:23Z",
-      "url": "https://github.com/HyangDan2/ADOP0003/commit/41aa94dbe9babaa14a01fd13c114665334affdcc"
     }
   ]
 }
