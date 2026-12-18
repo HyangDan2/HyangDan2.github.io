@@ -1,8 +1,8 @@
 <div align="center">
 
-# HD2Lab Web-HQ
+# Hello, World! Beyond Dimensions!
 
-**Beyond Dimensions** — Agentic AI Systems, Dynamic Backend Services & Interactive Web Hubs
+**HD2Lab** — Agentic AI Systems, Dynamic Backend Services & Interactive Web Hubs
 
 [![Web-HQ Portal](https://img.shields.io/badge/Portal-hyangdan2.github.io-7C5CFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://hyangdan2.github.io) [![Backend Server](https://img.shields.io/badge/Server-hd2lab.duckdns.org-1E1B4B?style=for-the-badge&logo=nginx&logoColor=white)](https://hd2lab.duckdns.org/)
 
