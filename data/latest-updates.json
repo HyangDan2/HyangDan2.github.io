@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-18T14:11:50.651Z",
+  "generated_at": "2026-12-18T19:51:07.932Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-21",
-    "end": "2026-12-18",
+    "start": "2026-11-22",
+    "end": "2026-12-19",
     "days": 28
   },
-  "total_commits": 2479,
+  "total_commits": 2342,
   "active_repos": 44,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -57,10 +57,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-21",
-      "count": 137
-    },
     {
       "date": "2026-11-22",
       "count": 83
@@ -168,6 +164,10 @@
     {
       "date": "2026-12-18",
       "count": 14
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0
     }
   ],
   "commits": [
