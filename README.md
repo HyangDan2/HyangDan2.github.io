@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, World! Beyond Dimensions!
+# Hello, World!<br>Beyond Dimensions!
 
 **HD2Lab** — Agentic AI Systems, Dynamic Backend Services & Interactive Web Hubs
 
