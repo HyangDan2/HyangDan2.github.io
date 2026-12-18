@@ -24,15 +24,16 @@ HD2Lab builds modular, local-first, and multi-runtime Agentic AI systems designe
 - **Live Server:** [hd2lab.duckdns.org](https://hd2lab.duckdns.org/)
 - Self-hosted dynamic backend and Nginx reverse-proxy gateway serving HD2Lab's live AI, Living, and Service endpoints with unified SSO, automated pipelines, and real-time runtime APIs.
 
-## HD2Lab Hubs
+## What We Build
 
-- [Web-HQ](https://hyangdan2.github.io/) — Central portal & overview
-- [ApplicationHub](https://hyangdan2.github.io/ApplicationHub/) — Browser-based productivity & creative apps
-- [GameHub](https://hyangdan2.github.io/GameHub/) — Browser arcade & interactive experiences
-- [TechnicalHub](https://hyangdan2.github.io/TechnicalHub/) — Architecture & technical profiles
-- [Research-Hub](https://hyangdan2.github.io/Research-Hub/) — Engineering research & benchmarks
-- [HD2's Diary](https://hyangdan2.github.io/diary/) — Build logs & devnotes
-- [InformationHub](https://hyangdan2.github.io/InformationHub/) — Daily AI & market intelligence
+| Area | Focus |
+| :--- | :--- |
+| **AI Intelligence** | Agent systems, orchestration & knowledge engineering. |
+| **Software Engineering** | Applications, platforms & system architecture. |
+| **Automation** | Intelligent workflows & autonomous operations. |
+| **Vision & Optics** | Computer vision, imaging & optical simulation. |
+| **Data Intelligence** | Statistical computing & predictive modeling. |
+| **Creative Technology** | Digital content, multimedia & interactive experiences. |
 
 ## Tech Stack
 
