@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-17T19:48:59.643Z",
+  "generated_at": "2026-12-18T14:07:19.771Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-21",
     "end": "2026-12-18",
     "days": 28
   },
-  "total_commits": 2465,
+  "total_commits": 2478,
   "active_repos": 44,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -167,54 +167,54 @@
     },
     {
       "date": "2026-12-18",
-      "count": 0
+      "count": 13
     }
   ],
   "commits": [
     {
-      "sha": "df190802dd3013b03c5d5dabdec39b08a677be68",
-      "short": "df19080",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "docs(data): PR-001 수식 3개 복원(QA-16) · R-001 제목 한국어 정리",
-      "date": "2026-12-17T12:56:40Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/df190802dd3013b03c5d5dabdec39b08a677be68"
+      "sha": "26c2a86153e771b3dc3d62aea292b24df307d9ca",
+      "short": "26c2a86",
+      "repo": "HyangDan2.github.io",
+      "repo_full": "HyangDan2/HyangDan2.github.io",
+      "message": "docs(readme): add AgentPlace as standalone item",
+      "date": "2026-12-18T14:06:14Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/26c2a86153e771b3dc3d62aea292b24df307d9ca"
     },
     {
-      "sha": "1fde8c6515a64c62e1c0e19501309e6fec77d860",
-      "short": "1fde8c6",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "Publish qualified Humor edition 2026-12-17-18.html",
-      "date": "2026-12-17T10:24:14Z",
-      "url": "https://github.com/HyangDan2/humor/commit/1fde8c6515a64c62e1c0e19501309e6fec77d860"
-    },
-    {
-      "sha": "83a1b7a927386388573001642db9aef6bee832ee",
-      "short": "83a1b7a",
+      "sha": "b18e683455fecd99ef8b2afdd735254edb70cf50",
+      "short": "b18e683",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-17T10:17:14Z",
-      "url": "https://github.com/HyangDan2/news/commit/83a1b7a927386388573001642db9aef6bee832ee"
+      "date": "2026-12-18T10:07:12Z",
+      "url": "https://github.com/HyangDan2/news/commit/b18e683455fecd99ef8b2afdd735254edb70cf50"
     },
     {
-      "sha": "0a5c03c4e7d4b1d7c984f6baab90d314eff55a49",
-      "short": "0a5c03c",
+      "sha": "7f0d42d767c21377bf148b476da3dc830586d0b1",
+      "short": "7f0d42d",
       "repo": "InformationHub",
       "repo_full": "HyangDan2/InformationHub",
-      "message": "fix(chinaai): 12-17 스포트라이트 차트 행 주석 축약 — 좁은 폭 줄바꿈 정리 (KO·EN)",
-      "date": "2026-12-17T10:09:33Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/0a5c03c4e7d4b1d7c984f6baab90d314eff55a49"
+      "message": "fix(chinaai): 12-18 스포트라이트 차트 행 주석 축약 — 좁은 폭 줄바꿈 정리 (KO·EN)",
+      "date": "2026-12-18T10:00:28Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/7f0d42d767c21377bf148b476da3dc830586d0b1"
     },
     {
-      "sha": "123ee000117ee773f68b9428c8d9e588c681b13b",
-      "short": "123ee00",
-      "repo": "ADOP0001",
-      "repo_full": "HyangDan2/ADOP0001",
-      "message": "fix(product): route the user file-open buttons through the platform port (ADOP-WO-0002 C-01)",
-      "date": "2026-12-16T06:41:18Z",
-      "url": "https://github.com/HyangDan2/ADOP0001/commit/123ee000117ee773f68b9428c8d9e588c681b13b"
+      "sha": "25b006a9071a33a9c19c7ee3e37255f6b38d9862",
+      "short": "25b006a",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Publish qualified Humor edition 2026-12-18-18.html",
+      "date": "2026-12-18T09:54:47Z",
+      "url": "https://github.com/HyangDan2/humor/commit/25b006a9071a33a9c19c7ee3e37255f6b38d9862"
+    },
+    {
+      "sha": "77df0a41c0bd7938db06b92322938861c2562bda",
+      "short": "77df0a4",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "Record WP-B ADDENDUM 02 QA pacing and evidence fidelity checks",
+      "date": "2026-12-18T01:03:12Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/77df0a41c0bd7938db06b92322938861c2562bda"
     }
   ]
 }
