@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-18T14:07:19.771Z",
+  "generated_at": "2026-12-18T14:11:50.651Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-21",
     "end": "2026-12-18",
     "days": 28
   },
-  "total_commits": 2478,
+  "total_commits": 2479,
   "active_repos": 44,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -167,18 +167,18 @@
     },
     {
       "date": "2026-12-18",
-      "count": 13
+      "count": 14
     }
   ],
   "commits": [
     {
-      "sha": "26c2a86153e771b3dc3d62aea292b24df307d9ca",
-      "short": "26c2a86",
+      "sha": "2f6088a78e8c4f2af1cdf052f7cbe19e62858f61",
+      "short": "2f6088a",
       "repo": "HyangDan2.github.io",
       "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "docs(readme): add AgentPlace as standalone item",
-      "date": "2026-12-18T14:06:14Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/26c2a86153e771b3dc3d62aea292b24df307d9ca"
+      "message": "docs(readme): redesign with badges and Dynamic Backend Server section",
+      "date": "2026-12-18T14:10:59Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/2f6088a78e8c4f2af1cdf052f7cbe19e62858f61"
     },
     {
       "sha": "b18e683455fecd99ef8b2afdd735254edb70cf50",
