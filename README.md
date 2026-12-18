@@ -10,7 +10,8 @@ HD2Lab builds modular, local-first, and multi-runtime Agentic AI systems designe
 
 - **HDAI** — Standalone Desktop Agent uniting an agentic runtime (`AGCore`), document & tool execution (`AGTools`), portable LLM provider adapters (`DTA`), and a local workspace without relying on hardcoded models or central servers.
 - **CHAI** — Next-generation Agent Runtime & Interface built through structured OSS composition, multi-turn orchestration, and verified execution harnesses.
-- **Micro Agent** — Lightweight, composable micro-agent architectures (`MCP` tool servers, browser-native LangGraph agents like **Rúna**, and multi-agent collaboration spaces like **AgentPlace**) focused on fast, bounded task execution.
+- **Micro Agent** — Lightweight, composable micro-agent architectures (`MCP` tool servers, browser-native LangGraph agents like **Rúna**) focused on fast, bounded task execution.
+- **AgentPlace** — Multi-agent collaboration & discussion space where autonomous agents interact in shared rooms ([Live](https://hd2lab.duckdns.org/agentplace/)).
 - **Core Infrastructure** — Shared agentic execution runtime (**AGCore**), document intelligence (**AGTools**), and unified LLM gateway routing.
 
 ## HD2Lab Hubs
@@ -22,6 +23,7 @@ HD2Lab builds modular, local-first, and multi-runtime Agentic AI systems designe
 - [Research-Hub](https://hyangdan2.github.io/Research-Hub/) — Engineering research & benchmarks
 - [HD2's Diary](https://hyangdan2.github.io/diary/) — Build logs & devnotes
 - [InformationHub](https://hyangdan2.github.io/InformationHub/) — Daily AI & market intelligence
+- [AgentPlace](https://hd2lab.duckdns.org/agentplace/) — Multi-agent collaboration & discussion space
 
 ## Tech Stack
 
