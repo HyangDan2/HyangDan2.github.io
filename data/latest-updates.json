@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-18T23:53:42.543Z",
+  "generated_at": "2026-12-19T01:40:45.548Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-22",
     "end": "2026-12-19",
     "days": 28
   },
-  "total_commits": 2347,
-  "active_repos": 44,
+  "total_commits": 2349,
+  "active_repos": 45,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -26,6 +26,7 @@
     "HyangDan2/HD2Launcher",
     "HyangDan2/HyangDan2.github.io",
     "HyangDan2/InformationHub",
+    "HyangDan2/LMPilot0002",
     "HyangDan2/MSPilot0001",
     "HyangDan2/PKPilot0002",
     "HyangDan2/PKPilot0003",
@@ -167,18 +168,27 @@
     },
     {
       "date": "2026-12-19",
-      "count": 5
+      "count": 7
     }
   ],
   "commits": [
     {
-      "sha": "130c021a4e39cf457ac4f8ad4295b893acefc25a",
-      "short": "130c021",
+      "sha": "5c60b3e7e8ea71efb71786160e2091a3e95ab40b",
+      "short": "5c60b3e",
       "repo": "HyangDan2.github.io",
       "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "docs(readme): split header title into two lines",
-      "date": "2026-12-18T23:52:58Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/130c021a4e39cf457ac4f8ad4295b893acefc25a"
+      "message": "docs(readme): revert to pre-redesign README",
+      "date": "2026-12-19T01:39:58Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/5c60b3e7e8ea71efb71786160e2091a3e95ab40b"
+    },
+    {
+      "sha": "11727ec0c28a8f4221653314f3e5a598af0011b2",
+      "short": "11727ec",
+      "repo": "LMPilot0002",
+      "repo_full": "HyangDan2/LMPilot0002",
+      "message": "Remove leftover secret handling issues and add env var key fallback",
+      "date": "2026-12-18T23:57:19Z",
+      "url": "https://github.com/HyangDan2/LMPilot0002/commit/11727ec0c28a8f4221653314f3e5a598af0011b2"
     },
     {
       "sha": "f3a60c258a7309fcd3acdb34b2e8b85f8733802a",
@@ -206,15 +216,6 @@
       "message": "Publish qualified Humor edition 2026-12-18-18.html",
       "date": "2026-12-18T09:54:47Z",
       "url": "https://github.com/HyangDan2/humor/commit/25b006a9071a33a9c19c7ee3e37255f6b38d9862"
-    },
-    {
-      "sha": "77df0a41c0bd7938db06b92322938861c2562bda",
-      "short": "77df0a4",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "Record WP-B ADDENDUM 02 QA pacing and evidence fidelity checks",
-      "date": "2026-12-18T01:03:12Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/77df0a41c0bd7938db06b92322938861c2562bda"
     }
   ]
 }
