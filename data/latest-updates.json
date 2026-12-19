@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-19T01:40:45.548Z",
+  "generated_at": "2026-12-19T19:11:00.003Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-22",
-    "end": "2026-12-19",
+    "start": "2026-11-23",
+    "end": "2026-12-20",
     "days": 28
   },
-  "total_commits": 2349,
-  "active_repos": 45,
+  "total_commits": 2269,
+  "active_repos": 46,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -24,6 +24,7 @@
     "HyangDan2/EDPilot0001",
     "HyangDan2/GameHub",
     "HyangDan2/HD2Launcher",
+    "HyangDan2/HyangDan2",
     "HyangDan2/HyangDan2.github.io",
     "HyangDan2/InformationHub",
     "HyangDan2/LMPilot0002",
@@ -58,10 +59,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-22",
-      "count": 83
-    },
     {
       "date": "2026-11-23",
       "count": 79
@@ -168,10 +165,41 @@
     },
     {
       "date": "2026-12-19",
-      "count": 7
+      "count": 10
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
     }
   ],
   "commits": [
+    {
+      "sha": "6d8183b4fb2ec70ddd33c5ae34d23835b58c030f",
+      "short": "6d8183b",
+      "repo": "news",
+      "repo_full": "HyangDan2/news",
+      "message": "Publish news batch",
+      "date": "2026-12-19T10:27:22Z",
+      "url": "https://github.com/HyangDan2/news/commit/6d8183b4fb2ec70ddd33c5ae34d23835b58c030f"
+    },
+    {
+      "sha": "7ebcc0e79fa5cf83e77b3365e16c644fdfe24820",
+      "short": "7ebcc0e",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Publish qualified Humor edition 2026-12-19-13.html",
+      "date": "2026-12-19T04:44:15Z",
+      "url": "https://github.com/HyangDan2/humor/commit/7ebcc0e79fa5cf83e77b3365e16c644fdfe24820"
+    },
+    {
+      "sha": "0d50e8682265911b2a6a38c0002efff2e70b7955",
+      "short": "0d50e86",
+      "repo": "HyangDan2",
+      "repo_full": "HyangDan2/HyangDan2",
+      "message": "docs(readme): overhaul profile README with Agentic AI focus and What We Build",
+      "date": "2026-12-19T01:40:42Z",
+      "url": "https://github.com/HyangDan2/HyangDan2/commit/0d50e8682265911b2a6a38c0002efff2e70b7955"
+    },
     {
       "sha": "5c60b3e7e8ea71efb71786160e2091a3e95ab40b",
       "short": "5c60b3e",
@@ -189,33 +217,6 @@
       "message": "Remove leftover secret handling issues and add env var key fallback",
       "date": "2026-12-18T23:57:19Z",
       "url": "https://github.com/HyangDan2/LMPilot0002/commit/11727ec0c28a8f4221653314f3e5a598af0011b2"
-    },
-    {
-      "sha": "f3a60c258a7309fcd3acdb34b2e8b85f8733802a",
-      "short": "f3a60c2",
-      "repo": "news",
-      "repo_full": "HyangDan2/news",
-      "message": "Publish news batch",
-      "date": "2026-12-18T21:37:22Z",
-      "url": "https://github.com/HyangDan2/news/commit/f3a60c258a7309fcd3acdb34b2e8b85f8733802a"
-    },
-    {
-      "sha": "4e1534d078ae45181c93dd0e2f4900f3a9629dcc",
-      "short": "4e1534d",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "feat(us-markets): 12-19 US Markets 데일리·아마존 스포트라이트 발행 (KO·EN)",
-      "date": "2026-12-18T21:35:13Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/4e1534d078ae45181c93dd0e2f4900f3a9629dcc"
-    },
-    {
-      "sha": "25b006a9071a33a9c19c7ee3e37255f6b38d9862",
-      "short": "25b006a",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "Publish qualified Humor edition 2026-12-18-18.html",
-      "date": "2026-12-18T09:54:47Z",
-      "url": "https://github.com/HyangDan2/humor/commit/25b006a9071a33a9c19c7ee3e37255f6b38d9862"
     }
   ]
 }
