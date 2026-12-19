@@ -1,67 +1,29 @@
-<div align="center">
+# HD2Lab Web-HQ
 
-# Hello, World!<br>Beyond Dimensions!
+HD2Lab HQ: the English-language entry point for EduHub, GameHub, and TechnicalHub, with an About dialog and email contact. Research archives and education authoring documentation remain available in this repository.
 
-**HD2Lab** — Agentic AI Systems, Dynamic Backend Services & Interactive Web Hubs
+[Live website](https://hyangdan2.github.io)
 
-[![Web-HQ Portal](https://img.shields.io/badge/Portal-hyangdan2.github.io-7C5CFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://hyangdan2.github.io) [![Backend Server](https://img.shields.io/badge/Server-hd2lab.duckdns.org-1E1B4B?style=for-the-badge&logo=nginx&logoColor=white)](https://hd2lab.duckdns.org/)
+- [HQ](index.html)
+- [EduHub](https://hyangdan2.github.io/EduHub/)
+- [GameHub](https://hyangdan2.github.io/GameHub/)
+- [TechnicalHub](https://hyangdan2.github.io/TechnicalHub/)
+- [Stock and ETF analysis](analysis.html)
+- [Machine Learning Study — Korean](https://hyangdan2.github.io/EDPilot0001/)
+- [Education authoring Harness Guide](docs/education-harness-guide.md)
+- [Web-HQ Harness Guide](docs/HARNESS_GUIDE.md)
+- [Multi-application architecture Phase 1](docs/platform-architecture/phase1/README.md)
 
-</div>
+MLStudy is now maintained and built independently in the sibling `EDPilot0001/`
+project: [source repository](https://github.com/HyangDan2/EDPilot0001).
+Its Korean-only site is deployed through that repository's GitHub Pages workflow.
+Web-HQ retains the education authoring guide and the public site link.
 
----
+Serve Web-HQ locally:
 
-## Agentic AI Focus
+```sh
+python3 -m http.server 8000
+```
 
-HD2Lab builds modular, local-first, and multi-runtime Agentic AI systems designed to operate across desktop, browser, and server environments.
-
-- **HDAI** — Standalone Desktop Agent uniting an agentic runtime (`AGCore`), document & tool execution (`AGTools`), portable LLM provider adapters (`DTA`), and a local workspace without relying on hardcoded models or central servers.
-- **CHAI** — Next-generation Agent Runtime & Interface built through structured OSS composition, multi-turn orchestration, and verified execution harnesses.
-- **Micro Agent** — Lightweight, composable micro-agent architectures (`MCP` tool servers and browser-native LangGraph agents like **Rúna**) focused on fast, bounded task execution.
-- **Core Infrastructure** — Shared agentic execution runtime (**AGCore**), document intelligence (**AGTools**), and unified LLM gateway routing.
-
-## Dynamic Backend Server
-
-- **Live Server:** [hd2lab.duckdns.org](https://hd2lab.duckdns.org/)
-- Self-hosted dynamic backend and Nginx reverse-proxy gateway serving HD2Lab's live AI, Living, and Service endpoints with unified SSO, automated pipelines, and real-time runtime APIs.
-
-## What We Build
-
-| Area | Focus |
-| :--- | :--- |
-| **AI Intelligence** | Agent systems, orchestration & knowledge engineering. |
-| **Software Engineering** | Applications, platforms & system architecture. |
-| **Automation** | Intelligent workflows & autonomous operations. |
-| **Vision & Optics** | Computer vision, imaging & optical simulation. |
-| **Data Intelligence** | Statistical computing & predictive modeling. |
-| **Creative Technology** | Digital content, multimedia & interactive experiences. |
-
-## Tech Stack
-
-**Agentic AI & Runtime**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-7C5CFF?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
-
-**Backend & Infrastructure**  
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![systemd](https://img.shields.io/badge/systemd-20232A?style=for-the-badge&logo=linux&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Web & Frontend**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
-
-**Desktop & CI**  
-![WebView2](https://img.shields.io/badge/WebView2-0078D4?style=for-the-badge&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-## Contact
-
-- Email: `hyperdimensionaldesignlab@gmail.com`
+Open `http://localhost:8000/`. The HQ and analysis pages use static HTML,
+CSS, and JavaScript and share `assets/favicon.svg`.
