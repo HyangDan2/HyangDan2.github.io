@@ -1,19 +1,18 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-19T19:11:00.003Z",
+  "generated_at": "2026-12-20T19:25:13.462Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-23",
-    "end": "2026-12-20",
+    "start": "2026-11-24",
+    "end": "2026-12-21",
     "days": 28
   },
-  "total_commits": 2269,
-  "active_repos": 46,
+  "total_commits": 2223,
+  "active_repos": 45,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
     "HyangDan2/ADOP0003",
-    "HyangDan2/AGPilot0001",
     "HyangDan2/AGPilot0004",
     "HyangDan2/AGPilot0005",
     "HyangDan2/AGPilot0006",
@@ -59,10 +58,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-23",
-      "count": 79
-    },
     {
       "date": "2026-11-24",
       "count": 101
@@ -169,54 +164,58 @@
     },
     {
       "date": "2026-12-20",
-      "count": 0
+      "count": 30
+    },
+    {
+      "date": "2026-12-21",
+      "count": 3
     }
   ],
   "commits": [
     {
-      "sha": "6d8183b4fb2ec70ddd33c5ae34d23835b58c030f",
-      "short": "6d8183b",
+      "sha": "d92ffa301d7fa466bcfec9f0fe66d3959861aa54",
+      "short": "d92ffa3",
+      "repo": "PKPilot0026",
+      "repo_full": "HyangDan2/PKPilot0026",
+      "message": "docs(release): R1.1-RC1 C09·C01~C13 원문 실행 기록 (13/13 PASS, 제품 9a84e5b)",
+      "date": "2026-12-20T15:44:27Z",
+      "url": "https://github.com/HyangDan2/PKPilot0026/commit/d92ffa301d7fa466bcfec9f0fe66d3959861aa54"
+    },
+    {
+      "sha": "4ef23f6749ae38a8d4ad8d0c1097880f63b7b519",
+      "short": "4ef23f6",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "docs(wpb): freeze failed checkpoint and hand off engineering to Antigravity",
+      "date": "2026-12-20T11:48:30Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/4ef23f6749ae38a8d4ad8d0c1097880f63b7b519"
+    },
+    {
+      "sha": "e7fe382f3294fb5b6998926b43126f39dd869258",
+      "short": "e7fe382",
+      "repo": "AGPilot0007",
+      "repo_full": "HyangDan2/AGPilot0007",
+      "message": "fix(security): upgrade vite to 6.4.6 and bind dev server to 127.0.0.1",
+      "date": "2026-12-20T11:46:02Z",
+      "url": "https://github.com/HyangDan2/AGPilot0007/commit/e7fe382f3294fb5b6998926b43126f39dd869258"
+    },
+    {
+      "sha": "0e77cdc3b4b65396a15751a3cbb266a5e4775127",
+      "short": "0e77cdc",
+      "repo": "AGPilot0005",
+      "repo_full": "HyangDan2/AGPilot0005",
+      "message": "docs: use actual HD2AI Beta product for live UAT; prohibit QA bridge expansion",
+      "date": "2026-12-20T11:45:09Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/0e77cdc3b4b65396a15751a3cbb266a5e4775127"
+    },
+    {
+      "sha": "8e70ce20ecb0ff4e0ebf9f0797fec473b60cbfd4",
+      "short": "8e70ce2",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-19T10:27:22Z",
-      "url": "https://github.com/HyangDan2/news/commit/6d8183b4fb2ec70ddd33c5ae34d23835b58c030f"
-    },
-    {
-      "sha": "7ebcc0e79fa5cf83e77b3365e16c644fdfe24820",
-      "short": "7ebcc0e",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "Publish qualified Humor edition 2026-12-19-13.html",
-      "date": "2026-12-19T04:44:15Z",
-      "url": "https://github.com/HyangDan2/humor/commit/7ebcc0e79fa5cf83e77b3365e16c644fdfe24820"
-    },
-    {
-      "sha": "0d50e8682265911b2a6a38c0002efff2e70b7955",
-      "short": "0d50e86",
-      "repo": "HyangDan2",
-      "repo_full": "HyangDan2/HyangDan2",
-      "message": "docs(readme): overhaul profile README with Agentic AI focus and What We Build",
-      "date": "2026-12-19T01:40:42Z",
-      "url": "https://github.com/HyangDan2/HyangDan2/commit/0d50e8682265911b2a6a38c0002efff2e70b7955"
-    },
-    {
-      "sha": "5c60b3e7e8ea71efb71786160e2091a3e95ab40b",
-      "short": "5c60b3e",
-      "repo": "HyangDan2.github.io",
-      "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "docs(readme): revert to pre-redesign README",
-      "date": "2026-12-19T01:39:58Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/5c60b3e7e8ea71efb71786160e2091a3e95ab40b"
-    },
-    {
-      "sha": "11727ec0c28a8f4221653314f3e5a598af0011b2",
-      "short": "11727ec",
-      "repo": "LMPilot0002",
-      "repo_full": "HyangDan2/LMPilot0002",
-      "message": "Remove leftover secret handling issues and add env var key fallback",
-      "date": "2026-12-18T23:57:19Z",
-      "url": "https://github.com/HyangDan2/LMPilot0002/commit/11727ec0c28a8f4221653314f3e5a598af0011b2"
+      "date": "2026-12-20T10:27:21Z",
+      "url": "https://github.com/HyangDan2/news/commit/8e70ce20ecb0ff4e0ebf9f0797fec473b60cbfd4"
     }
   ]
 }
