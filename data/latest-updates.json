@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-21T22:41:05.441Z",
+  "generated_at": "2026-12-22T20:54:16.991Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-25",
-    "end": "2026-12-22",
+    "start": "2026-11-26",
+    "end": "2026-12-23",
     "days": 28
   },
-  "total_commits": 2165,
+  "total_commits": 2092,
   "active_repos": 46,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -59,10 +59,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-25",
-      "count": 114
-    },
     {
       "date": "2026-11-26",
       "count": 69
@@ -169,54 +165,58 @@
     },
     {
       "date": "2026-12-22",
+      "count": 41
+    },
+    {
+      "date": "2026-12-23",
       "count": 3
     }
   ],
   "commits": [
     {
-      "sha": "bea3dc9545fd4cf69337ec4911ac747cdf32278f",
-      "short": "bea3dc9",
+      "sha": "72b63c107e23655254fee44053b119ce5aed967f",
+      "short": "72b63c1",
       "repo": "PKPilot0026",
       "repo_full": "HyangDan2/PKPilot0026",
-      "message": "test(e2e): R1.2 m-8 UI E2E 2건 — 트랜잭션 중간 실패 abort 무변경·텍스트 수정 직후 선두 Backspace 병합",
-      "date": "2026-12-21T22:36:44Z",
-      "url": "https://github.com/HyangDan2/PKPilot0026/commit/bea3dc9545fd4cf69337ec4911ac747cdf32278f"
+      "message": "feat(workbench): R1.3 Gate 1 — 공통 헤더/파일·편집 메뉴, XLSX 포커스 교정, 문서별 툴바·컨텍스트 패널, DOCX 페이지 시트, PPTX 썸네일",
+      "date": "2026-12-22T16:51:15Z",
+      "url": "https://github.com/HyangDan2/PKPilot0026/commit/72b63c107e23655254fee44053b119ce5aed967f"
     },
     {
-      "sha": "938bbe32fc9cc23260ae8cb129f9fb5e213a4ff4",
-      "short": "938bbe3",
+      "sha": "6323273b7dec25babe570098460b0a824976d611",
+      "short": "6323273",
+      "repo": "AGPilot0005",
+      "repo_full": "HyangDan2/AGPilot0005",
+      "message": "docs(agents): establish real-use HDAI Agentic UAT policy",
+      "date": "2026-12-22T15:45:04Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/6323273b7dec25babe570098460b0a824976d611"
+    },
+    {
+      "sha": "e9bc23582a53598f5198a237cc4327f25990aeff",
+      "short": "e9bc235",
+      "repo": "AGPilot0006",
+      "repo_full": "HyangDan2/AGPilot0006",
+      "message": "Integrate HF03 carry-forward corrections for S06 candidate",
+      "date": "2026-12-22T10:33:14Z",
+      "url": "https://github.com/HyangDan2/AGPilot0006/commit/e9bc23582a53598f5198a237cc4327f25990aeff"
+    },
+    {
+      "sha": "cd104c1461b433c6540696ee6fe5f3069e1940de",
+      "short": "cd104c1",
+      "repo": "InformationHub",
+      "repo_full": "HyangDan2/InformationHub",
+      "message": "feat(chinaai): 12-22 ChinaAI 데일리·SMIC 스포트라이트 발행 (KO·EN)",
+      "date": "2026-12-22T09:57:44Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/cd104c1461b433c6540696ee6fe5f3069e1940de"
+    },
+    {
+      "sha": "f65d7cf0653dfca8e60218e570439af603360412",
+      "short": "f65d7cf",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-21T21:37:17Z",
-      "url": "https://github.com/HyangDan2/news/commit/938bbe32fc9cc23260ae8cb129f9fb5e213a4ff4"
-    },
-    {
-      "sha": "aa2af527f8c3c2a66cf8315a8657d3c003430235",
-      "short": "aa2af52",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "feat(us-markets): 12-22 US Markets 데일리·알파벳 스포트라이트 발행 (KO·EN)",
-      "date": "2026-12-21T21:35:11Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/aa2af527f8c3c2a66cf8315a8657d3c003430235"
-    },
-    {
-      "sha": "98accd6e52b0e43ebea6c6eb47cfa1f3b9b43b98",
-      "short": "98accd6",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "Publish qualified Humor edition 2026-12-21-18.html",
-      "date": "2026-12-21T09:24:41Z",
-      "url": "https://github.com/HyangDan2/humor/commit/98accd6e52b0e43ebea6c6eb47cfa1f3b9b43b98"
-    },
-    {
-      "sha": "4ef23f6749ae38a8d4ad8d0c1097880f63b7b519",
-      "short": "4ef23f6",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "docs(wpb): freeze failed checkpoint and hand off engineering to Antigravity",
-      "date": "2026-12-20T11:48:30Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/4ef23f6749ae38a8d4ad8d0c1097880f63b7b519"
+      "date": "2026-12-22T09:57:28Z",
+      "url": "https://github.com/HyangDan2/news/commit/f65d7cf0653dfca8e60218e570439af603360412"
     }
   ]
 }
