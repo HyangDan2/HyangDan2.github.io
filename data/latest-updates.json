@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-22T20:54:16.991Z",
+  "generated_at": "2026-12-23T20:47:00.643Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-26",
-    "end": "2026-12-23",
+    "start": "2026-11-27",
+    "end": "2026-12-24",
     "days": 28
   },
-  "total_commits": 2092,
+  "total_commits": 2064,
   "active_repos": 46,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -59,10 +59,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-26",
-      "count": 69
-    },
     {
       "date": "2026-11-27",
       "count": 301
@@ -169,54 +165,58 @@
     },
     {
       "date": "2026-12-23",
-      "count": 3
+      "count": 30
+    },
+    {
+      "date": "2026-12-24",
+      "count": 14
     }
   ],
   "commits": [
     {
-      "sha": "72b63c107e23655254fee44053b119ce5aed967f",
-      "short": "72b63c1",
+      "sha": "0dcfe41b7988d103f5c2c659e2641f512c54e936",
+      "short": "0dcfe41",
       "repo": "PKPilot0026",
       "repo_full": "HyangDan2/PKPilot0026",
-      "message": "feat(workbench): R1.3 Gate 1 — 공통 헤더/파일·편집 메뉴, XLSX 포커스 교정, 문서별 툴바·컨텍스트 패널, DOCX 페이지 시트, PPTX 썸네일",
-      "date": "2026-12-22T16:51:15Z",
-      "url": "https://github.com/HyangDan2/PKPilot0026/commit/72b63c107e23655254fee44053b119ce5aed967f"
+      "message": "feat(workbench): R1.3 FINAL delta B — D1 중첩 그림 명시 fallback·본문 2장 실렌더링 E2E, m-3 거절 사유 표시",
+      "date": "2026-12-23T19:04:05Z",
+      "url": "https://github.com/HyangDan2/PKPilot0026/commit/0dcfe41b7988d103f5c2c659e2641f512c54e936"
     },
     {
-      "sha": "6323273b7dec25babe570098460b0a824976d611",
-      "short": "6323273",
+      "sha": "c55f912aa74b4dbd0443986d995700af71a95d57",
+      "short": "c55f912",
+      "repo": "PKPilot0006",
+      "repo_full": "HyangDan2/PKPilot0006",
+      "message": "fix(integration): #10 QA 교정 A+B 병합 — static-check src 예산 160000→165000 chars",
+      "date": "2026-12-23T16:55:08Z",
+      "url": "https://github.com/HyangDan2/PKPilot0006/commit/c55f912aa74b4dbd0443986d995700af71a95d57"
+    },
+    {
+      "sha": "65d6ae73fbeeff8b6ee1fea3a4d678051430bfc8",
+      "short": "65d6ae7",
       "repo": "AGPilot0005",
       "repo_full": "HyangDan2/AGPilot0005",
-      "message": "docs(agents): establish real-use HDAI Agentic UAT policy",
-      "date": "2026-12-22T15:45:04Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/6323273b7dec25babe570098460b0a824976d611"
+      "message": "docs: prohibit scenario-specific agent execution rules across work orders",
+      "date": "2026-12-23T16:52:09Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/65d6ae73fbeeff8b6ee1fea3a4d678051430bfc8"
     },
     {
-      "sha": "e9bc23582a53598f5198a237cc4327f25990aeff",
-      "short": "e9bc235",
-      "repo": "AGPilot0006",
-      "repo_full": "HyangDan2/AGPilot0006",
-      "message": "Integrate HF03 carry-forward corrections for S06 candidate",
-      "date": "2026-12-22T10:33:14Z",
-      "url": "https://github.com/HyangDan2/AGPilot0006/commit/e9bc23582a53598f5198a237cc4327f25990aeff"
+      "sha": "4a4eaab00e14b2d893359614493cd94734813090",
+      "short": "4a4eaab",
+      "repo": "humor",
+      "repo_full": "HyangDan2/humor",
+      "message": "Improve get_response with retries and timeout",
+      "date": "2026-12-23T14:05:58Z",
+      "url": "https://github.com/HyangDan2/humor/commit/4a4eaab00e14b2d893359614493cd94734813090"
     },
     {
-      "sha": "cd104c1461b433c6540696ee6fe5f3069e1940de",
-      "short": "cd104c1",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "feat(chinaai): 12-22 ChinaAI 데일리·SMIC 스포트라이트 발행 (KO·EN)",
-      "date": "2026-12-22T09:57:44Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/cd104c1461b433c6540696ee6fe5f3069e1940de"
-    },
-    {
-      "sha": "f65d7cf0653dfca8e60218e570439af603360412",
-      "short": "f65d7cf",
+      "sha": "daf07077f8350ccd06b7ee3afdd7f598a8e1fb7e",
+      "short": "daf0707",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-22T09:57:28Z",
-      "url": "https://github.com/HyangDan2/news/commit/f65d7cf0653dfca8e60218e570439af603360412"
+      "date": "2026-12-23T10:37:16Z",
+      "url": "https://github.com/HyangDan2/news/commit/daf07077f8350ccd06b7ee3afdd7f598a8e1fb7e"
     }
   ]
 }
