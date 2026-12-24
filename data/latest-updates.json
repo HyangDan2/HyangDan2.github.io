@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-24T20:43:34.610Z",
+  "generated_at": "2026-12-24T21:52:47.747Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-28",
     "end": "2026-12-25",
     "days": 28
   },
-  "total_commits": 1805,
-  "active_repos": 47,
+  "total_commits": 1707,
+  "active_repos": 46,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -43,7 +43,6 @@
     "HyangDan2/PKPilot0015",
     "HyangDan2/PKPilot0018",
     "HyangDan2/PKPilot0019",
-    "HyangDan2/PKPilot0021",
     "HyangDan2/PKPilot0022",
     "HyangDan2/PKPilot0023",
     "HyangDan2/PKPilot0024",
@@ -66,11 +65,11 @@
     },
     {
       "date": "2026-11-29",
-      "count": 90
+      "count": 72
     },
     {
       "date": "2026-11-30",
-      "count": 75
+      "count": 59
     },
     {
       "date": "2026-12-01",
@@ -78,31 +77,31 @@
     },
     {
       "date": "2026-12-02",
-      "count": 64
+      "count": 62
     },
     {
       "date": "2026-12-03",
-      "count": 57
+      "count": 53
     },
     {
       "date": "2026-12-04",
-      "count": 57
+      "count": 48
     },
     {
       "date": "2026-12-05",
-      "count": 70
+      "count": 60
     },
     {
       "date": "2026-12-06",
-      "count": 74
+      "count": 68
     },
     {
       "date": "2026-12-07",
-      "count": 64
+      "count": 61
     },
     {
       "date": "2026-12-08",
-      "count": 67
+      "count": 41
     },
     {
       "date": "2026-12-09",
@@ -110,11 +109,11 @@
     },
     {
       "date": "2026-12-10",
-      "count": 132
+      "count": 131
     },
     {
       "date": "2026-12-11",
-      "count": 74
+      "count": 70
     },
     {
       "date": "2026-12-12",
@@ -170,10 +169,19 @@
     },
     {
       "date": "2026-12-25",
-      "count": 16
+      "count": 17
     }
   ],
   "commits": [
+    {
+      "sha": "4e1bcf80bfd0153327a8fe8ab4f9dd9a1720bd01",
+      "short": "4e1bcf8",
+      "repo": "InformationHub",
+      "repo_full": "HyangDan2/InformationHub",
+      "message": "feat(us-markets): 12-25 US Markets 데일리·앤트로픽 스포트라이트 발행 (KO·EN)",
+      "date": "2026-12-24T21:46:05Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/4e1bcf80bfd0153327a8fe8ab4f9dd9a1720bd01"
+    },
     {
       "sha": "b9825718b47f07e7230275ee558740f95a175b0f",
       "short": "b982571",
@@ -209,15 +217,6 @@
       "message": "fix(r20-int): mcp_host.rs try_wait 가변 대여 교정 — Windows/macOS Tauri build 컴파일 오류(borrow &mut)",
       "date": "2026-12-24T14:58:43Z",
       "url": "https://github.com/HyangDan2/PKPilot0026/commit/6d8c37810fc775d4982ae2238a0602b60fe9910a"
-    },
-    {
-      "sha": "b461cf4b888c4507cdc7fc4fc6877adda48a8650",
-      "short": "b461cf4",
-      "repo": "news",
-      "repo_full": "HyangDan2/news",
-      "message": "Publish news batch",
-      "date": "2026-12-24T10:27:12Z",
-      "url": "https://github.com/HyangDan2/news/commit/b461cf4b888c4507cdc7fc4fc6877adda48a8650"
     }
   ]
 }
