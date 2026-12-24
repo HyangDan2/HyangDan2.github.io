@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-23T20:47:00.643Z",
+  "generated_at": "2026-12-24T20:43:34.610Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-27",
-    "end": "2026-12-24",
+    "start": "2026-11-28",
+    "end": "2026-12-25",
     "days": 28
   },
-  "total_commits": 2064,
-  "active_repos": 46,
+  "total_commits": 1805,
+  "active_repos": 47,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
@@ -49,6 +49,7 @@
     "HyangDan2/PKPilot0024",
     "HyangDan2/PKPilot0025",
     "HyangDan2/PKPilot0026",
+    "HyangDan2/PKPilot0027",
     "HyangDan2/QDPilot0001",
     "HyangDan2/Research-Hub",
     "HyangDan2/TechnicalHub",
@@ -59,10 +60,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-27",
-      "count": 301
-    },
     {
       "date": "2026-11-28",
       "count": 251
@@ -169,54 +166,58 @@
     },
     {
       "date": "2026-12-24",
-      "count": 14
+      "count": 40
+    },
+    {
+      "date": "2026-12-25",
+      "count": 16
     }
   ],
   "commits": [
     {
-      "sha": "0dcfe41b7988d103f5c2c659e2641f512c54e936",
-      "short": "0dcfe41",
-      "repo": "PKPilot0026",
-      "repo_full": "HyangDan2/PKPilot0026",
-      "message": "feat(workbench): R1.3 FINAL delta B — D1 중첩 그림 명시 fallback·본문 2장 실렌더링 E2E, m-3 거절 사유 표시",
-      "date": "2026-12-23T19:04:05Z",
-      "url": "https://github.com/HyangDan2/PKPilot0026/commit/0dcfe41b7988d103f5c2c659e2641f512c54e936"
-    },
-    {
-      "sha": "c55f912aa74b4dbd0443986d995700af71a95d57",
-      "short": "c55f912",
-      "repo": "PKPilot0006",
-      "repo_full": "HyangDan2/PKPilot0006",
-      "message": "fix(integration): #10 QA 교정 A+B 병합 — static-check src 예산 160000→165000 chars",
-      "date": "2026-12-23T16:55:08Z",
-      "url": "https://github.com/HyangDan2/PKPilot0006/commit/c55f912aa74b4dbd0443986d995700af71a95d57"
-    },
-    {
-      "sha": "65d6ae73fbeeff8b6ee1fea3a4d678051430bfc8",
-      "short": "65d6ae7",
+      "sha": "b9825718b47f07e7230275ee558740f95a175b0f",
+      "short": "b982571",
       "repo": "AGPilot0005",
       "repo_full": "HyangDan2/AGPilot0005",
-      "message": "docs: prohibit scenario-specific agent execution rules across work orders",
-      "date": "2026-12-23T16:52:09Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/65d6ae73fbeeff8b6ee1fea3a4d678051430bfc8"
+      "message": "Merge pull request #29 from HyangDan2/fix/b01-final-integration",
+      "date": "2026-12-24T16:03:57Z",
+      "url": "https://github.com/HyangDan2/AGPilot0005/commit/b9825718b47f07e7230275ee558740f95a175b0f"
     },
     {
-      "sha": "4a4eaab00e14b2d893359614493cd94734813090",
-      "short": "4a4eaab",
-      "repo": "humor",
-      "repo_full": "HyangDan2/humor",
-      "message": "Improve get_response with retries and timeout",
-      "date": "2026-12-23T14:05:58Z",
-      "url": "https://github.com/HyangDan2/humor/commit/4a4eaab00e14b2d893359614493cd94734813090"
+      "sha": "965d3eb9b20934bf9c9d252fb716679da2ecdc88",
+      "short": "965d3eb",
+      "repo": "AGPilot0006",
+      "repo_full": "HyangDan2/AGPilot0006",
+      "message": "Merge pull request #16 from HyangDan2/fix/b01-final-integration",
+      "date": "2026-12-24T16:03:26Z",
+      "url": "https://github.com/HyangDan2/AGPilot0006/commit/965d3eb9b20934bf9c9d252fb716679da2ecdc88"
     },
     {
-      "sha": "daf07077f8350ccd06b7ee3afdd7f598a8e1fb7e",
-      "short": "daf0707",
+      "sha": "3868235bcb6c1061e160d8825135e947057baf81",
+      "short": "3868235",
+      "repo": "PKPilot0027",
+      "repo_full": "HyangDan2/PKPilot0027",
+      "message": "Merge pull request #2 from HyangDan2/feat/r10-mvp-ai-design-studio",
+      "date": "2026-12-24T16:01:25Z",
+      "url": "https://github.com/HyangDan2/PKPilot0027/commit/3868235bcb6c1061e160d8825135e947057baf81"
+    },
+    {
+      "sha": "6d8c37810fc775d4982ae2238a0602b60fe9910a",
+      "short": "6d8c378",
+      "repo": "PKPilot0026",
+      "repo_full": "HyangDan2/PKPilot0026",
+      "message": "fix(r20-int): mcp_host.rs try_wait 가변 대여 교정 — Windows/macOS Tauri build 컴파일 오류(borrow &mut)",
+      "date": "2026-12-24T14:58:43Z",
+      "url": "https://github.com/HyangDan2/PKPilot0026/commit/6d8c37810fc775d4982ae2238a0602b60fe9910a"
+    },
+    {
+      "sha": "b461cf4b888c4507cdc7fc4fc6877adda48a8650",
+      "short": "b461cf4",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-23T10:37:16Z",
-      "url": "https://github.com/HyangDan2/news/commit/daf07077f8350ccd06b7ee3afdd7f598a8e1fb7e"
+      "date": "2026-12-24T10:27:12Z",
+      "url": "https://github.com/HyangDan2/news/commit/b461cf4b888c4507cdc7fc4fc6877adda48a8650"
     }
   ]
 }
