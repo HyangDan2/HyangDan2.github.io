@@ -1,21 +1,19 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-24T21:52:47.747Z",
+  "generated_at": "2026-12-25T20:40:25.609Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-28",
-    "end": "2026-12-25",
+    "start": "2026-11-29",
+    "end": "2026-12-26",
     "days": 28
   },
-  "total_commits": 1707,
-  "active_repos": 46,
+  "total_commits": 1185,
+  "active_repos": 44,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0002",
     "HyangDan2/ADOP0003",
     "HyangDan2/AGPilot0004",
-    "HyangDan2/AGPilot0005",
-    "HyangDan2/AGPilot0006",
     "HyangDan2/AGPilot0007",
     "HyangDan2/ApplicationHub",
     "HyangDan2/CDXPilot0005",
@@ -60,76 +58,72 @@
   "truncated": false,
   "days": [
     {
-      "date": "2026-11-28",
-      "count": 251
-    },
-    {
       "date": "2026-11-29",
-      "count": 72
+      "count": 55
     },
     {
       "date": "2026-11-30",
-      "count": 59
+      "count": 51
     },
     {
       "date": "2026-12-01",
-      "count": 127
+      "count": 80
     },
     {
       "date": "2026-12-02",
-      "count": 62
+      "count": 36
     },
     {
       "date": "2026-12-03",
-      "count": 53
+      "count": 34
     },
     {
       "date": "2026-12-04",
-      "count": 48
+      "count": 32
     },
     {
       "date": "2026-12-05",
-      "count": 60
+      "count": 40
     },
     {
       "date": "2026-12-06",
-      "count": 68
+      "count": 30
     },
     {
       "date": "2026-12-07",
-      "count": 61
+      "count": 42
     },
     {
       "date": "2026-12-08",
-      "count": 41
-    },
-    {
-      "date": "2026-12-09",
       "count": 35
     },
     {
+      "date": "2026-12-09",
+      "count": 31
+    },
+    {
       "date": "2026-12-10",
-      "count": 131
+      "count": 119
     },
     {
       "date": "2026-12-11",
-      "count": 70
+      "count": 64
     },
     {
       "date": "2026-12-12",
-      "count": 112
+      "count": 103
     },
     {
       "date": "2026-12-13",
-      "count": 58
+      "count": 51
     },
     {
       "date": "2026-12-14",
-      "count": 49
+      "count": 46
     },
     {
       "date": "2026-12-15",
-      "count": 112
+      "count": 110
     },
     {
       "date": "2026-12-16",
@@ -149,7 +143,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 31
+      "count": 20
     },
     {
       "date": "2026-12-21",
@@ -157,66 +151,70 @@
     },
     {
       "date": "2026-12-22",
-      "count": 41
-    },
-    {
-      "date": "2026-12-23",
-      "count": 30
-    },
-    {
-      "date": "2026-12-24",
       "count": 40
     },
     {
+      "date": "2026-12-23",
+      "count": 29
+    },
+    {
+      "date": "2026-12-24",
+      "count": 39
+    },
+    {
       "date": "2026-12-25",
-      "count": 17
+      "count": 15
+    },
+    {
+      "date": "2026-12-26",
+      "count": 4
     }
   ],
   "commits": [
     {
-      "sha": "4e1bcf80bfd0153327a8fe8ab4f9dd9a1720bd01",
-      "short": "4e1bcf8",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "feat(us-markets): 12-25 US Markets 데일리·앤트로픽 스포트라이트 발행 (KO·EN)",
-      "date": "2026-12-24T21:46:05Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/4e1bcf80bfd0153327a8fe8ab4f9dd9a1720bd01"
-    },
-    {
-      "sha": "b9825718b47f07e7230275ee558740f95a175b0f",
-      "short": "b982571",
-      "repo": "AGPilot0005",
-      "repo_full": "HyangDan2/AGPilot0005",
-      "message": "Merge pull request #29 from HyangDan2/fix/b01-final-integration",
-      "date": "2026-12-24T16:03:57Z",
-      "url": "https://github.com/HyangDan2/AGPilot0005/commit/b9825718b47f07e7230275ee558740f95a175b0f"
-    },
-    {
-      "sha": "965d3eb9b20934bf9c9d252fb716679da2ecdc88",
-      "short": "965d3eb",
-      "repo": "AGPilot0006",
-      "repo_full": "HyangDan2/AGPilot0006",
-      "message": "Merge pull request #16 from HyangDan2/fix/b01-final-integration",
-      "date": "2026-12-24T16:03:26Z",
-      "url": "https://github.com/HyangDan2/AGPilot0006/commit/965d3eb9b20934bf9c9d252fb716679da2ecdc88"
-    },
-    {
-      "sha": "3868235bcb6c1061e160d8825135e947057baf81",
-      "short": "3868235",
+      "sha": "dbd5748db14505e0a4a1ca7591acb30d1d16b42e",
+      "short": "dbd5748",
       "repo": "PKPilot0027",
       "repo_full": "HyangDan2/PKPilot0027",
-      "message": "Merge pull request #2 from HyangDan2/feat/r10-mvp-ai-design-studio",
-      "date": "2026-12-24T16:01:25Z",
-      "url": "https://github.com/HyangDan2/PKPilot0027/commit/3868235bcb6c1061e160d8825135e947057baf81"
+      "message": "fix(r10): PKPilot0027#3 REV01 — DESIGN FIRST 폰트·디자인·예시·UX 교정 (R10-0002 REV01)",
+      "date": "2026-12-25T17:19:57Z",
+      "url": "https://github.com/HyangDan2/PKPilot0027/commit/dbd5748db14505e0a4a1ca7591acb30d1d16b42e"
     },
     {
-      "sha": "6d8c37810fc775d4982ae2238a0602b60fe9910a",
-      "short": "6d8c378",
+      "sha": "052e291b12ff9cb00715caa1de04d8fccbab3ca9",
+      "short": "052e291",
+      "repo": "PKPilot0023",
+      "repo_full": "HyangDan2/PKPilot0023",
+      "message": "Merge pull request #5 from HyangDan2/feature/standard-docs",
+      "date": "2026-12-25T16:11:25Z",
+      "url": "https://github.com/HyangDan2/PKPilot0023/commit/052e291b12ff9cb00715caa1de04d8fccbab3ca9"
+    },
+    {
+      "sha": "a7cdacd98e058eb0524305dc52763f475b91d61d",
+      "short": "a7cdacd",
       "repo": "PKPilot0026",
       "repo_full": "HyangDan2/PKPilot0026",
-      "message": "fix(r20-int): mcp_host.rs try_wait 가변 대여 교정 — Windows/macOS Tauri build 컴파일 오류(borrow &mut)",
-      "date": "2026-12-24T14:58:43Z",
-      "url": "https://github.com/HyangDan2/PKPilot0026/commit/6d8c37810fc775d4982ae2238a0602b60fe9910a"
+      "message": "docs(evidence): r20-mcp-module-artifact-1ed2d77 — 하위 심볼릭 링크 경계 검증 교정 선택 모듈 독립 배포 아티팩트 후보(tar.gz + sha256 + manifest)",
+      "date": "2026-12-25T13:11:58Z",
+      "url": "https://github.com/HyangDan2/PKPilot0026/commit/a7cdacd98e058eb0524305dc52763f475b91d61d"
+    },
+    {
+      "sha": "114400dabb9a82d07f7613a950bbc1f10dbadb43",
+      "short": "114400d",
+      "repo": "InformationHub",
+      "repo_full": "HyangDan2/InformationHub",
+      "message": "feat(chinaai): 12-25 ChinaAI 데일리·캄브리콘 스포트라이트 발행 (KO·EN)",
+      "date": "2026-12-25T10:16:00Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/114400dabb9a82d07f7613a950bbc1f10dbadb43"
+    },
+    {
+      "sha": "b9f9cb92b2401e3b01041eda3222cdfbf85511ea",
+      "short": "b9f9cb9",
+      "repo": "news",
+      "repo_full": "HyangDan2/news",
+      "message": "Publish news batch",
+      "date": "2026-12-25T09:57:40Z",
+      "url": "https://github.com/HyangDan2/news/commit/b9f9cb92b2401e3b01041eda3222cdfbf85511ea"
     }
   ]
 }
