@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-25T20:40:25.609Z",
+  "generated_at": "2026-12-26T19:29:07.402Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-29",
-    "end": "2026-12-26",
+    "start": "2026-11-30",
+    "end": "2026-12-27",
     "days": 28
   },
-  "total_commits": 1185,
+  "total_commits": 1163,
   "active_repos": 44,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -57,10 +57,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-29",
-      "count": 55
-    },
     {
       "date": "2026-11-30",
       "count": 51
@@ -167,27 +163,49 @@
     },
     {
       "date": "2026-12-26",
-      "count": 4
+      "count": 32
+    },
+    {
+      "date": "2026-12-27",
+      "count": 5
     }
   ],
   "commits": [
     {
-      "sha": "dbd5748db14505e0a4a1ca7591acb30d1d16b42e",
-      "short": "dbd5748",
+      "sha": "dabb9763ae1920a06aa1eca88a3dcaa070157257",
+      "short": "dabb976",
       "repo": "PKPilot0027",
       "repo_full": "HyangDan2/PKPilot0027",
-      "message": "fix(r10): PKPilot0027#3 REV01 — DESIGN FIRST 폰트·디자인·예시·UX 교정 (R10-0002 REV01)",
-      "date": "2026-12-25T17:19:57Z",
-      "url": "https://github.com/HyangDan2/PKPilot0027/commit/dbd5748db14505e0a4a1ca7591acb30d1d16b42e"
+      "message": "Merge pull request #7 from HyangDan2/feat/rev06-product-advancement",
+      "date": "2026-12-26T16:31:40Z",
+      "url": "https://github.com/HyangDan2/PKPilot0027/commit/dabb9763ae1920a06aa1eca88a3dcaa070157257"
     },
     {
-      "sha": "052e291b12ff9cb00715caa1de04d8fccbab3ca9",
-      "short": "052e291",
+      "sha": "6b1c72ce8dd134e410f343ed0e381402dda6cf73",
+      "short": "6b1c72c",
       "repo": "PKPilot0023",
       "repo_full": "HyangDan2/PKPilot0023",
-      "message": "Merge pull request #5 from HyangDan2/feature/standard-docs",
-      "date": "2026-12-25T16:11:25Z",
-      "url": "https://github.com/HyangDan2/PKPilot0023/commit/052e291b12ff9cb00715caa1de04d8fccbab3ca9"
+      "message": "Merge pull request #11 from HyangDan2/fix/one-sleeve-place",
+      "date": "2026-12-26T14:27:30Z",
+      "url": "https://github.com/HyangDan2/PKPilot0023/commit/6b1c72ce8dd134e410f343ed0e381402dda6cf73"
+    },
+    {
+      "sha": "2259990926924d97800473fe5572810cd0236062",
+      "short": "2259990",
+      "repo": "news",
+      "repo_full": "HyangDan2/news",
+      "message": "Publish news batch",
+      "date": "2026-12-26T10:37:18Z",
+      "url": "https://github.com/HyangDan2/news/commit/2259990926924d97800473fe5572810cd0236062"
+    },
+    {
+      "sha": "dda20c1c867063369660c3606af18f8c48f52b22",
+      "short": "dda20c1",
+      "repo": "MSPilot0002",
+      "repo_full": "HyangDan2/MSPilot0002",
+      "message": "Merge pull request #4 from HyangDan2/feat/hub-theme-main",
+      "date": "2026-12-26T03:45:03Z",
+      "url": "https://github.com/HyangDan2/MSPilot0002/commit/dda20c1c867063369660c3606af18f8c48f52b22"
     },
     {
       "sha": "a7cdacd98e058eb0524305dc52763f475b91d61d",
@@ -197,24 +215,6 @@
       "message": "docs(evidence): r20-mcp-module-artifact-1ed2d77 — 하위 심볼릭 링크 경계 검증 교정 선택 모듈 독립 배포 아티팩트 후보(tar.gz + sha256 + manifest)",
       "date": "2026-12-25T13:11:58Z",
       "url": "https://github.com/HyangDan2/PKPilot0026/commit/a7cdacd98e058eb0524305dc52763f475b91d61d"
-    },
-    {
-      "sha": "114400dabb9a82d07f7613a950bbc1f10dbadb43",
-      "short": "114400d",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "feat(chinaai): 12-25 ChinaAI 데일리·캄브리콘 스포트라이트 발행 (KO·EN)",
-      "date": "2026-12-25T10:16:00Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/114400dabb9a82d07f7613a950bbc1f10dbadb43"
-    },
-    {
-      "sha": "b9f9cb92b2401e3b01041eda3222cdfbf85511ea",
-      "short": "b9f9cb9",
-      "repo": "news",
-      "repo_full": "HyangDan2/news",
-      "message": "Publish news batch",
-      "date": "2026-12-25T09:57:40Z",
-      "url": "https://github.com/HyangDan2/news/commit/b9f9cb92b2401e3b01041eda3222cdfbf85511ea"
     }
   ]
 }
