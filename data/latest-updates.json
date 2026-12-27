@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-27T00:36:23.088Z",
+  "generated_at": "2026-12-27T04:09:46.031Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-30",
     "end": "2026-12-27",
     "days": 28
   },
-  "total_commits": 1167,
+  "total_commits": 1173,
   "active_repos": 44,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -167,18 +167,36 @@
     },
     {
       "date": "2026-12-27",
-      "count": 10
+      "count": 16
     }
   ],
   "commits": [
     {
-      "sha": "c311ed13a727d4e4b4fc57677cf7ce18c2ed6094",
-      "short": "c311ed1",
+      "sha": "e9e2f2fa6d7137f80fda22fb787530b5a75cfeff",
+      "short": "e9e2f2f",
       "repo": "HyangDan2.github.io",
       "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "chore(meta): sync Web-HQ OG/Twitter tags with HD2Lab tone and bump OG image cache buster",
-      "date": "2026-12-27T00:35:49Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/c311ed13a727d4e4b4fc57677cf7ce18c2ed6094"
+      "message": "chore(meta): sync OG/Twitter tags across remaining 8 Web-HQ pages",
+      "date": "2026-12-27T04:09:11Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/e9e2f2fa6d7137f80fda22fb787530b5a75cfeff"
+    },
+    {
+      "sha": "0bd3ff5f133996372144c2b2f63513a5cac4ed09",
+      "short": "0bd3ff5",
+      "repo": "PKPilot0027",
+      "repo_full": "HyangDan2/PKPilot0027",
+      "message": "Merge pull request #8 from HyangDan2/feat/rev08-mobile-touch-ux",
+      "date": "2026-12-27T03:24:17Z",
+      "url": "https://github.com/HyangDan2/PKPilot0027/commit/0bd3ff5f133996372144c2b2f63513a5cac4ed09"
+    },
+    {
+      "sha": "a88a8881aa92e833f842eebbc7949191e82a2952",
+      "short": "a88a888",
+      "repo": "Research-Hub",
+      "repo_full": "HyangDan2/Research-Hub",
+      "message": "Merge pull request #36 from HyangDan2/docs/roadmap-b02-b04",
+      "date": "2026-12-27T03:19:37Z",
+      "url": "https://github.com/HyangDan2/Research-Hub/commit/a88a8881aa92e833f842eebbc7949191e82a2952"
     },
     {
       "sha": "863016e867e48d3a88129eed07e664046b3073c4",
@@ -197,24 +215,6 @@
       "message": "Publish news batch",
       "date": "2026-12-26T21:37:17Z",
       "url": "https://github.com/HyangDan2/news/commit/22b8c76727841a6fefc31c015b2c3a3a6066ea82"
-    },
-    {
-      "sha": "dabb9763ae1920a06aa1eca88a3dcaa070157257",
-      "short": "dabb976",
-      "repo": "PKPilot0027",
-      "repo_full": "HyangDan2/PKPilot0027",
-      "message": "Merge pull request #7 from HyangDan2/feat/rev06-product-advancement",
-      "date": "2026-12-26T16:31:40Z",
-      "url": "https://github.com/HyangDan2/PKPilot0027/commit/dabb9763ae1920a06aa1eca88a3dcaa070157257"
-    },
-    {
-      "sha": "dda20c1c867063369660c3606af18f8c48f52b22",
-      "short": "dda20c1",
-      "repo": "MSPilot0002",
-      "repo_full": "HyangDan2/MSPilot0002",
-      "message": "Merge pull request #4 from HyangDan2/feat/hub-theme-main",
-      "date": "2026-12-26T03:45:03Z",
-      "url": "https://github.com/HyangDan2/MSPilot0002/commit/dda20c1c867063369660c3606af18f8c48f52b22"
     }
   ]
 }
