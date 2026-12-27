@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-27T04:09:46.031Z",
+  "generated_at": "2026-12-27T19:53:04.370Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-11-30",
-    "end": "2026-12-27",
+    "start": "2026-12-01",
+    "end": "2026-12-28",
     "days": 28
   },
-  "total_commits": 1173,
+  "total_commits": 1135,
   "active_repos": 44,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -57,10 +57,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-11-30",
-      "count": 51
-    },
     {
       "date": "2026-12-01",
       "count": 80
@@ -167,10 +163,50 @@
     },
     {
       "date": "2026-12-27",
-      "count": 16
+      "count": 21
+    },
+    {
+      "date": "2026-12-28",
+      "count": 8
     }
   ],
   "commits": [
+    {
+      "sha": "a97c68576d4f22fa5e69c3c1407b4636ce37cc28",
+      "short": "a97c685",
+      "repo": "PKPilot0027",
+      "repo_full": "HyangDan2/PKPilot0027",
+      "message": "feat(rev11): design craft & precision editing — audit 0 findings, distribute/snap/nudge/group-child, WPE Move root fix, subset+DEFLATE SVG export (v1.11.0-rev11.craft)",
+      "date": "2026-12-27T19:50:54Z",
+      "url": "https://github.com/HyangDan2/PKPilot0027/commit/a97c68576d4f22fa5e69c3c1407b4636ce37cc28"
+    },
+    {
+      "sha": "c442831d2514e23244f204a0e4a15e1cf74cfc93",
+      "short": "c442831",
+      "repo": "AGPilot0007",
+      "repo_full": "HyangDan2/AGPilot0007",
+      "message": "chore(release): retire beta deployment, clean docs QA images, and deploy main directly",
+      "date": "2026-12-27T17:36:36Z",
+      "url": "https://github.com/HyangDan2/AGPilot0007/commit/c442831d2514e23244f204a0e4a15e1cf74cfc93"
+    },
+    {
+      "sha": "43080053c3f82cde393154533a7d54b4dd8d7a29",
+      "short": "4308005",
+      "repo": "PKPilot0023",
+      "repo_full": "HyangDan2/PKPilot0023",
+      "message": "Merge pull request #15 from HyangDan2/fix/fall-hands-studio",
+      "date": "2026-12-27T12:00:59Z",
+      "url": "https://github.com/HyangDan2/PKPilot0023/commit/43080053c3f82cde393154533a7d54b4dd8d7a29"
+    },
+    {
+      "sha": "e5b47effd84c103f03129ed358dc4242d3e5f196",
+      "short": "e5b47ef",
+      "repo": "news",
+      "repo_full": "HyangDan2/news",
+      "message": "Publish news batch",
+      "date": "2026-12-27T10:07:18Z",
+      "url": "https://github.com/HyangDan2/news/commit/e5b47effd84c103f03129ed358dc4242d3e5f196"
+    },
     {
       "sha": "e9e2f2fa6d7137f80fda22fb787530b5a75cfeff",
       "short": "e9e2f2f",
@@ -179,42 +215,6 @@
       "message": "chore(meta): sync OG/Twitter tags across remaining 8 Web-HQ pages",
       "date": "2026-12-27T04:09:11Z",
       "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/e9e2f2fa6d7137f80fda22fb787530b5a75cfeff"
-    },
-    {
-      "sha": "0bd3ff5f133996372144c2b2f63513a5cac4ed09",
-      "short": "0bd3ff5",
-      "repo": "PKPilot0027",
-      "repo_full": "HyangDan2/PKPilot0027",
-      "message": "Merge pull request #8 from HyangDan2/feat/rev08-mobile-touch-ux",
-      "date": "2026-12-27T03:24:17Z",
-      "url": "https://github.com/HyangDan2/PKPilot0027/commit/0bd3ff5f133996372144c2b2f63513a5cac4ed09"
-    },
-    {
-      "sha": "a88a8881aa92e833f842eebbc7949191e82a2952",
-      "short": "a88a888",
-      "repo": "Research-Hub",
-      "repo_full": "HyangDan2/Research-Hub",
-      "message": "Merge pull request #36 from HyangDan2/docs/roadmap-b02-b04",
-      "date": "2026-12-27T03:19:37Z",
-      "url": "https://github.com/HyangDan2/Research-Hub/commit/a88a8881aa92e833f842eebbc7949191e82a2952"
-    },
-    {
-      "sha": "863016e867e48d3a88129eed07e664046b3073c4",
-      "short": "863016e",
-      "repo": "PKPilot0023",
-      "repo_full": "HyangDan2/PKPilot0023",
-      "message": "Merge pull request #12 from HyangDan2/feature/studio-phone-ui",
-      "date": "2026-12-27T00:09:39Z",
-      "url": "https://github.com/HyangDan2/PKPilot0023/commit/863016e867e48d3a88129eed07e664046b3073c4"
-    },
-    {
-      "sha": "22b8c76727841a6fefc31c015b2c3a3a6066ea82",
-      "short": "22b8c76",
-      "repo": "news",
-      "repo_full": "HyangDan2/news",
-      "message": "Publish news batch",
-      "date": "2026-12-26T21:37:17Z",
-      "url": "https://github.com/HyangDan2/news/commit/22b8c76727841a6fefc31c015b2c3a3a6066ea82"
     }
   ]
 }
