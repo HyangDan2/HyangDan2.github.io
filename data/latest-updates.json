@@ -1,13 +1,13 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-27T00:29:46.869Z",
+  "generated_at": "2026-12-27T00:36:23.088Z",
   "timezone": "Asia/Seoul",
   "window": {
     "start": "2026-11-30",
     "end": "2026-12-27",
     "days": 28
   },
-  "total_commits": 1165,
+  "total_commits": 1167,
   "active_repos": 44,
   "repositories": [
     "HyangDan2/ADOP0001",
@@ -167,18 +167,18 @@
     },
     {
       "date": "2026-12-27",
-      "count": 8
+      "count": 10
     }
   ],
   "commits": [
     {
-      "sha": "74dbc7986c54f92e35948e7fb59e9045ed3093cb",
-      "short": "74dbc79",
+      "sha": "c311ed13a727d4e4b4fc57677cf7ce18c2ed6094",
+      "short": "c311ed1",
       "repo": "HyangDan2.github.io",
       "repo_full": "HyangDan2/HyangDan2.github.io",
-      "message": "chore(web-hq): remove unused Analysis link from footer",
-      "date": "2026-12-27T00:28:54Z",
-      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/74dbc7986c54f92e35948e7fb59e9045ed3093cb"
+      "message": "chore(meta): sync Web-HQ OG/Twitter tags with HD2Lab tone and bump OG image cache buster",
+      "date": "2026-12-27T00:35:49Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/c311ed13a727d4e4b4fc57677cf7ce18c2ed6094"
     },
     {
       "sha": "863016e867e48d3a88129eed07e664046b3073c4",
