@@ -15,7 +15,7 @@ body.page-about {
     --about-hh: 88px;
 
     /* 01 · hero artwork — the same files the Web-HQ landing uses */
-    --about-art: url("/assets/beyond-light-desktop.jpg?v=20261203-about");
+    --about-art: url("../assets/beyond-light-desktop.jpg?v=20261203-about");
     --about-art-pos: 68% center;
     --about-veil:
         linear-gradient(90deg,
@@ -28,7 +28,7 @@ body.page-about {
 }
 
 html[data-theme="dark"] body.page-about {
-    --about-art: url("/assets/beyond-dark-desktop.jpg?v=20261203-about");
+    --about-art: url("../assets/beyond-dark-desktop.jpg?v=20261203-about");
     --about-art-pos: 70% center;
     --about-veil:
         linear-gradient(90deg,
@@ -323,7 +323,7 @@ html[data-theme="dark"] .about-hero h1 span {
 
 @media (max-width: 760px), (max-aspect-ratio: 1 / 1) {
     body.page-about {
-        --about-art: url("/assets/beyond-light-mobile.jpg?v=20261203-about");
+        --about-art: url("../assets/beyond-light-mobile.jpg?v=20261203-about");
         /* short portrait viewports crop the tall art hard: anchor it to the top
            so the calm wall (light) / sky (dark) stays behind the title */
         --about-art-pos: 50% 0%;
@@ -338,7 +338,7 @@ html[data-theme="dark"] .about-hero h1 span {
     }
 
     html[data-theme="dark"] body.page-about {
-        --about-art: url("/assets/beyond-dark-mobile.jpg?v=20261203-about");
+        --about-art: url("../assets/beyond-dark-mobile.jpg?v=20261203-about");
         --about-art-pos: 50% 0%;
         --about-veil:
             linear-gradient(180deg,
