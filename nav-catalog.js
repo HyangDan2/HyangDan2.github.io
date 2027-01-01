@@ -26,21 +26,28 @@
  * Caching: sessionStorage 'hd2lab_nav_catalog_v1', five minutes, shared by all
  * hubs because they live on one origin.
  *
+ * Hosts: the hubs live side by side in one folder, on hyangdan2.github.io/ and
+ * on any copy of it. That folder is where this file was loaded from, so nothing
+ * here depends on the host. The catalogs keep the public github.io addresses;
+ * the menus show the same page in the folder this file came from.
+ *
  * Local previews and CI keep their built markup: the script returns early on
- * any host other than hyangdan2.github.io unless the page is opened with
- * ?navcatalog=force (or #navcatalog=force).
+ * localhost unless the page is opened with ?navcatalog=force
+ * (or #navcatalog=force).
  */
 (function () {
   'use strict';
 
-  var APPS_URL = 'https://hyangdan2.github.io/ApplicationHub/data/apps.json';
-  var GAMES_URL = 'https://hyangdan2.github.io/GameHub/data/games.json';
+  var PUBLIC_ROOT = 'https://hyangdan2.github.io/';
+  var ROOT = new URL('./', document.currentScript.src).href;
+  var APPS_URL = ROOT + 'ApplicationHub/data/apps.json';
+  var GAMES_URL = ROOT + 'GameHub/data/games.json';
   var CACHE_KEY = 'hd2lab_nav_catalog_v1';
   var CACHE_TTL = 5 * 60 * 1000;
   var FETCH_TIMEOUT = 6000;
 
   var forced = /[?&#]navcatalog=force(?:&|$)/.test(window.location.search + window.location.hash);
-  if (!forced && !/(^|\.)hyangdan2\.github\.io$/.test(window.location.hostname)) return;
+  if (!forced && /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(window.location.hostname)) return;
 
   function readCache() {
     try {
@@ -78,7 +85,7 @@
         return item && typeof item.title === 'string' && item.title.trim() && typeof item[hrefKey] === 'string' && item[hrefKey];
       })
       .map(function (item) {
-        return { label: item.title.trim(), href: item[hrefKey] };
+        return { label: item.title.trim(), href: item[hrefKey].replace(PUBLIC_ROOT, ROOT) };
       });
   }
 

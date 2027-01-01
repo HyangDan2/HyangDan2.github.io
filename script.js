@@ -3,7 +3,7 @@
 // About used to open a dialog from ?about=1 / #about; it now has its own page,
 // so old links (and any hub that still points at them) land on /about/.
 if (/[?&]about=1(&|$)/.test(window.location.search) || window.location.hash === '#about') {
-    window.location.replace('/about/');
+    window.location.replace(new URL('about/', document.currentScript.src).href);
 }
 
 const menuButton = document.querySelector('.menu-button');
