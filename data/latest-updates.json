@@ -1,14 +1,14 @@
 {
   "user": "HyangDan2",
-  "generated_at": "2026-12-29T21:52:57.849Z",
+  "generated_at": "2027-01-01T06:41:09.327Z",
   "timezone": "Asia/Seoul",
   "window": {
-    "start": "2026-12-03",
-    "end": "2026-12-30",
+    "start": "2026-12-05",
+    "end": "2027-01-01",
     "days": 28
   },
-  "total_commits": 1094,
-  "active_repos": 43,
+  "total_commits": 966,
+  "active_repos": 42,
   "repositories": [
     "HyangDan2/ADOP0001",
     "HyangDan2/ADOP0003",
@@ -45,7 +45,6 @@
     "HyangDan2/PKPilot0024",
     "HyangDan2/PKPilot0025",
     "HyangDan2/PKPilot0026",
-    "HyangDan2/PKPilot0027",
     "HyangDan2/QDPilot0001",
     "HyangDan2/Research-Hub",
     "HyangDan2/TechnicalHub",
@@ -56,14 +55,6 @@
   ],
   "truncated": false,
   "days": [
-    {
-      "date": "2026-12-03",
-      "count": 34
-    },
-    {
-      "date": "2026-12-04",
-      "count": 32
-    },
     {
       "date": "2026-12-05",
       "count": 39
@@ -142,78 +133,86 @@
     },
     {
       "date": "2026-12-24",
-      "count": 39
+      "count": 36
     },
     {
       "date": "2026-12-25",
-      "count": 15
+      "count": 12
     },
     {
       "date": "2026-12-26",
-      "count": 32
+      "count": 13
     },
     {
       "date": "2026-12-27",
-      "count": 21
+      "count": 12
     },
     {
       "date": "2026-12-28",
-      "count": 34
+      "count": 7
     },
     {
       "date": "2026-12-29",
-      "count": 38
+      "count": 26
     },
     {
       "date": "2026-12-30",
-      "count": 11
+      "count": 6
+    },
+    {
+      "date": "2026-12-31",
+      "count": 6
+    },
+    {
+      "date": "2027-01-01",
+      "count": 10
     }
   ],
   "commits": [
     {
-      "sha": "eb243deabcee79a6830346d50f5e13ffabc499b4",
-      "short": "eb243de",
-      "repo": "InformationHub",
-      "repo_full": "HyangDan2/InformationHub",
-      "message": "feat(us-markets): 12-30 US Markets 데일리·인텔 스포트라이트 발행 (KO·EN)",
-      "date": "2026-12-29T21:38:50Z",
-      "url": "https://github.com/HyangDan2/InformationHub/commit/eb243deabcee79a6830346d50f5e13ffabc499b4"
+      "sha": "a1c295a9df1cc861adfbc31b8360e5a3688d8774",
+      "short": "a1c295a",
+      "repo": "CLDPilot0002",
+      "repo_full": "HyangDan2/CLDPilot0002",
+      "message": "Merge pull request #2 from HyangDan2/feat/relative-links",
+      "date": "2027-01-01T06:40:32Z",
+      "url": "https://github.com/HyangDan2/CLDPilot0002/commit/a1c295a9df1cc861adfbc31b8360e5a3688d8774"
     },
     {
-      "sha": "b626ea0304f3e3ad0fc2ed7dc27642adb771e884",
-      "short": "b626ea0",
+      "sha": "5c4f9bc44a7e3fa40c6cb4578cbdac0293567dea",
+      "short": "5c4f9bc",
+      "repo": "GameHub",
+      "repo_full": "HyangDan2/GameHub",
+      "message": "Merge pull request #32 from HyangDan2/feat/relative-links",
+      "date": "2027-01-01T06:40:27Z",
+      "url": "https://github.com/HyangDan2/GameHub/commit/5c4f9bc44a7e3fa40c6cb4578cbdac0293567dea"
+    },
+    {
+      "sha": "001d10e0f3c4a9d3e8648b7f06c030dd69aac000",
+      "short": "001d10e",
+      "repo": "HyangDan2.github.io",
+      "repo_full": "HyangDan2/HyangDan2.github.io",
+      "message": "Merge pull request #110 from HyangDan2/feat/relative-links",
+      "date": "2027-01-01T06:40:21Z",
+      "url": "https://github.com/HyangDan2/HyangDan2.github.io/commit/001d10e0f3c4a9d3e8648b7f06c030dd69aac000"
+    },
+    {
+      "sha": "8d5b8450f8ffb0458a1a51b6fd731a19a4bc7896",
+      "short": "8d5b845",
+      "repo": "InformationHub",
+      "repo_full": "HyangDan2/InformationHub",
+      "message": "fix(us-markets): 01-01 4편 말미 Disclaimer 누락 보완 (KO·EN)",
+      "date": "2027-01-01T00:54:10Z",
+      "url": "https://github.com/HyangDan2/InformationHub/commit/8d5b8450f8ffb0458a1a51b6fd731a19a4bc7896"
+    },
+    {
+      "sha": "3cc750595b921a86832221e36992e191cdb7d0b6",
+      "short": "3cc7505",
       "repo": "news",
       "repo_full": "HyangDan2/news",
       "message": "Publish news batch",
-      "date": "2026-12-29T21:17:21Z",
-      "url": "https://github.com/HyangDan2/news/commit/b626ea0304f3e3ad0fc2ed7dc27642adb771e884"
-    },
-    {
-      "sha": "073404554c767c0e5b34d244c347519532f52e22",
-      "short": "0734045",
-      "repo": "PKPilot0027",
-      "repo_full": "HyangDan2/PKPilot0027",
-      "message": "feat(rev23): convergence and product-quality corrections — MOA TEA brief restored, keyword meaning guess removed, sweep-line glyph scan, HANBAT single-source report, MOKJIGI new brief, curated Home UI, u07/u18 root-cause fixes (v1.23.0-rev23.studio)",
-      "date": "2026-12-29T18:52:48Z",
-      "url": "https://github.com/HyangDan2/PKPilot0027/commit/073404554c767c0e5b34d244c347519532f52e22"
-    },
-    {
-      "sha": "0e3f788b960984fa469382fc4ab86d049543ee23",
-      "short": "0e3f788",
-      "repo": "CLDPilot0002",
-      "repo_full": "HyangDan2/CLDPilot0002",
-      "message": "Merge pull request #1 from HyangDan2/feature/less-memory",
-      "date": "2026-12-29T15:01:52Z",
-      "url": "https://github.com/HyangDan2/CLDPilot0002/commit/0e3f788b960984fa469382fc4ab86d049543ee23"
-    },
-    {
-      "sha": "91546617ff1ba2f6d7abfaf608c1d271fb5b869b",
-      "short": "9154661",
-      "repo": "PKPilot0023",
-      "repo_full": "HyangDan2/PKPilot0023",
-      "message": "Merge pull request #19 from HyangDan2/revert/chunhyang-hold",
-      "date": "2026-12-29T14:59:21Z",
-      "url": "https://github.com/HyangDan2/PKPilot0023/commit/91546617ff1ba2f6d7abfaf608c1d271fb5b869b"
+      "date": "2026-12-31T21:27:14Z",
+      "url": "https://github.com/HyangDan2/news/commit/3cc750595b921a86832221e36992e191cdb7d0b6"
     }
   ]
 }
